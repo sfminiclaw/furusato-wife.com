@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2026-06-04",
+    "note": "アフィリエイトURLはこのファイルのみで管理。products.jsonのaffiliateRefsはこのファイルのkeyを参照する。提携承認後にurlフィールドに本番URLを記入するだけで全ページに反映される。",
+    "howToAdd": "1. products.jsonのaffilateRefsに {portalId, key} を追加。2. このファイルにkeyをプロパティ名として追加し、url・portal・productIdOrKeyword・addedAtを記入。3. git push。",
+    "howToVerify": "リンク切れ確認はlastVerifiedAtが90日以上古いものを優先的に確認する。"
+  },
+  "urls": {
+    "comment": "提携承認後にURLを記入。形式: { url, portal, productIdOrKeyword, lastVerifiedAt }",
+    "satofull-wagyu-001": {
+      "url": "",
+      "portal": "さとふる",
+      "productIdOrKeyword": "黒毛和牛 切り落とし 都城",
+      "tempUrl": "https://www.satofull.jp/search/?keyword=%E9%BB%92%E6%AF%9B%E5%92%8C%E7%89%9B%E5%88%87%E3%82%8A%E8%90%BD%E3%81%A8%E3%81%97",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending"
+    },
+    "satofull-crab-001": {
+      "url": "",
+      "portal": "さとふる",
+      "productIdOrKeyword": "ボイルずわいがに 根室",
+      "tempUrl": "https://www.satofull.jp/search/?keyword=%E3%81%9A%E3%82%8F%E3%81%84%E3%81%8C%E3%81%AB",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending"
+    },
+    "satofull-rice-001": {
+      "url": "",
+      "portal": "さとふる",
+      "productIdOrKeyword": "魚沼産コシヒカリ 南魚沼",
+      "tempUrl": "https://www.satofull.jp/search/?keyword=%E9%AD%9A%E6%B2%BC%E3%82%B3%E3%82%B7%E3%83%92%E3%82%AB%E3%83%AA",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending"
+    },
+    "choice-wagyu-001": {
+      "url": "https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fsearch%3Fheader%3D1%26q%3D%25E4%25BD%2590%25E8%25B3%2580%25E7%2589%259B%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9",
+      "portal": "ふるさとチョイス",
+      "productIdOrKeyword": "佐賀牛 ロースステーキ",
+      "tempUrl": "https://www.furusato-tax.jp/search?header=1&q=%E4%BD%90%E8%B3%80%E7%89%9B%E3%83%AD%E3%83%BC%E3%82%B9",
+      "lastVerifiedAt": "2026-07-07",
+      "status": "active"
+    },
+    "choice-seafood-001": {
+      "url": "https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fsearch%3Fheader%3D1%26q%3D%25E4%25B8%2589%25E9%2599%25B8%25E7%2589%25A1%25E8%259B%25A3%25E3%2582%2580%25E3%2581%258D%25E8%25BA%25AB",
+      "portal": "ふるさとチョイス",
+      "productIdOrKeyword": "三陸産 牡蠣 むき身",
+      "tempUrl": "https://www.furusato-tax.jp/search?header=1&q=%E4%B8%89%E9%99%B8%E7%89%A1%E8%9B%A3%E3%82%80%E3%81%8D%E8%BA%AB",
+      "lastVerifiedAt": "2026-07-07",
+      "status": "active"
+    },
+    "choice-fruit-001": {
+      "url": "https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fsearch%3Fheader%3D1%26q%3D%25E4%25BD%2590%25E8%2597%25A4%25E9%258C%25A6",
+      "portal": "ふるさとチョイス",
+      "productIdOrKeyword": "さくらんぼ 佐藤錦 山形",
+      "tempUrl": "https://www.furusato-tax.jp/search?header=1&q=%E4%BD%90%E8%97%A4%E9%8C%A6",
+      "lastVerifiedAt": "2026-07-07",
+      "status": "active"
+    },
+    "rakuten-beer-001": {
+      "url": "",
+      "portal": "楽天ふるさと納税",
+      "productIdOrKeyword": "プレミアムモルツ ふるさと納税",
+      "tempUrl": "https://search.rakuten.co.jp/search/mall/%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E+%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%A2%E3%83%AB%E3%83%84/",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending"
+    },
+    "rakuten-wagyu-001": {
+      "url": "",
+      "portal": "楽天ふるさと納税",
+      "productIdOrKeyword": "近江牛 すき焼き ふるさと納税",
+      "tempUrl": "https://search.rakuten.co.jp/search/mall/%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E+%E8%BF%91%E6%B1%9F%E7%89%9B/",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending"
+    },
+    "rakuten-sweets-001": {
+      "url": "",
+      "portal": "楽天ふるさと納税",
+      "productIdOrKeyword": "あまおう苺アイス ふるさと納税",
+      "tempUrl": "https://search.rakuten.co.jp/search/mall/%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E+%E3%81%82%E3%81%BE%E3%81%8A%E3%81%86%E3%82%A2%E3%82%A4%E3%82%B9/",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending"
+    },
+    "premium-wagyu-001": {
+      "url": "",
+      "portal": "ふるさとプレミアム",
+      "productIdOrKeyword": "飛騨牛 サーロインステーキ",
+      "tempUrl": "https://26p.jp/?s=%E9%A3%9B%E9%A8%A8%E7%89%9B%E3%82%B5%E3%83%BC%E3%83%AD%E3%82%A4%E3%83%B3",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending_partnership"
+    },
+    "premium-crab-001": {
+      "url": "",
+      "portal": "ふるさとプレミアム",
+      "productIdOrKeyword": "越前産 紅ずわいがに",
+      "tempUrl": "https://26p.jp/?s=%E7%B4%85%E3%81%9A%E3%82%8F%E3%81%84%E3%81%8C%E3%81%AB",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending_partnership"
+    },
+    "premium-stay-001": {
+      "url": "",
+      "portal": "ふるさとプレミアム",
+      "productIdOrKeyword": "星野リゾート 利用補助券",
+      "tempUrl": "https://26p.jp/?s=%E5%AE%BF%E6%B3%8A%E5%88%A9%E7%94%A8%E5%88%B8",
+      "lastVerifiedAt": "2026-06-04",
+      "status": "pending_partnership"
+    },
+    "choice-washer-lx129el": {
+      "url": "https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fproduct%2Fdetail%2F22216%2F7212493",
+      "portal": "ふるさとチョイス",
+      "productIdOrKeyword": "パナソニック ドラム式洗濯乾燥機 NA-LX129FL 袋井市",
+      "tempUrl": "https://www.furusato-tax.jp/product/detail/22216/7212493",
+      "addedAt": "2026-06-04",
+      "lastVerifiedAt": "2026-09-27",
+      "status": "active"
+    },
+    "choice-washer-lx127el": {
+      "url": "https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fproduct%2Fdetail%2F22216%2F7212497",
+      "portal": "ふるさとチョイス",
+      "productIdOrKeyword": "パナソニック ドラム式洗濯乾燥機 NA-LX127FL 袋井市",
+      "tempUrl": "https://www.furusato-tax.jp/product/detail/22216/7212497",
+      "addedAt": "2026-06-04",
+      "lastVerifiedAt": "2026-09-27",
+      "status": "active"
+    },
+    "choice-washer-lx125el": {
+      "url": "https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fproduct%2Fdetail%2F22216%2F7212499",
+      "portal": "ふるさとチョイス",
+      "productIdOrKeyword": "パナソニック ドラム式洗濯乾燥機 NA-LX125FL 袋井市",
+      "tempUrl": "https://www.furusato-tax.jp/product/detail/22216/7212499",
+      "addedAt": "2026-06-04",
+      "lastVerifiedAt": "2026-09-27",
+      "status": "active"
+    },
+    "choice-washer-lx113el": {
+      "url": "https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fproduct%2Fdetail%2F22216%2F6742264",
+      "portal": "ふるさとチョイス",
+      "productIdOrKeyword": "パナソニック ドラム式洗濯乾燥機 NA-LX113EL 袋井市",
+      "tempUrl": "https://www.furusato-tax.jp/product/detail/22216/6742264",
+      "addedAt": "2026-06-04",
+      "lastVerifiedAt": "2026-08-30",
+      "status": "ended",
+      "endedAt": "2026-08-30",
+      "endedReason": "商品ページ404＝終売（linkcheck 2026-08-30 検出・袋井市 NA-LX113EL-W）"
+    }
+  }
+}

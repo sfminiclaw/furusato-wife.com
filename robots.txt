@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://furusato-wife.com/sitemap.xml

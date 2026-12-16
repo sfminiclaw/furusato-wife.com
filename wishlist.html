@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>❤️ お気に入りリスト | AIふるさと納税 高額納税者ガイド</title>
+  <link rel="canonical" href="https://furusato-wife.com/wishlist.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ===== お気に入りページ専用スタイル ===== */
+    .wl-page { max-width: 680px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+    .wl-back { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; color: var(--gold); text-decoration: none; margin-bottom: 1.5rem; }
+    .wl-back:hover { text-decoration: underline; }
+    .wl-title-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--gold); }
+    .wl-page-title { font-size: clamp(1.05rem, 2.5vw, 1.3rem); font-weight: 700; letter-spacing: 0.08em; color: var(--navy); margin: 0; }
+    .wl-count-disp { display: inline-block; margin-left: 0.5rem; font-size: 0.8rem; font-weight: 600; background: var(--gold); color: var(--navy); padding: 0.1rem 0.55rem; border-radius: 999px; vertical-align: middle; }
+    .wl-clear-btn { flex-shrink: 0; background: none; border: 1px solid var(--border); color: var(--text-muted); font-size: 0.72rem; padding: 0.2rem 0.55rem; border-radius: 3px; cursor: pointer; font-family: inherit; }
+    .wl-clear-btn:hover { border-color: #c0392b; color: #c0392b; }
+
+    /* アイテムリスト */
+    .wl-section-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; color: var(--text-muted); text-transform: uppercase; margin-bottom: 0.7rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border); }
+    .wl-list { display: flex; flex-direction: column; gap: 0.9rem; margin-bottom: 2rem; }
+    .wl-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.7rem;
+      display: flex;
+      gap: 0.8rem;
+      align-items: center;
+    }
+    .wl-thumb-slot {
+      position: relative;
+      flex-shrink: 0;
+      width: 84px;
+      height: 84px;
+      border-radius: 5px;
+      overflow: hidden;
+      background: #f5f3ef;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .wl-num-badge { position: absolute; top: 3px; left: 3px; background: rgba(26,35,50,0.8); color: #fff; font-size: 0.7rem; font-weight: 700; line-height: 1; padding: 2px 5px; border-radius: 3px; }
+    .wl-num-big { font-size: 1.6rem; color: var(--gold); font-weight: 700; line-height: 1; }
+    .wl-body { flex: 1; min-width: 0; }
+    .wl-name { font-size: 0.92rem; font-weight: 700; color: var(--navy); margin-bottom: 0.2rem; word-break: break-word; }
+    .wl-cat { font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.4rem; }
+    .wl-memo { font-size: 0.8rem; color: #555; background: #f8f6f2; border-radius: 3px; padding: 0.25rem 0.5rem; margin-bottom: 0.5rem; }
+    .wl-rakuten-btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.45rem 1rem;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .wl-rakuten-btn:hover { opacity: 0.85; }
+    .wl-del { flex-shrink: 0; background: none; border: 1px solid var(--border); color: var(--text-muted); font-size: 0.75rem; padding: 0.25rem 0.5rem; border-radius: 4px; cursor: pointer; align-self: center; }
+    .wl-del:hover { border-color: #c0392b; color: #c0392b; }
+    .wl-thumb { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* 空の状態 */
+    .wl-empty { text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); }
+    .wl-empty-icon { font-size: 2.8rem; margin-bottom: 0.8rem; }
+    .wl-empty p { font-size: 0.88rem; line-height: 1.9; }
+
+    /* 合計金額表示 */
+    .wl-label-row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.7rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border); }
+    .wl-label-row .wl-section-label { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+    .wl-total-inline { font-size: 0.78rem; color: var(--text-muted); white-space: nowrap; }
+    .wl-total-inline strong { font-size: 0.95rem; color: var(--navy); font-weight: 700; margin-left: 0.3em; }
+    .wl-total-bar { background: #fff; border: 1px solid var(--gold); border-radius: 6px; padding: 0.7rem 1.1rem; margin: 0.2rem 0 1.8rem; display: flex; align-items: baseline; justify-content: space-between; }
+    .wl-total-bar-label { font-size: 0.78rem; color: var(--text-muted); letter-spacing: 0.05em; }
+    .wl-total-bar-amount { font-size: 1.15rem; font-weight: 700; color: var(--navy); }
+    .wl-total-bar-amount span { font-size: 0.8rem; color: var(--text-muted); margin-left: 0.2em; }
+
+    /* 今月のおすすめ：カードを products.html と同じ大きさにするため
+       お気に入りリスト(680px)の外へ広げ、products と同じ 860px 幅で表示する（中央寄せブレイクアウト） */
+    .monthly-section {
+      margin-bottom: 2.5rem;
+      width: min(860px, 100vw);
+      padding: 0 1.5rem;
+      margin-left: 50%;
+      transform: translateX(-50%);
+    }
+
+    @media (max-width: 640px) {
+      .wl-thumb-slot { width: 72px; height: 72px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 固定ナビゲーション -->
+  <nav class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">AI ふるさと納税</a>
+      <div class="nav-right">
+        <div class="nav-quick-icons">
+          <a href="products.html" class="nav-quick-icon nav-quick-search" aria-label="AI縦断検索">
+            <span class="nav-quick-label">AI縦断</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </a>
+          <a href="wishlist.html" class="nav-quick-icon" aria-label="お気に入り">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </a>
+        </div>
+        <button class="nav-hamburger" id="nav-toggle" aria-label="メニューを開く">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#scheduler">AIスケジューラー</a></li>
+        <li><a href="products.html">AI縦断<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-left:2px"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></a></li>
+        <li><a href="index.html#articles">ガイド記事</a></li>
+        <li>
+          <a href="https://www.instagram.com/tsuma_no_furusato/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;display:inline-block"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </li>
+        <li><a href="wishlist.html" id="wishlist-nav-btn">❤️ お気に入り<span class="wishlist-badge" id="wishlist-badge">0</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main style="padding-top:56px">
+    <div class="wl-page">
+
+      <a href="index.html" class="wl-back">← TOP PAGE</a>
+      <div class="wl-title-row">
+        <h1 class="wl-page-title">❤️ お気に入りリスト<span id="wl-count-disp" class="wl-count-disp" style="display:none"></span></h1>
+        <button class="wl-clear-btn" onclick="clearWishlist()">全削除</button>
+      </div>
+      <p style="font-size:.8rem;color:var(--text-muted);margin-bottom:1.2rem;">お気に入りは、このスマートフォン／PCにのみ保存されます。</p>
+      <!-- ③ お気に入り一覧 -->
+      <div id="wl-list-area"></div>
+
+      <!-- ④ 今月のおすすめ（wishlist空時 or 常に最下部に表示） -->
+      <div class="monthly-section" id="monthly-section" style="display:none">
+        <h2 class="section-title" style="font-size:1.3rem;margin-bottom:.5rem;">今月のおすすめ</h2>
+        <div id="wl-monthly-result" class="product-grid">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+
+
+    </div>
+  </main>
+
+  
+  <!-- 一休.com 広告 -->
+  <div class="ikyu-section">
+    <div class="container">
+      <a href="https://px.a8.net/svt/ejp?a8mat=205ULT+C7ZCTU+1OK+60WN5" rel="nofollow">
+        <img border="0" width="468" height="60" alt="" src="https://www28.a8.net/svt/bgt?aid=121205297739&wid=001&eno=01&mid=s00000000218001012000&mc=1" loading="lazy">
+      </a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=205ULT+C7ZCTU+1OK+60WN5" alt="" loading="lazy">
+    </div>
+  </div>
+
+<footer class="site-footer">
+    <div class="container">
+      <p class="footer-top"><a href="index.html">← トップページへ戻る</a></p>
+      <p class="footer-storage-note" style="margin:.6rem 0;font-size:.78rem;opacity:.8;">個人情報は、お問い合わせフォーム以外では一切収集しません。入力した寄付額やお気に入りは、お使いのスマートフォン（ブラウザ）の中にだけ保存され、当サイトのサーバーには送られません。安全性は、お使いのAIでもお確かめいただけます。</p>
+      <p class="footer-copy"><small class="pr-note">〈PR〉</small>&ensp;&copy; 2026 ふるさと納税高額納税者ガイド</p>
+    </div>
+  </footer>
+
+  <script>
+  const WL_KEY = 'furusato_wishlist';
+  const RAKUTEN_APP_ID = '3566c7ad-e2fb-4da0-8129-4c7700175c18';
+  const RAKUTEN_AFFILIATE_ID = '5437f6a6.17f23f2a.5437f6a7.256c4bc1';
+
+  function esc(s) {
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+
+  // 楽天サムネイルを高解像度化（_ex=600x600付与・2026-07-07）
+  function hiResImage(url) {
+    if (!url || !/thumbnail\.image\.rakuten\.co\.jp/i.test(url)) return url;
+    const m = url.match(/_ex=(\d+)x\d+/);
+    if (m) return parseInt(m[1], 10) >= 600 ? url : url.replace(/_ex=\d+x\d+/, '_ex=600x600');
+    return url + (url.includes('?') ? (url.endsWith('?') || url.endsWith('&') ? '' : '&') : '?') + '_ex=600x600';
+  }
+
+  // A8.net アフィリエイトリンク変換（ふるさとチョイス提携・2026-07-07）
+  // www.furusato-tax.jp のURL（フルURL or パス）ならA8ディープリンクに包む。それ以外はそのまま返す。
+  function buildAffiliateUrl(url) {
+    if (typeof url !== 'string' || !url) return '#'; // 非文字列(壊れたaffiliateRefs等)で全カード描画が落ちるのを防ぐ防御ガード（2026-07-08）
+    const A8MAT = '4B40F6+7K35S2+4560+BW8O2';
+    let fullUrl = url;
+    if (url.startsWith('/')) fullUrl = 'https://www.furusato-tax.jp' + url;
+    if (!/^https?:\/\/(www\.)?furusato-tax\.jp/i.test(fullUrl)) return url;
+    return 'https://px.a8.net/svt/ejp?a8mat=' + A8MAT + '&a8ejpredirect=' + encodeURIComponent(fullUrl);
+  }
+
+  function loadWishlist() {
+    try { return JSON.parse(localStorage.getItem(WL_KEY) || '[]'); } catch(e) { return []; }
+  }
+  function saveWishlist(list) {
+    localStorage.setItem(WL_KEY, JSON.stringify(list));
+    render();
+  }
+
+  function fmtUsableVal(v, price, padX) {
+    if (!v) return '';
+    const pct = Math.round(v / (price || 1) * 100);
+    const disp = v >= 10000 ? `約${(v/10000).toFixed(1)}万円相当` : `約${v.toLocaleString()}円相当`;
+    const pad = padX ? `padding:0 ${padX};` : '';
+    return `<p style="font-size:.72rem;color:rgba(201,145,43,.8);margin:.1rem 0 0;${pad}">${disp}<br>（目安・寄付額の約${pct}%）</p>`;
+  }
+
+  // レンダリング
+  async function render() {
+    const list = loadWishlist();
+    const countDisp = document.getElementById('wl-count-disp');
+    if (countDisp) { if (list.length) { countDisp.textContent = list.length + '件'; countDisp.style.display = 'inline-block'; } else { countDisp.style.display = 'none'; } }
+    const navBtn = document.getElementById('wishlist-nav-btn');
+    if (navBtn) { navBtn.innerHTML = list.length > 0 ? '❤️ お気に入り<span class="wishlist-badge visible">' + list.length + '</span>' : '❤️ お気に入り'; }
+    const db = await loadRankingDb().catch(() => []);
+    const urlUsable = {};
+    db.forEach(p => { if (p.usableValue && p.tempUrl) urlUsable[p.tempUrl] = p.usableValue; });
+    try {
+      const [k24Data, ptData, goldPriceData, ptPriceData] = await Promise.all([
+        fetch('data/k24_products.json').then(r=>r.json()).catch(()=>[]),
+        fetch('data/pt_products.json').then(r=>r.json()).catch(()=>[]),
+        fetch('data/gold_price.json').then(r=>r.json()).catch(()=>({price:0})),
+        fetch('data/pt_price.json').then(r=>r.json()).catch(()=>({price:0})),
+      ]);
+      const gP = goldPriceData.price || 0, pP = ptPriceData.price || 0;
+      const toArr = d => Array.isArray(d) ? d : (d.products || []);
+      toArr(k24Data).forEach(p => { if (p.path && p.weight && gP) urlUsable['https://www.furusato-tax.jp' + p.path] = Math.round(p.weight * gP); });
+      toArr(ptData).forEach(p => { if (p.path && p.weight && pP) urlUsable['https://www.furusato-tax.jp' + p.path] = Math.round(p.weight * pP); });
+    } catch(e) {}
+    const listArea = document.getElementById('wl-list-area');
+    const monthlySection = document.getElementById('monthly-section');
+
+    if (!list.length) {
+      listArea.innerHTML = '<div class="wl-empty"><div class="wl-empty-icon">🛒</div><p>気になる品がまだありません。<br><a href="index.html#ranking" style="color:var(--gold)">トップページのランキング</a> から<br>❤️ ボタンで追加できます。</p></div>';
+      monthlySection.style.display = 'block';
+      loadMonthly();
+      return;
+    }
+
+    monthlySection.style.display = 'block';
+
+    const total = list.reduce((sum, item) => sum + (Number(item.price) || 0), 0);
+    const totalMan = (total / 10000).toFixed(1);
+    const totalInline = total > 0
+      ? `<span class="wl-total-inline">合計 <strong>${totalMan}万円</strong></span>`
+      : '';
+    const totalBar = total > 0
+      ? `<div class="wl-total-bar"><span class="wl-total-bar-label">納税予定額 合計</span><span class="wl-total-bar-amount">${totalMan}<span>万円</span></span></div>`
+      : '';
+
+    listArea.innerHTML = '<div class="wl-label-row"><p class="wl-section-label">保存した品</p>' + totalInline + '</div>' +
+      '<div class="wl-list">' +
+      list.map((item, i) => `
+        <div class="wl-card">
+          <div class="wl-thumb-slot">
+            ${item.imageUrl
+              ? (/^https?:\/\//i.test(item.imageUrl)
+                  ? `<span class="wl-num-badge">${i + 1}</span><img class="wl-thumb" src="${esc(hiResImage(item.imageUrl))}" alt="${esc(item.name)}" loading="lazy">`
+                  : `<span class="wl-num-badge">${i + 1}</span><picture><source srcset="${esc(item.imageUrl.replace(/\.(jpe?g|png)$/i, '.webp'))}" type="image/webp"><img class="wl-thumb" src="${esc(hiResImage(item.imageUrl))}" alt="${esc(item.name)}" loading="lazy"></picture>`)
+              : `<span class="wl-num-big">${i + 1}</span>`}
+          </div>
+          <div class="wl-body">
+            <p class="wl-name">${esc(item.name)}</p>
+            <p class="wl-cat" style="margin-bottom:${urlUsable[item.url] ? '0.05rem' : '0.4rem'}">${esc(item.category || '')}${item.price ? ' / ' + Number(item.price).toLocaleString() + '円' : ''}</p>
+            ${fmtUsableVal(urlUsable[item.url], Number(item.price))}
+            ${item.memo ? '<p class="wl-memo">📝 ' + esc(item.memo) + '</p>' : ''}
+            ${item.url ? '<a href="' + esc(buildAffiliateUrl(item.url)) + '" target="_blank" rel="noopener sponsored nofollow" class="wl-rakuten-btn">詳しく見る →</a>' : ''}
+          </div>
+          <button class="wl-del" onclick="removeItem(${i})">削除</button>
+        </div>`).join('') +
+      '</div>' + totalBar;
+
+    // 今月のおすすめ
+    loadMonthly();
+  }
+
+  function removeItem(idx) {
+    const list = loadWishlist();
+    list.splice(idx, 1);
+    saveWishlist(list);
+  }
+
+  // products.json 読み込み（TOPページと同一ロジック）
+  // ★DBの唯一の出口：却下品・非表示品はここで落とす。保存済みお気に入りの金額表示は別フェッチなので影響なし
+  let _dbCache = null;
+  async function loadRankingDb() {
+    if (_dbCache) return _dbCache;
+    // ?v=Date.now() 廃止（2026-07-09）。max-age=600 のブラウザキャッシュを効かせる
+    const res = await fetch('data/products.json');
+    const d = await res.json();
+    _dbCache = (d.products || []).filter(p => p.displayLayer === 'standard' && !p.hideAffiliate);
+    return _dbCache;
+  }
+
+  // ===== 今月のおすすめ（TOPページ index.html の loadMonthlyHighlight と同一ロジック）=====
+  // ※選定ロジックの正本は index.html。仕様変更時は両方を必ず合わせること（[[feedback_furusato_dup_search_code]]）
+  const MONTHS = [
+    { mn:1,  kws:['日本酒','ワイン','焼酎'],   tip:'年間の食卓計画はここからスタート。定期便で、上質な品を毎月確保' },
+    { mn:2,  kws:['カニ','海鮮','魚介'],       tip:'冬の最盛期。身入りのよい極上カニを、在庫豊富な今の時期に確実に確保' },
+    { mn:3,  kws:['宿泊券'],                   tip:'春の旅行計画を先取り。GW・夏休みに使える高級旅館の宿泊券を余裕をもって確保' },
+    { mn:4,  kws:['日本酒','ワイン','スイーツ'], tip:'春の新酒が出揃う時期。蔵元直送の限定酒や春食材との厳選ペアリングを楽しむ' },
+    { mn:5,  kws:['ビール','魚介','スイーツ'], tip:'ビールの季節が始まる。限定醸造のプレミアム地ビールセットを逃さず確保' },
+    { mn:6,  kws:['うなぎ','魚介','果物'],     tip:'🥬🍑旬の野菜・フルーツたち。鮮度を保った高級食材が毎月届く計画を。' },
+    { mn:7,  kws:['うなぎ','魚介','果物'],     tip:'土用の丑を前に最高の状態で確保。養殖場直送の極上うなぎを先行予約' },
+    { mn:8,  kws:['宿泊券','スイーツ','果物'], tip:'来年のGW・春旅行の人気枠を余裕で確保。予約困難な宿も今なら選べる' },
+    { mn:9,  kws:['お米','工芸品','魚介'],     tip:'新米が出回る最良の時期。農家直送のブランド米を鮮度最高の今に' },
+    { mn:10, kws:['黒毛和牛','お米','魚介'],   tip:'秋の旬食材ピーク。松茸・黒毛和牛をまとめて確保できる最後の機会' },
+    { mn:11, kws:['黒毛和牛','カニ','ワイン'], tip:'最重要月。年末ラッシュ前に冷凍保管できる高級部位を先手で確実に押さえる' },
+    { mn:12, kws:['カタログギフト'],          tip:'残り枠を賢く活用。無期限ポイントで来年の贅沢旅行を今から設計' },
+  ];
+  // JST（UTC+9）で現在月を取得し、対応するMONTHSエントリを返す
+  function getCurrentMonthEntry() {
+    const jst = new Date(Date.now() + 9 * 3600 * 1000);
+    const month = jst.getUTCMonth() + 1;
+    return MONTHS.find(m => m.mn === month) || MONTHS[0];
+  }
+  const DB_CAT_MAP = {
+    '黒毛和牛': '牛肉', 'カニ': 'カニ', '海鮮': '海鮮', '宿泊券': '宿泊券',
+    '米': 'お米', 'お米': 'お米', '家電': '家電', '魚介': '魚介', 'うなぎ': 'うなぎ',
+    'ビール': 'ビール', '日本酒': '日本酒', '焼酎': '焼酎', 'ウイスキー': 'ウイスキー', 'ワイン': 'ワイン',
+    'スイーツ': 'スイーツ', '果物': '果物', '野菜': '野菜', '工芸品': '工芸品',
+    'カタログギフト': 'あとからセレクト', 'あとからセレクト': 'あとからセレクト',
+    '加工食品': '加工食品', '調味料': '調味料', 'その他': 'その他'
+  };
+  const NON_FOOD_KEYWORDS = new Set(['宿泊券', '家電', '工芸品', '食器', 'ファッション', '日用品', '家具・インテリア', '寝具', '鞄', 'スポーツ']);
+  // 直近2ヶ月以内発送判定（6月の野菜・果物統合用・index.html と同一）
+  function shipsWithinTwoMonths(name) {
+    const WITHIN = new Set([6, 7, 8]);
+    const yearMonthPat = /(\d{4})年\s*(\d{1,2})月/g;
+    let ym, yearMonths = [];
+    while ((ym = yearMonthPat.exec(name)) !== null) {
+      yearMonths.push([parseInt(ym[1]), parseInt(ym[2])]);
+    }
+    if (yearMonths.length) {
+      const [yr, mo] = yearMonths.reduce((a, b) => (a[0] * 12 + a[1] <= b[0] * 12 + b[1] ? a : b));
+      if (yr === 2026 && WITHIN.has(mo)) return true;
+      if (yr === 2026 && mo > 8) return false;
+      if (yr >= 2027) return false;
+    }
+    const monthShipPat = /(\d{1,2})月(?:上旬|中旬|下旬)?(?:\s*[〜～~-]\s*\d{1,2}月(?:上旬|中旬|下旬)?(?:\d{1,2}日)?)?\s*(?:頃発送|発送予定|以降(?:順次)?発送|発送|出荷|以降)/g;
+    let ms;
+    while ((ms = monthShipPat.exec(name)) !== null) {
+      return WITHIN.has(parseInt(ms[1]));
+    }
+    if (/マスカット/.test(name) || /梨/.test(name.replace(/山梨/g, ''))) return false;
+    if (/先行予約/.test(name)) return false;
+    return true;
+  }
+
+  // ===== 同一シリーズ判定（今月のおすすめ・同シリーズ1件制限 2026-07-23・index.html と同一）=====
+  function seriesNormalize(name) {
+    return String(name || '').replace(/【[^】]*】/g, '').replace(/[\s（）()『』「」［］\[\]《》＜＞<>〈〉・、。～〜]/g, '');
+  }
+  function isSameSeries(a, b) {
+    const s = seriesNormalize(a.name), t = seriesNormalize(b.name);
+    if (!s || !t) return false;
+    const short = s.length <= t.length ? s : t;
+    const long = s.length <= t.length ? t : s;
+    for (let i = 0; i + 8 <= short.length; i++) {
+      if (long.includes(short.slice(i, i + 8))) return true;
+    }
+    return false;
+  }
+
+  async function loadMonthly() {
+    const entry = getCurrentMonthEntry();
+    const mo = entry.mn;
+    { const _lbl = document.getElementById('wl-month-label'); if (_lbl) _lbl.textContent = mo; }
+    const container = document.getElementById('wl-monthly-result');
+    try {
+      const all = await loadRankingDb();
+
+      let items;
+      // 12月は「あとからセレクト」カテゴリのみ（あとから選べるギフト＋ふるなびトラベル）
+      if (mo === 12) {
+        items = all
+          .filter(p => p.category === 'あとからセレクト')
+          .sort((a, b) => (b.price || 0) - (a.price || 0))
+          .slice(0, 6);
+      } else {
+        // 1) season.bestMonths に今月が含まれる商品を優先（家電・宿泊券はその月の kws に明示時のみ）
+        const allowedCats = new Set((entry.kws || []).map(k => DB_CAT_MAP[k]).filter(Boolean));
+        let picks = all.filter(p => {
+          if (!p.season || !Array.isArray(p.season.bestMonths) || !p.season.bestMonths.includes(mo)) return false;
+          if (NON_FOOD_KEYWORDS.has(p.category) && !allowedCats.has(p.category)) return false;
+          return true;
+        });
+        // peakMonth が今月 → 先頭
+        picks.sort((a, b) => (b.season?.peakMonth === mo ? 1 : 0) - (a.season?.peakMonth === mo ? 1 : 0));
+        // 2) kws カテゴリのフォールバック候補を常に用意し、
+        //    同一シリーズ1件制限をかけながら表示上限8件まで埋める
+        //    （旧実装は「季節一致4件以上で補充停止」＝棚が痩せるバグ・同シリーズ制限はSnow指示・2026-07-23）
+        const cats = (entry.kws || []).map(k => DB_CAT_MAP[k]).filter(Boolean);
+        const pickedIds = new Set(picks.map(p => p.id));
+        const kwPicks = all.filter(p => !pickedIds.has(p.id) && (p.categories || [p.category]).some(c => cats.includes(c)));
+        items = [];
+        for (const p of [...picks, ...kwPicks]) {
+          if (items.some(q => isSameSeries(q, p))) continue;
+          items.push(p);
+          if (items.length >= 8) break;
+        }
+        // 6月のみ: 直近2ヶ月以内に届く旬の野菜・果物を同じ棚に統合（Snow指示 2026-06-11）
+        if (mo === 6) {
+          const isVegFruit = p => ['野菜', '果物'].some(c => (p.categories || [p.category]).includes(c));
+          items = items.filter(p => !isVegFruit(p) || shipsWithinTwoMonths(p.name || ''));
+          const ids = new Set(items.map(p => p.id));
+          const vegFruit = all.filter(p => isVegFruit(p) && !ids.has(p.id) && shipsWithinTwoMonths(p.name || ''));
+          items = [...items, ...vegFruit];
+        }
+      }
+      if (!items.length) { container.innerHTML = ''; return; }
+      const wlUrls = new Set(loadWishlist().map(i => i.url));
+      container.innerHTML = items.map(p => {
+        const url = p.tempUrl || '#';
+        const price = p.price ? Number(p.price).toLocaleString() + '円' : '';
+        const img = p.imageUrl
+          ? (/^https?:\/\//i.test(p.imageUrl)
+              ? `<img src="${esc(hiResImage(p.imageUrl))}" alt="${esc(p.name)}" loading="lazy">`
+              : `<picture><source srcset="${esc(p.imageUrl.replace(/\.(jpe?g|png)$/i, '.webp'))}" type="image/webp"><img src="${esc(hiResImage(p.imageUrl))}" alt="${esc(p.name)}" loading="lazy"></picture>`)
+          : '';
+        const isAdded = wlUrls.has(url);
+        return `<div class="product-card" style="position:relative">
+          <button class="wishlist-add-btn${isAdded ? ' added' : ''}"
+            data-name="${esc(p.name)}"
+            data-url="${esc(url)}"
+            data-category="${esc(p.category||'')}"
+            data-price="${esc(String(p.price||''))}"
+            data-image="${esc(p.imageUrl||'')}"
+            onclick="event.stopPropagation();toggleWishlistItem(this)"
+            aria-label="お気に入りに追加"></button>
+          <a href="${esc(buildAffiliateUrl(url))}" target="_blank" rel="noopener sponsored nofollow">
+            ${img}
+            <p class="p-name">${esc(p.name.length > 50 ? p.name.slice(0,50)+'…' : p.name)}</p>
+            ${price ? `<p class="p-price">${price}</p>` : ''}
+            ${fmtUsableVal(p.usableValue, p.price, '0.6rem')}
+            ${p.region ? `<p class="p-review">${esc(p.region)}</p>` : ''}
+            <span class="p-btn">詳しく見る →</span>
+          </a>
+        </div>`;
+      }).join('');
+    } catch(e) {
+      container.innerHTML = '<p style="color:var(--text-muted);font-size:0.85rem">データを読み込めませんでした。</p>';
+    }
+  }
+
+  function toggleWishlistItem(btn) {
+    const name     = btn.dataset.name;
+    const url      = btn.dataset.url;
+    const category = btn.dataset.category || '';
+    const price    = btn.dataset.price || '';
+    const imageUrl = btn.dataset.image || '';
+    let list = loadWishlist();
+    const idx = list.findIndex(i => i.url === url);
+    if (idx >= 0) {
+      list.splice(idx, 1);
+      btn.classList.remove('added');
+    } else {
+      list.push({ name, url, category, price, imageUrl, addedAt: new Date().toISOString() });
+      btn.classList.add('added');
+      showFavToast('❤️お気に入りに<br>追加しました');
+    }
+    saveWishlist(list);
+  }
+
+  function showFavToast(msg) {
+    let t = document.getElementById('wl-fav-toast');
+    if (!t) { t = document.createElement('div'); t.id = 'wl-fav-toast'; t.className = 'fav-toast'; document.body.appendChild(t); }
+    t.innerHTML = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(() => t.classList.remove('show'), 2800);
+  }
+
+  function clearWishlist() {
+    if (!confirm('お気に入りをすべて削除しますか？')) return;
+    localStorage.removeItem(WL_KEY);
+    render();
+  }
+
+  // imageUrl が空のアイテムを3JSONと照合して自動修復
+  async function autoRepairImages() {
+    const list = loadWishlist();
+    if (!list.some(item => !item.imageUrl)) return;
+
+    try {
+      const urlMap = {};
+
+      const dbData = await (await fetch('data/products.json')).json();
+      (dbData.products || []).forEach(p => {
+        if (p.tempUrl && p.imageUrl) urlMap[p.tempUrl] = p.imageUrl;
+      });
+
+      const k24Data = await (await fetch('data/k24_products.json')).json();
+      (Array.isArray(k24Data) ? k24Data : (k24Data.products || [])).forEach(p => {
+        if (p.path && p.img) urlMap['https://www.furusato-tax.jp' + p.path] = p.img;
+      });
+
+      const ptData = await (await fetch('data/pt_products.json')).json();
+      (Array.isArray(ptData) ? ptData : (ptData.products || [])).forEach(p => {
+        if (p.path && p.img) urlMap['https://www.furusato-tax.jp' + p.path] = p.img;
+      });
+
+      let fixed = 0;
+      list.forEach(item => {
+        if (!item.imageUrl && item.url && urlMap[item.url]) {
+          item.imageUrl = urlMap[item.url];
+          fixed++;
+        }
+      });
+      if (fixed > 0) localStorage.setItem(WL_KEY, JSON.stringify(list));
+    } catch(e) {}
+  }
+
+  document.addEventListener('DOMContentLoaded', async () => {
+    const t = document.getElementById('nav-toggle');
+    const l = document.getElementById('nav-links');
+    if (t && l) t.addEventListener('click', function() { this.classList.toggle('open'); l.classList.toggle('open'); });
+    const wl = JSON.parse(localStorage.getItem('furusato_wishlist') || '[]');
+    const b = document.getElementById('nav-quick-badge');
+    if (b && wl.length > 0) { b.textContent = wl.length; b.style.display = 'inline-flex'; }
+    await autoRepairImages();
+    render();
+  });
+  </script>
+
+<img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B40F6+7K35S2+4560+BW8O2" alt="" loading="lazy">
+</body>
+</html>

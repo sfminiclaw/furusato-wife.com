@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>最高級返礼品セレクト｜純金・宿泊券・和牛など高額返礼品｜furusato-wife.com</title>
+  <meta name="description" content="純度99.99%の純金返礼品を中心に、宿泊券・和牛・工芸品・家電など高額ふるさと納税の返礼品を厳選。地金としての価値が残る上質な選択を。">
+  <link rel="canonical" href="https://furusato-wife.com/luxury.html">
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    :root { --gold: #c9912b; --gold-light: #e8c46a; }
+    body { background: #0e1421; color: #f0ebe0; padding-top: 56px; }
+
+    .lx-hero {
+      background: linear-gradient(160deg, #0a0f1e 0%, #1a2540 60%, #2b1f0a 100%);
+      border-bottom: 1px solid rgba(201,145,43,0.3);
+      padding: 3rem 1rem 2.4rem;
+      text-align: center;
+    }
+    .lx-eyebrow {
+      font-size: .75rem;
+      letter-spacing: .2em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: .8rem;
+    }
+    .lx-hero h1 {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      color: var(--gold-light);
+      margin: 0 0 .8rem;
+      line-height: 1.4;
+    }
+    .lx-hero p {
+      font-size: .9rem;
+      color: rgba(240,235,224,.8);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    .lx-wrap { max-width: 860px; margin: 0 auto; padding: 1.8rem 1.5rem 4rem; }
+
+    .lx-back {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      color: var(--gold);
+      text-decoration: none;
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      padding: .45rem 1.1rem;
+      border: 1px solid rgba(201,145,43,.45);
+      border-radius: 2rem;
+      margin-bottom: 1.4rem;
+      opacity: .85;
+      transition: opacity .2s, background .2s;
+    }
+    .lx-back:hover { opacity: 1; background: rgba(201,145,43,.08); }
+    /* lx-wl-link は削除済み（ナビバーに統合） */
+
+    #scroll-top {
+      position: fixed;
+      bottom: 1.6rem;
+      right: 1.4rem;
+      background: var(--gold);
+      color: #1a1100;
+      border: none;
+      border-radius: 2rem;
+      padding: .5rem 1rem;
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s;
+      z-index: 999;
+    }
+    #scroll-top.visible { opacity: 1; pointer-events: auto; }
+    #scroll-top:hover { filter: brightness(1.1); }
+
+    .lx-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      align-items: center;
+      margin-bottom: 1.6rem;
+    }
+    .lx-filter label { font-size: .82rem; color: var(--gold-light); }
+    .lx-filter select {
+      background: #1a2540;
+      border: 1px solid rgba(201,145,43,.4);
+      color: #f0ebe0;
+      padding: .4rem .7rem;
+      border-radius: 6px;
+      font-size: .85rem;
+    }
+
+    .lx-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+
+    .lx-card {
+      background: linear-gradient(145deg, #151e35, #1c2845);
+      border: 1px solid rgba(201,145,43,.25);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color .2s, transform .2s;
+    }
+    .lx-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+    .lx-card img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+    }
+    .lx-card-body { padding: .9rem; flex: 1; display: flex; flex-direction: column; gap: .35rem; }
+    .lx-name {
+      font-weight: 700;
+      font-size: .9rem;
+      line-height: 1.45;
+      color: #f0ebe0;
+    }
+    .lx-price {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 1.1rem;
+      color: var(--gold-light);
+      font-weight: 800;
+    }
+    .lx-price span { font-size: .75rem; color: rgba(240,235,224,.6); }
+    .lx-review { font-size: .78rem; color: rgba(240,235,224,.55); }
+    .lx-btn {
+      margin-top: auto;
+      display: block;
+      text-align: center;
+      background: linear-gradient(90deg, #9a6f1e, #c9912b, #9a6f1e);
+      color: #fff;
+      text-decoration: none;
+      padding: .55rem;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: .82rem;
+      margin-top: .8rem;
+    }
+
+    .lx-note {
+      font-size: .75rem;
+      color: rgba(240,235,224,.45);
+      text-align: center;
+      margin-top: 2rem;
+      line-height: 1.7;
+    }
+    .lx-loading {
+      text-align: center;
+      color: var(--gold);
+      padding: 3rem;
+      font-size: .9rem;
+    }
+    .lx-empty {
+      text-align: center;
+      color: rgba(240,235,224,.5);
+      padding: 3rem;
+      font-size: .9rem;
+    }
+
+    @media (max-width: 600px) {
+      .lx-grid { grid-template-columns: repeat(2, 1fr) !important; gap: .5rem; }
+      .k24-price-banner { flex-direction: column; gap: .6rem; }
+      .k24-editorial-grid { grid-template-columns: repeat(2, 1fr) !important; gap: .5rem; }
+
+      /* ===== モバイル：カード内テキスト折れ対策（2026-07-08 Snow実機バグ修正） ===== */
+      .lx-card-body { padding: .6rem; gap: .25rem; }
+      .lx-name { font-size: .78rem; line-height: 1.35; }
+      .lx-price { font-size: .92rem; white-space: normal; word-break: break-word; }
+      .lx-price span { font-size: .68rem; }
+      .lx-btn { font-size: .72rem; padding: .5rem .3rem; white-space: normal; line-height: 1.3; }
+      .lx-review { font-size: .68rem; }
+
+      .k24-ec-body { padding: .55rem; gap: .22rem; }
+      .k24-ec-name { font-size: .76rem; line-height: 1.35; }
+      .k24-ec-donation { font-size: .8rem; white-space: normal; word-break: break-word; }
+      .k24-ec-donation span { font-size: .66rem; }
+      .k24-ec-goldval { font-size: .62rem; }
+      .k24-ec-btn { font-size: .7rem; padding: .48rem .3rem; white-space: normal; line-height: 1.3; }
+      .k24-ec-badge, .k24-trust-badge { font-size: .58rem; padding: .18rem .5rem; margin-left: .5rem; margin-right: .5rem; }
+    }
+
+    /* ===== K24純金セクション ===== */
+    .k24-extra { display: none; margin-bottom: 1.4rem; }
+
+    .k24-price-banner {
+      background: linear-gradient(135deg, #111926 0%, #1b1507 100%);
+      border: 1px solid rgba(201,145,43,.5);
+      border-radius: 10px;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1.8rem;
+      margin-bottom: 1.6rem;
+      flex-wrap: wrap;
+    }
+    .k24-price-eyebrow {
+      font-size: .68rem; letter-spacing: .18em;
+      color: rgba(240,235,224,.5); text-transform: uppercase; margin-bottom: .2rem;
+    }
+    .k24-price-value {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 1.9rem; color: var(--gold-light); font-weight: 800; line-height: 1;
+    }
+    .k24-price-unit { font-size: .8rem; color: rgba(240,235,224,.55); margin-left: .2rem; }
+    .k24-price-source { font-size: .7rem; color: var(--gold); opacity: .85; margin-bottom: .2rem; }
+    .k24-price-date { font-size: .68rem; color: rgba(240,235,224,.38); }
+
+    .k24-section-label {
+      font-size: .72rem; letter-spacing: .18em;
+      color: var(--gold); text-transform: uppercase; margin-bottom: .9rem;
+    }
+    .k24-editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem; margin-bottom: 1.8rem;
+    }
+    .k24-ec {
+      background: linear-gradient(145deg, #0f1623, #181d2c);
+      border: 1px solid rgba(201,145,43,.3);
+      border-radius: 12px; overflow: hidden;
+      display: flex; flex-direction: column;
+      transition: border-color .3s;
+    }
+    .k24-ec:hover { border-color: var(--gold); }
+    .k24-ec-img {
+      width: 100%; aspect-ratio: 4/3; overflow: hidden;
+      background: linear-gradient(135deg, #1a1407 0%, #2a2010 100%);
+    }
+    .k24-ec-img img {
+      width: 100%; height: 100%; object-fit: contain; object-position: center; opacity: .9;
+      transition: transform .4s;
+    }
+    .k24-ec:hover .k24-ec-img img { transform: scale(1.04); }
+    .k24-ec-img--placeholder {
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #3d2b00 0%, #7a5a10 50%, #3d2b00 100%);
+    }
+    .k24-ec-img--placeholder span {
+      font-family: "Shippori Mincho B1", serif;
+      font-size: 2.6rem; font-weight: 800;
+      color: var(--gold-light); letter-spacing: .2em; opacity: .75;
+    }
+    .k24-ec-badge {
+      font-size: .62rem; letter-spacing: .12em; color: var(--gold);
+      background: rgba(201,145,43,.15); padding: .22rem .65rem;
+      display: inline-block; margin: .75rem .75rem 0;
+      border-radius: 3px; text-transform: uppercase; width: fit-content;
+    }
+    .k24-ec-body { padding: .75rem; flex: 1; display: flex; flex-direction: column; gap: .3rem; }
+    .k24-ec-name { font-weight: 700; font-size: .88rem; color: #f0ebe0; line-height: 1.45; }
+    .k24-ec-pref { font-size: .7rem; color: rgba(240,235,224,.5); }
+    .k24-ec-donation { font-size: .92rem; font-weight: 700; color: var(--gold-light); }
+    .k24-ec-donation span { font-size: .75rem; font-weight: 400; color: rgba(240,235,224,.6); }
+    .k24-ec-goldval { font-size: .72rem; color: rgba(201,145,43,.7); margin-top: .15rem; }
+    .k24-ec-calc {
+      background: rgba(201,145,43,.1); border: 1px solid rgba(201,145,43,.25);
+      border-radius: 6px; padding: .3rem .6rem;
+      font-size: .73rem; color: var(--gold-light); margin-top: .25rem;
+    }
+    .k24-ec-note { font-size: .65rem; color: rgba(240,235,224,.35); line-height: 1.5; margin-top: auto; padding-top: .35rem; }
+    .k24-ec-btn {
+      margin-top: .75rem; display: block; text-align: center;
+      background: linear-gradient(90deg, #6b4a12, #9a6f1e, #6b4a12);
+      color: #fff; text-decoration: none; padding: .52rem;
+      border-radius: 7px; font-weight: 700; font-size: .8rem;
+    }
+    .k24-market-label {
+      font-size: .72rem; letter-spacing: .18em;
+      color: rgba(240,235,224,.4); text-transform: uppercase;
+      border-top: 1px solid rgba(201,145,43,.15);
+      padding-top: 1.2rem; margin-bottom: .9rem;
+    }
+
+    /* ===== K24 ソートバー ===== */
+    .k24-sort-bar {
+      display: flex; align-items: center; gap: .6rem;
+      margin-bottom: 1.2rem; flex-wrap: wrap;
+    }
+    .k24-sort-label { font-size: .8rem; color: rgba(240,235,224,.45); }
+    .k24-sort-btn {
+      background: none;
+      border: 1px solid rgba(201,145,43,.3);
+      color: rgba(240,235,224,.55);
+      padding: .3rem .85rem; border-radius: 20px;
+      cursor: pointer; font-size: .78rem;
+      transition: all .2s;
+    }
+    .k24-sort-btn.active {
+      background: rgba(201,145,43,.18);
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+    .k24-sort-btn:hover:not(.active) {
+      border-color: rgba(201,145,43,.55);
+      color: rgba(240,235,224,.85);
+    }
+
+    /* ===== K24 信頼バッジ（3種） ===== */
+    .k24-trust-badge {
+      font-size: .62rem; letter-spacing: .1em; font-weight: 700;
+      color: #fff; padding: .22rem .7rem;
+      display: inline-block; margin: .6rem .75rem 0;
+      border-radius: 3px; width: fit-content;
+    }
+    .k24-trust-mint  { background: #2e7d52; }
+    .k24-trust-cert  { background: #1e4d8a; }
+    .k24-trust-brand { background: #8b6914; }
+
+    /* ===== K24 計算欄・重量不明版 ===== */
+    .k24-ec-calc--none {
+      font-size: .7rem; color: rgba(240,235,224,.28);
+      font-style: italic; margin-top: .25rem;
+    }
+
+    /* ===== K24 但し書き ===== */
+    .k24-disclaimer {
+      font-size: .74rem; color: rgba(240,235,224,.42);
+      background: rgba(201,145,43,.05);
+      border: 1px solid rgba(201,145,43,.15);
+      border-radius: 8px; padding: .9rem 1.1rem;
+      line-height: 1.85; margin-top: 1.4rem;
+    }
+    .k24-disclaimer p { margin: .15rem 0; }
+    .k24-disclaimer strong { color: rgba(240,235,224,.72); }
+
+    .k24-cat-bar { display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.9rem; }
+    .k24-cat-btn { background:none;border:1px solid rgba(201,145,43,.25);color:rgba(240,235,224,.5);padding:.28rem .75rem;border-radius:20px;cursor:pointer;font-size:.75rem;transition:all .2s; }
+    .k24-cat-btn.active { background:rgba(201,145,43,.15);border-color:var(--gold);color:var(--gold-light); }
+    .pt-section-hd { background:linear-gradient(135deg,#111926 0%,#0d1219 100%);border:1px solid rgba(180,190,210,.3);border-radius:10px;padding:1rem 1.5rem;margin-bottom:1.6rem; }
+    .pt-section-title { font-family:"Shippori Mincho B1",serif;font-size:1.1rem;color:#c8d8f0;font-weight:800; }
+    .pt-section-sub { font-size:.72rem;color:rgba(200,216,240,.45);margin-top:.25rem; }
+
+    /* ===== お気に入りボタン ===== */
+    .k24-ec { position: relative; }
+    .lx-card { position: relative; }
+    .lx-wishlist-btn {
+      position: absolute; top: .4rem; right: .4rem;
+      width: 36px; height: 36px; border-radius: 50%;
+      background: rgba(14,20,33,.8); border: 1.5px solid rgba(201,145,43,.55);
+      font-size: 1rem; padding: 0; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      z-index: 2; box-shadow: 0 2px 6px rgba(0,0,0,.5);
+      transition: background .2s, transform .2s;
+    }
+    .lx-wishlist-btn:hover { background: rgba(201,145,43,.3); transform: scale(1.1); }
+    .lx-wishlist-btn.added { background: rgba(201,145,43,.45); border-color: var(--gold); }
+    .lx-wishlist-btn::before { content: '♥'; color: rgba(240,235,224,.4); font-size: 1.4rem; line-height: 1; }
+    .lx-wishlist-btn.added::before { content: '♥'; color: #e63946; font-size: 1.4rem; line-height: 1; }
+    .lx-fav-toast {
+      position: fixed;
+      background: #1a2540; color: #f0ebe0;
+      border: 1px solid var(--gold);
+      padding: .65rem 1.4rem; border-radius: 14px;
+      font-size: .88rem; font-weight: 700; text-align: center; line-height: 1.5;
+      box-shadow: 0 4px 16px rgba(0,0,0,.5);
+      z-index: 9999; opacity: 0;
+      transition: opacity .25s, transform .25s;
+      pointer-events: none;
+      /* PC: top-right */
+      top: 72px; right: 20px;
+      transform: translateY(-8px);
+    }
+    .lx-fav-toast.show { opacity: 1; transform: translateY(0); }
+    @media (max-width: 767px) {
+      .lx-fav-toast { top: auto; right: auto; bottom: 5rem; left: 50%; transform: translateX(-50%) translateY(8px); }
+      .lx-fav-toast.show { transform: translateX(-50%) translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 固定ナビゲーション -->
+  <nav class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">AI ふるさと納税</a>
+      <div class="nav-right">
+        <div class="nav-quick-icons">
+          <a href="products.html" class="nav-quick-icon nav-quick-search" aria-label="AI縦断検索">
+            <span class="nav-quick-label">AI縦断</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </a>
+          <a href="wishlist.html" class="nav-quick-icon" aria-label="お気に入り">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span class="nav-quick-badge" id="nav-quick-badge"></span>
+          </a>
+        </div>
+        <button class="nav-hamburger" id="nav-toggle" aria-label="メニューを開く">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#scheduler">AIスケジューラー</a></li>
+        <li><a href="products.html">AI縦断<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-left:2px"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></a></li>
+        <li><a href="index.html#articles">ガイド記事</a></li>
+        <li><a href="https://www.instagram.com/tsuma_no_furusato/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;display:inline-block"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+        <li><a href="wishlist.html" id="nav-wl-menu">❤️ お気に入り</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="lx-hero">
+    <p class="lx-eyebrow">Luxury Selection</p>
+    <h1>最高級返礼品セレクト</h1>
+    <p>上質を知る方のための高額返礼品。<br>純金・純プラチナの造幣局刻印付き、もしくは鑑定書付き。<br>貴金属としての価値が長く残る選択を。<br>他、信頼できるブランドの返礼品を厳選。</p>
+  </div>
+
+  <div class="lx-wrap">
+    <div class="lx-filter">
+      <label>カテゴリ：</label>
+      <select id="lx-cat" onchange="loadLuxury()">
+        <option value="all">全て</option>
+        <option value="k24-special" selected>K24純金・純プラチナ</option>
+        <option value="宿泊券">プレミアム宿泊・レストラン</option>
+        <option value="牛肉">プレミアム和牛</option>
+        <option value="工芸品">工芸品・美術品</option>
+        <option value="家電">高級家電</option>
+        <option value="あとからセレクト">無期限／あとからセレクト</option>
+        <option value="その他">その他</option>
+      </select>
+      <a href="products.html" class="lx-allbtn" style="margin-left:.6rem;display:inline-flex;align-items:center;gap:.3rem;color:var(--gold);text-decoration:none;font-size:.82rem;font-weight:600;border:1px solid rgba(201,145,43,.45);border-radius:2rem;padding:.4rem 1rem;white-space:nowrap;">全返礼品一覧へ →</a>
+      <span id="lx-min-wrap">
+        <label style="margin-left:.6rem">寄付額：</label>
+        <select id="lx-min" onchange="loadLuxury()">
+          <option value="0" selected>すべて</option>
+          <option value="500000">50万円以上</option>
+          <option value="1000000">100万円以上</option>
+        </select>
+      </span>
+    </div>
+
+    <!-- K24純金専用セクション（K24選択時のみ表示） -->
+    <div id="k24-extra" class="k24-extra">
+
+      <!-- 金相場バナー -->
+      <div class="k24-price-banner">
+        <div>
+          <div class="k24-price-eyebrow">田中貴金属 純金(K24)買取価格</div>
+          <div>
+            <span class="k24-price-value" id="k24-price-val">¥25,160</span><span class="k24-price-unit"> / g</span>
+          </div>
+        </div>
+        <div>
+          <div class="k24-price-source">田中貴金属工業（gold.tanaka.co.jp）</div>
+          <div class="k24-price-date" id="k24-price-date">2026/06/04 更新 ・ 参考値につき変動があります</div>
+        </div>
+      </div>
+
+      <!-- ソート切替 -->
+      <div class="k24-sort-bar">
+        <span class="k24-sort-label">並び順：</span>
+        <button class="k24-sort-btn active" id="k24-sort-trust" onclick="sortK24('trust')">信頼性順</button>
+        <button class="k24-sort-btn" id="k24-sort-rate" onclick="sortK24('rate')">資産価値の高い順</button>
+        <button class="k24-sort-btn" id="k24-sort-price" onclick="sortK24('price')">寄付額高い順</button>
+        <button class="k24-sort-btn" id="k24-sort-price_asc" onclick="sortK24('price_asc')">寄付額低い順</button>
+      </div>
+
+      <!-- カテゴリフィルター -->
+      <div class="k24-cat-bar">
+        <button class="k24-cat-btn active" onclick="setK24Cat('all')">すべて</button>
+        <button class="k24-cat-btn" onclick="setK24Cat('necklace')">ネックレス</button>
+        <button class="k24-cat-btn" onclick="setK24Cat('koban')">小判・コイン</button>
+        <button class="k24-cat-btn" onclick="setK24Cat('bracelet')">ブレスレット</button>
+        <button class="k24-cat-btn" onclick="setK24Cat('pendant')">ペンダント</button>
+        <button class="k24-cat-btn" onclick="setK24Cat('figurine')">置物・フィギュア</button>
+        <button class="k24-cat-btn" onclick="setK24Cat('ring')">リング</button>
+        <button class="k24-cat-btn" onclick="setK24Cat('other')">その他</button>
+        <button class="k24-cat-btn" onclick="setK24Cat('pt')">純プラチナ</button>
+      </div>
+
+      <div class="k24-editorial-grid" id="k24-grid">
+        <div class="lx-loading">読み込み中…</div>
+      </div><!-- #k24-grid -->
+
+      <!-- 但し書き（必須表示） -->
+      <div class="k24-disclaimer">
+        <p>※ 表示している評価額は田中貴金属工業の当日純金(K24)買取価格を基準とした参考値であり、金価格の変動や買取業者の手数料等により実際の換価額と異なる場合があります。将来の値上がりを保証するものではありません。</p>
+        <p>※ <strong>高額の純金返礼品は一時所得課税の対象となる場合があります</strong>（年間の他の一時所得と合算して50万円超の場合）。寄付前に税理士等へのご相談を推奨します。</p>
+        <p>※ 本サイトはふるさと納税返礼品の紹介であり、金地金の購入・売却を勧誘するものではありません。</p>
+      </div>
+
+    </div>
+
+    <!-- 和牛専用ソートバー -->
+    <div id="db-sort-bar" class="k24-sort-bar" style="display:none;">
+      <span class="k24-sort-label">並び順：</span>
+      <button class="k24-sort-btn active" id="dbs-price" onclick="setDbSort('price')">寄付額高い順</button>
+      <button class="k24-sort-btn" id="dbs-price_asc" onclick="setDbSort('price_asc')">寄付額低い順</button>
+      <button class="k24-sort-btn" id="dbs-weight" onclick="setDbSort('weight')">重量多い順</button>
+      <button class="k24-sort-btn" id="dbs-cut" onclick="setDbSort('cut')">部位順</button>
+      <button class="k24-sort-btn" id="dbs-grade" onclick="setDbSort('grade')">A5ランク→A3ランク順</button>
+      <button class="k24-sort-btn" id="dbs-teikin" onclick="setDbSort('teikin')">定期便のみ</button>
+    </div>
+
+    <!-- 宿泊専用ソートバー -->
+    <div id="stay-sort-bar" class="k24-sort-bar" style="display:none;">
+      <span class="k24-sort-label">並び順：</span>
+      <button class="k24-sort-btn active" id="stay-price" onclick="setDbSort('price')">金額の高い順</button>
+      <button class="k24-sort-btn" id="stay-price_asc" onclick="setDbSort('price_asc')">金額の低い順</button>
+      <span class="k24-sort-label" style="margin-left:.8rem;">種類：</span>
+      <button class="k24-cat-btn active" id="stay-sub-all" onclick="setStaySub('all')">すべて</button>
+      <button class="k24-cat-btn" id="stay-sub-stay" onclick="setStaySub('stay')">宿泊</button>
+      <button class="k24-cat-btn" id="stay-sub-dining" onclick="setStaySub('dining')">レストラン</button>
+    </div>
+
+    <div id="lx-grid" class="lx-grid">
+      <div class="lx-loading">最高級品を検索中…</div>
+    </div>
+  </div>
+
+  <script>
+    const APP_ID   = '3566c7ad-e2fb-4da0-8129-4c7700175c18';
+    const AFF_ID   = '5437f6a6.17f23f2a.5437f6a7.256c4bc1';
+
+    const WL_KEY = 'furusato_wishlist';
+    function loadWishlist() {
+      try { return JSON.parse(localStorage.getItem(WL_KEY) || '[]'); } catch(e) { return []; }
+    }
+    function saveWishlist(list) {
+      localStorage.setItem(WL_KEY, JSON.stringify(list));
+      updateLxWlLink();
+    }
+    function updateLxWlLink() {
+      const n = loadWishlist().length;
+      const badge = document.getElementById('nav-quick-badge');
+      if (badge) { badge.textContent = n; badge.style.display = n > 0 ? 'inline-flex' : 'none'; }
+      const menu = document.getElementById('nav-wl-menu');
+      if (menu) menu.innerHTML = n > 0 ? '❤️ お気に入り<span class="wishlist-badge visible">' + n + '</span>' : '❤️ お気に入り';
+    }
+    function toggleWishlistItem(btn) {
+      const name = btn.dataset.name, url = btn.dataset.url;
+      const category = btn.dataset.category || '', price = btn.dataset.price || '';
+      let list = loadWishlist();
+      const idx = list.findIndex(i => i.url === url);
+      if (idx >= 0) {
+        list.splice(idx, 1);
+        btn.classList.remove('added');
+      } else {
+        list.push({ name, url, category, price, addedAt: new Date().toISOString() });
+        btn.classList.add('added');
+        showFavToast('❤️お気に入りに<br>追加しました');
+      }
+      saveWishlist(list);
+    }
+    let _favToastTimer = null;
+    function showFavToast(msg) {
+      let t = document.getElementById('lx-fav-toast');
+      if (!t) { t = document.createElement('div'); t.id = 'lx-fav-toast'; t.className = 'lx-fav-toast'; document.body.appendChild(t); }
+      t.innerHTML = msg;
+      requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add('show')));
+      clearTimeout(_favToastTimer);
+      _favToastTimer = setTimeout(() => t.classList.remove('show'), 1600);
+    }
+
+    function esc(s) {
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    // A8.net アフィリエイトリンク変換（ふるさとチョイス提携・2026-07-07）
+    // www.furusato-tax.jp のURL（フルURL or パス）ならA8ディープリンクに包む。それ以外はそのまま返す。
+    function buildAffiliateUrl(url) {
+      if (typeof url !== 'string' || !url) return '#'; // 非文字列(壊れたaffiliateRefs等)で全カード描画が落ちるのを防ぐ防御ガード（2026-07-08）
+      const A8MAT = '4B40F6+7K35S2+4560+BW8O2';
+      let fullUrl = url;
+      if (url.startsWith('/')) fullUrl = 'https://www.furusato-tax.jp' + url;
+      if (!/^https?:\/\/(www\.)?furusato-tax\.jp/i.test(fullUrl)) return url;
+      return 'https://px.a8.net/svt/ejp?a8mat=' + A8MAT + '&a8ejpredirect=' + encodeURIComponent(fullUrl);
+    }
+
+    let currentGoldPrice = 25160;
+    let currentPtPrice = 10329;
+    let k24Products = [], ptProducts = [];
+    let k24Cat = 'all', k24SortMode = 'trust';
+    let _currentDbSort = 'price';
+
+    function renderCard(item, price, catLabel) {
+      const badgeCls = item.badge==='brand' ? 'k24-trust-brand' : 'k24-trust-mint';
+      const badgeTxt = item.badge==='brand' ? '大手ブランド' : '造幣局刻印';
+      const imgHtml  = item.img ? `<img src="${esc(item.img)}" alt="${esc(item.name)}" loading="lazy">` : '<span>K24</span>';
+      const imgCls   = item.img ? '' : ' k24-ec-img--placeholder';
+      const donFmt = item.donation.toLocaleString() + '円';
+      const goldMan = (price > 0 && item.weight) ? (item.weight * price / 10000).toFixed(1) : null;
+      const goldPct = goldMan && item.donation ? Math.round(parseFloat(goldMan) * 10000 / item.donation * 100) : null;
+      const goldLine = goldMan ? `<div class="k24-ec-goldval">約${goldMan}万円相当（目安・寄付額の約${goldPct}%）</div>` : '';
+      const wlUrl = 'https://www.furusato-tax.jp' + item.path;
+      const wlAdded = loadWishlist().some(i => i.url === wlUrl) ? ' added' : '';
+      const wlBtn = `<button class="lx-wishlist-btn${wlAdded}" title="お気に入り" data-name="${esc(item.name)}" data-url="${esc(wlUrl)}" data-category="${esc(catLabel||'K24純金')}" data-price="${esc(String(item.donation))}" data-image="${esc(item.img||'')}" onclick="toggleWishlistItem(this)"></button>`;
+      return `<div class="k24-ec" data-trust="${item.trust||99}" data-weight="${item.weight||''}" data-donation="${item.donation}">
+  ${wlBtn}
+  <div class="k24-ec-img${imgCls}">${imgHtml}</div>
+  <span class="k24-trust-badge ${badgeCls}">${badgeTxt}</span>
+  <div class="k24-ec-body">
+    <div class="k24-ec-name">${esc(item.name)}</div>
+    <div class="k24-ec-donation">${donFmt}<span> 寄付</span></div>
+    ${goldLine}
+    <a href="${esc(buildAffiliateUrl(wlUrl))}" class="k24-ec-btn" target="_blank" rel="noopener sponsored nofollow">ふるさとチョイスで見る →</a>
+  </div>
+</div>`;
+    }
+
+    function _sortK24Items(items, priceRef) {
+      if (k24SortMode === 'price') {
+        return [...items].sort((a, b) => (b.donation||0) - (a.donation||0));
+      } else if (k24SortMode === 'price_asc') {
+        return [...items].sort((a, b) => (a.donation||0) - (b.donation||0));
+      } else if (k24SortMode === 'rate') {
+        return [...items].sort((a, b) => {
+          const rA = a.weight ? a.weight * priceRef / a.donation : -1;
+          const rB = b.weight ? b.weight * priceRef / b.donation : -1;
+          return rB - rA;
+        });
+      }
+      return [...items].sort((a, b) => (a.trust||999) - (b.trust||999));
+    }
+
+    function renderK24Grid() {
+      const grid = document.getElementById('k24-grid');
+      if (!grid) return;
+      if (k24Cat === 'pt') {
+        const pts = _sortK24Items(ptProducts, currentPtPrice);
+        grid.innerHTML = pts.length
+          ? pts.map(it => renderCard(it, currentPtPrice, '純プラチナ')).join('')
+          : '<div class="lx-loading">読み込み中…</div>';
+        return;
+      }
+      if (!k24Products.length) return;
+      let items = k24Cat === 'all' ? k24Products : k24Products.filter(it => it.category === k24Cat);
+      items = _sortK24Items(items, currentGoldPrice);
+      const label = document.getElementById('k24-section-label');
+      if (label) label.textContent = `K24 純金返礼品 — ${items.length}点${k24Cat!=='all'?'（カテゴリ絞込）':'・造幣局刻印つき'}`;
+      grid.innerHTML = items.length
+        ? items.map(it => renderCard(it, currentGoldPrice, 'K24純金')).join('')
+        : '<div class="lx-empty">このカテゴリの商品はありません</div>';
+    }
+
+    function renderPtGrid() {
+      const grid = document.getElementById('pt-grid');
+      if (!grid || !ptProducts.length) return;
+      grid.innerHTML = ptProducts.map(it => {
+        const imgHtml = it.img ? `<img src="${esc(it.img)}" alt="${esc(it.name)}" loading="lazy">` : '<span>Pt</span>';
+        const imgCls  = it.img ? '' : ' k24-ec-img--placeholder';
+        const donFmt  = it.donation.toLocaleString() + '円';
+        const ptMan = (currentPtPrice > 0 && it.weight) ? (it.weight * currentPtPrice / 10000).toFixed(1) : null;
+        const ptPct = ptMan && it.donation ? Math.round(parseFloat(ptMan) * 10000 / it.donation * 100) : null;
+        const ptLine = ptMan ? `<div class="k24-ec-goldval">約${ptMan}万円相当（目安・寄付額の約${ptPct}%）</div>` : '';
+        return `<div class="k24-ec" data-donation="${it.donation}">
+  <div class="k24-ec-img${imgCls}">${imgHtml}</div>
+  <span class="k24-trust-badge k24-trust-mint">造幣局刻印</span>
+  <div class="k24-ec-body">
+    <div class="k24-ec-name">${esc(it.name)}</div>
+    <div class="k24-ec-donation">${donFmt}<span> 寄付</span></div>
+    ${ptLine}
+    <a href="${esc(buildAffiliateUrl('https://www.furusato-tax.jp' + it.path))}" class="k24-ec-btn" target="_blank" rel="noopener sponsored nofollow">ふるさとチョイスで見る →</a>
+  </div>
+</div>`;
+      }).join('');
+    }
+
+    function setK24Cat(cat) {
+      k24Cat = cat;
+      document.querySelectorAll('.k24-cat-btn').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('onclick').includes(`'${cat}'`));
+      });
+      renderK24Grid();
+    }
+
+    function sortK24(mode) {
+      k24SortMode = mode;
+      ['trust','rate','price','price_asc'].forEach(m => {
+        const btn = document.getElementById('k24-sort-' + m);
+        if (btn) btn.classList.toggle('active', m === mode);
+      });
+      renderK24Grid();
+    }
+
+    async function loadK24Products() {
+      try {
+        const r = await fetch('data/k24_products.json');
+        k24Products = (await r.json()).filter(it => !it.hidden);
+        renderK24Grid();
+      } catch(e) { console.error('k24 load failed', e); }
+    }
+
+    async function loadPtProducts() {
+      try {
+        const r = await fetch('data/pt_products.json');
+        ptProducts = (await r.json()).filter(it => !it.hidden);
+        renderPtGrid();
+      } catch(e) { console.error('pt load failed', e); }
+    }
+
+    async function loadGoldPrice() {
+      try {
+        const r = await fetch('data/gold_price.json');
+        const d = await r.json();
+        currentGoldPrice = d.price;
+        const valEl  = document.getElementById('k24-price-val');
+        if (valEl)  valEl.textContent  = '¥' + d.price.toLocaleString();
+        const dateEl = document.getElementById('k24-price-date');
+        if (dateEl) dateEl.textContent = d.date + ' 更新 ・ 参考値につき変動があります';
+        renderK24Grid();
+      } catch(e) {
+        renderK24Grid();
+      }
+    }
+
+    async function loadPtPrice() {
+      try {
+        const r = await fetch('data/pt_price.json');
+        const d = await r.json();
+        currentPtPrice = d.price;
+        renderPtGrid();
+      } catch(e) {
+        renderPtGrid();
+      }
+    }
+
+    let _dbCache = null;
+
+    async function loadDbProducts() {
+      if (_dbCache) return _dbCache;
+      // ?v=Date.now() 廃止（2026-07-09）。max-age=600 のブラウザキャッシュを効かせる
+      const r = await fetch('data/products.json');
+      const d = await r.json();
+      // ★DBの唯一の出口：却下品・非表示品はここで落とす（全セクション共通の安全弁）
+      _dbCache = (d.products || []).filter(p => p.displayLayer === 'standard' && !p.hideAffiliate);
+      return _dbCache;
+    }
+
+    function _weightG(name) {
+      const gt = name.match(/(\d+)\s*g\s*[×x]\s*(\d+)/);
+      const mt = name.match(/(\d+(?:\.\d+)?)\s*kg/i);
+      const gs = name.match(/(\d+)\s*g/);
+      if (gt) return parseInt(gt[1]) * parseInt(gt[2]);
+      if (mt) return parseFloat(mt[1]) * 1000;
+      if (gs) return parseInt(gs[1]);
+      return 0;
+    }
+    function _gradeNum(name) {
+      if (/A5|5等級/.test(name)) return 5;
+      if (/A4|4等級/.test(name)) return 4;
+      if (/A3|3等級/.test(name)) return 3;
+      return 0;
+    }
+    const _CUT = {'サーロイン':9,'ヒレ':8,'リブロース':7,'ロース':6,'カルビ':5,'赤身':4,'バラ':3,'すき焼き':2,'焼肉':1,'ミンチ':0};
+    function _cutRank(name) {
+      for (const [k, v] of Object.entries(_CUT)) if (name.includes(k)) return v;
+      return -1;
+    }
+    function _teikinCount(name) {
+      const m = name.match(/全(\d+)回/) || name.match(/(\d+)回/) || name.match(/(\d+)[ヶか]月/);
+      return m ? parseInt(m[1]) : 99;
+    }
+    function setDbSort(mode) {
+      _currentDbSort = mode;
+      const sortBtns = {
+        'dbs-price':'price','dbs-price_asc':'price_asc','dbs-weight':'weight',
+        'dbs-cut':'cut','dbs-grade':'grade','dbs-teikin':'teikin',
+        'stay-price':'price','stay-price_asc':'price_asc'
+      };
+      for (const [id, m] of Object.entries(sortBtns)) {
+        const btn = document.getElementById(id);
+        if (btn) btn.classList.toggle('active', m === mode);
+      }
+      loadLuxury();
+    }
+
+    // 宿泊券カテゴリ内の宿泊／レストラン判定（2026-06-18確定方針を踏襲）
+    // 神戸2施設＝宿泊・レストラン両方に表示／「泊」を含めば宿泊（1泊2食付き＋鉄板焼 等の誤爆防止）／次に食事系キーワード／該当なしは宿泊扱い
+    let _staySub = 'all';
+    function _stayKind(name) {
+      if (/ラ・スイート神戸|神戸みなと温泉/.test(name)) return 'both';
+      if (/泊/.test(name)) return 'stay';
+      return /食事券|お食事|レストラン|ディナー|ランチ|鉄板焼|懐石|割烹|料亭|ダイニング|パーラー/.test(name) ? 'dining' : 'stay';
+    }
+    function setStaySub(mode) {
+      _staySub = mode;
+      ['all', 'stay', 'dining'].forEach(m => {
+        const b = document.getElementById('stay-sub-' + m);
+        if (b) b.classList.toggle('active', m === mode);
+      });
+      loadLuxury();
+    }
+
+    function renderDbCard(p) {
+      const pUrl = (p.affiliateRefs && Object.values(p.affiliateRefs)[0]) || p.tempUrl || '#';
+      const name = p.name.length > 50 ? p.name.slice(0, 50) + '…' : p.name;
+      const priceLine = p.price
+        ? `<div class="lx-price">${p.price.toLocaleString()}円<span> 寄付</span></div>`
+        : `<div class="lx-price" style="visibility:hidden;">—</div>`;
+      const imgHtml = p.imageUrl
+        ? (/^https?:\/\//i.test(p.imageUrl)
+            ? `<img src="${esc(p.imageUrl)}" alt="${esc(p.name)}" loading="lazy" style="width:100%;height:180px;object-fit:contain;background:#1a1208;">`
+            : `<picture><source srcset="${esc(p.imageUrl.replace(/\.(jpe?g|png)$/i, '.webp'))}" type="image/webp"><img src="${esc(p.imageUrl)}" alt="${esc(p.name)}" loading="lazy" style="width:100%;height:180px;object-fit:contain;background:#1a1208;"></picture>`)
+        : `<div style="width:100%;height:180px;background:#1a1208;display:flex;align-items:center;justify-content:center;color:#c9912b;font-size:.85rem;">${esc(p.category||'')}</div>`;
+      const portalLabel = p.portal || 'ふるさとチョイス';
+      const reviewLine = `<div class="lx-review" style="font-size:.8rem;color:#c9b27a;">高評価多数<br>調査日 ${p.lastVerifiedAt || '2026-06-04'}</div>`;
+      const wlAdded = pUrl !== '#' && loadWishlist().some(i => i.url === pUrl) ? ' added' : '';
+      const wlBtn = pUrl !== '#' ? `<button class="lx-wishlist-btn${wlAdded}" title="お気に入り" data-name="${esc(p.name)}" data-url="${esc(pUrl)}" data-category="${esc(p.category||'')}" data-price="${esc(String(p.price||''))}" data-image="${esc(p.imageUrl||'')}" onclick="toggleWishlistItem(this)"></button>` : '';
+      return `<div class="lx-card">
+        ${wlBtn}
+        ${imgHtml}
+        <div class="lx-card-body">
+          <div class="lx-name">${esc(name)}</div>
+          ${priceLine}
+          ${reviewLine}
+          <a href="${esc(buildAffiliateUrl(pUrl))}" class="lx-btn" target="_blank" rel="noopener sponsored nofollow">${esc(portalLabel)}で見る →</a>
+        </div>
+      </div>`;
+    }
+
+    const LUX_ALL_CATS = ['宿泊券','牛肉','工芸品','家電','あとからセレクト','その他'];
+
+    async function loadLuxury() {
+      const catVal   = document.getElementById('lx-cat').value;
+      const minPrice = parseInt(document.getElementById('lx-min').value, 10) || 0;
+      const grid     = document.getElementById('lx-grid');
+      const k24Extra = document.getElementById('k24-extra');
+
+      const isK24 = catVal === 'k24-special';
+      k24Extra.style.display = isK24 ? 'block' : 'none';
+
+      const dbSortBar = document.getElementById('db-sort-bar');
+      if (dbSortBar) dbSortBar.style.display = (catVal === '牛肉') ? 'flex' : 'none';
+      const staySortBar = document.getElementById('stay-sort-bar');
+      if (staySortBar) staySortBar.style.display = (catVal === '宿泊券') ? 'flex' : 'none';
+
+      const minWrap = document.getElementById('lx-min-wrap');
+      if (minWrap) minWrap.style.display = 'none';
+
+      if (isK24) {
+        grid.style.display = 'none';
+        grid.innerHTML = '';
+        loadGoldPrice();
+        loadPtPrice();
+        loadK24Products();
+        loadPtProducts();
+        return;
+      }
+
+      grid.style.display = '';
+      grid.innerHTML = '<div class="lx-loading">厳選品を読み込み中…</div>';
+
+      // カテゴリ「全て」：K24・Pt・DB品をまとめて1グリッド表示
+      if (catVal === 'all') {
+        try {
+          const db = await loadDbProducts();
+          if (!k24Products.length) { try { k24Products = (await (await fetch('data/k24_products.json')).json()).filter(it => !it.hidden); } catch(e){} }
+          if (!ptProducts.length)  { try { ptProducts  = (await (await fetch('data/pt_products.json')).json()).filter(it => !it.hidden); } catch(e){} }
+          try { const g = await (await fetch('data/gold_price.json')).json(); if (g && g.price) currentGoldPrice = g.price; } catch(e){}
+          try { const p = await (await fetch('data/pt_price.json')).json();   if (p && p.price) currentPtPrice  = p.price; } catch(e){}
+
+          const dbItems = db.filter(p =>
+            LUX_ALL_CATS.includes(p.category) && p.displayLayer === 'standard' && !p.hideAffiliate && !p.hideLuxury && !(p.category === 'その他' && (p.price || 0) <= 200000) && !(p.category === '牛肉' && (p.price || 0) <= 100000) && !(p.category === '工芸品' && (p.price || 0) < 100000)); // その他は20万円超・プレミアム和牛は10万円超・工芸品美術品は10万円以上のみ掲載（2026-07-07/07-08/07-09 Snow確定）
+
+          let all = [];
+          k24Products.forEach(it => all.push({ amt: it.donation||0, html: renderCard(it, currentGoldPrice, 'K24純金') }));
+          ptProducts.forEach(it  => all.push({ amt: it.donation||0, html: renderCard(it, currentPtPrice, '純プラチナ') }));
+          dbItems.forEach(p      => all.push({ amt: p.price||0,     html: renderDbCard(p) }));
+
+          all.sort((a, b) => _currentDbSort === 'price_asc' ? a.amt - b.amt : b.amt - a.amt);
+
+          grid.innerHTML = all.length
+            ? all.map(x => x.html).join('')
+            : `<div class="lx-empty" style="color:#c9b27a;padding:2rem;text-align:center;">厳選品を順次追加中です。</div>`;
+        } catch (e) {
+          grid.innerHTML = '<div class="lx-empty">データを読み込めませんでした。しばらく後にお試しください。</div>';
+        }
+        return;
+      }
+
+      try {
+        const products = await loadDbProducts();
+        let items = products.filter(p =>
+          p.category === catVal &&
+          p.displayLayer === 'standard' &&
+          !p.hideAffiliate &&
+          !p.hideLuxury &&
+          p.price >= minPrice &&
+          !(p.category === 'その他' && (p.price || 0) <= 200000) && // その他は20万円超のみ掲載（2026-07-07 Snow確定）
+          !(p.category === '牛肉' && (p.price || 0) <= 100000) && // プレミアム和牛は10万円超のみ掲載（2026-07-08 Snow確定）
+          !(p.category === '工芸品' && (p.price || 0) < 100000) // 工芸品・美術品は10万円以上のみ掲載（2026-07-09 Snow確定）
+        );
+        if (catVal === '宿泊券' && _staySub !== 'all') {
+          items = items.filter(p => { const k = _stayKind(p.name); return k === 'both' || k === _staySub; });
+        }
+        if (_currentDbSort === 'weight') {
+          items = items.sort((a, b) => _weightG(b.name) - _weightG(a.name));
+        } else if (_currentDbSort === 'cut') {
+          items = items.sort((a, b) => _cutRank(b.name) - _cutRank(a.name));
+        } else if (_currentDbSort === 'grade') {
+          items = items.sort((a, b) => _gradeNum(b.name) - _gradeNum(a.name));
+        } else if (_currentDbSort === 'teikin') {
+          items = items.filter(p => p.name.includes('定期便'));
+          items = items.sort((a, b) => _teikinCount(a.name) - _teikinCount(b.name));
+        } else if (_currentDbSort === 'price_asc') {
+          items = items.sort((a, b) => (a.price || 0) - (b.price || 0));
+        } else {
+          items = items.sort((a, b) => (b.price || 0) - (a.price || 0));
+        }
+
+        if (!items.length) {
+          grid.innerHTML = `<div class="lx-empty" style="color:#c9b27a;padding:2rem;text-align:center;">
+            このカテゴリの厳選品を順次追加中です。<br><span style="font-size:.8rem;opacity:.7">調査日 2026-06-04</span></div>`;
+          return;
+        }
+        grid.innerHTML = items.map(p => renderDbCard(p)).join('');
+      } catch (e) {
+        grid.innerHTML = '<div class="lx-empty">データを読み込めませんでした。しばらく後にお試しください。</div>';
+      }
+    }
+
+    loadLuxury();
+    updateLxWlLink();
+  </script>
+
+  <!-- トップへ戻る -->
+  <p style="text-align:center;padding:1.5rem 1rem .5rem;"><a href="#" onclick="document.getElementById('lx-cat').value='all';loadLuxury();window.scrollTo({top:0,behavior:'smooth'});return false;" style="color:rgba(201,145,43,.8);text-decoration:none;font-size:.9rem;">← 最高級返礼品トップページへ戻る</a></p>
+
+  <!-- 一休.com 広告 -->
+  <div class="ikyu-section" style="background:#3a2810;border:none;display:flex;align-items:center;justify-content:center;">
+    <div class="container">
+      <a href="https://px.a8.net/svt/ejp?a8mat=205ULT+C7ZCTU+1OK+60WN5" rel="nofollow" style="display:inline-block;line-height:0;">
+        <img border="0" width="468" height="60" alt="" src="https://www28.a8.net/svt/bgt?aid=121205297739&wid=001&eno=01&mid=s00000000218001012000&mc=1" style="max-width:100%;height:auto;" loading="lazy">
+      </a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=205ULT+C7ZCTU+1OK+60WN5" alt="" style="display:block;" loading="lazy">
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-disclaimer">掲載の寄付額・在庫・商品情報は各ポータルの最新情報をご確認ください。</p>
+    <p class="footer-storage-note" style="margin:.6rem 0;font-size:.78rem;opacity:.8;">個人情報は、お問い合わせフォーム以外では一切収集しません。入力した寄付額やお気に入りは、お使いのスマートフォン（ブラウザ）の中にだけ保存され、当サイトのサーバーには送られません。安全性は、お使いのAIでもお確かめいただけます。</p>
+    <p class="footer-copy"><small class="pr-note">〈PR〉</small>&ensp;&copy; 2026 ふるさと納税高額納税者ガイド</p>
+  </footer>
+
+  <button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ TOP</button>
+
+  <script>
+    (function(){
+      var btn = document.getElementById('scroll-top');
+      window.addEventListener('scroll', function(){
+        var pct = window.scrollY / (document.body.scrollHeight - window.innerHeight);
+        btn.classList.toggle('visible', pct > 0.4);
+      }, {passive:true});
+    })();
+  </script>
+
+  <script>
+  (function() {
+    const t = document.getElementById('nav-toggle');
+    const l = document.getElementById('nav-links');
+    if (t && l) t.addEventListener('click', function() { this.classList.toggle('open'); l.classList.toggle('open'); });
+    try {
+      const wl = JSON.parse(localStorage.getItem('furusato_wishlist') || '[]');
+      const b = document.getElementById('nav-quick-badge');
+      if (b && wl.length > 0) { b.textContent = wl.length; b.style.display = 'inline-flex'; }
+    } catch(e) {}
+  })();
+  </script>
+<img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B40F6+7K35S2+4560+BW8O2" alt="" loading="lazy">
+</body>
+</html>

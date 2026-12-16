@@ -1,0 +1,1823 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="有名百貨店を含む23社のふるさと納税サイトをAIで横断検索。牛肉・海鮮・果物・宿泊券などの返礼品を、寄付額・カテゴリ・冷凍の有無で絞り込めます。掲載基準を満たした高額帯向けの厳選リストです。">
+  <meta name="keywords" content="ふるさと納税,高額所得者,節税,返礼品,年収1000万,年収2000万,上限額">
+  <title>すべての返礼品をカテゴリから探す｜ふるさと納税 答え合わせAI</title>
+
+  <!-- canonical -->
+  <link rel="canonical" href="https://furusato-wife.com/products.html">
+
+  <!-- 多言語 hreflang（翻訳ページは後日公開予定のため一旦無効化 2026-06-18） -->
+  <link rel="alternate" hreflang="ja" href="https://furusato-wife.com/">
+  <link rel="alternate" hreflang="x-default" href="https://furusato-wife.com/">
+  <!-- <link rel="alternate" hreflang="en" href="https://furusato-wife.com/en/"> -->
+  <!-- <link rel="alternate" hreflang="zh-Hans" href="https://furusato-wife.com/zh-hans/"> -->
+
+  <!-- OGP -->
+  <meta property="og:title" content="100万円のふるさと納税をAIで管理する妻｜高額納税者向け無料ツールと返礼品ガイド">
+  <meta property="og:description" content="有名百貨店を含む23社のふるさと納税サイトをAIで横断検索。牛肉・海鮮・果物・宿泊券などの返礼品を、寄付額・カテゴリ・冷凍の有無で絞り込めます。掲載基準を満たした高額帯向けの厳選リストです。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://furusato-wife.com/">
+  <meta property="og:image" content="https://furusato-wife.com/images/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="100万円のふるさと納税をAIで管理する妻｜高額納税者向け無料ツールと返礼品ガイド">
+  <meta name="twitter:description" content="有名百貨店を含む23社のふるさと納税サイトをAIで横断検索。牛肉・海鮮・果物・宿泊券などの返礼品を、寄付額・カテゴリ・冷凍の有無で絞り込めます。掲載基準を満たした高額帯向けの厳選リストです。">
+  <meta name="twitter:image" content="https://furusato-wife.com/images/ogp.png">
+
+  <!-- JSON-LD 構造化データ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "100万円のふるさと納税をAIで管理する妻｜高額納税者向け無料ツールと返礼品ガイド",
+    "url": "https://furusato-wife.com",
+    "description": "年収1,000万〜3,000万超の高額納税者向けふるさと納税ガイド。AI厳選の高品質返礼品・AIスケジューラーを無料で提供。",
+    "publisher": {
+      "@type": "Person",
+      "name": "100万円のふるさと納税をAIで管理する妻"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Shippori+Mincho:wght@500;600&family=Shippori+Mincho+B1:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Analytics 4 — MEASUREMENT_ID を差し替えてください -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script> -->
+
+  <!-- 言語切替UI（スコープ限定） -->
+  <style>
+    .lang-switch { position: relative; }
+    .lang-switch > summary {
+      list-style: none; cursor: pointer; display: flex; align-items: center; gap: .3rem;
+      color: #fff; font-size: .82rem; line-height: 1;
+      border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
+      padding: .34rem .72rem; white-space: nowrap; -webkit-tap-highlight-color: transparent;
+      transition: border-color .15s, color .15s;
+    }
+    .lang-switch > summary::-webkit-details-marker { display: none; }
+    .lang-switch > summary svg { display: block; }
+    .lang-switch > summary:hover,
+    .lang-switch[open] > summary { border-color: var(--gold); color: var(--gold-light); }
+    .lang-switch[open] .lang-caret { transform: rotate(180deg); }
+    .lang-caret { transition: transform .15s; }
+    .lang-menu {
+      position: absolute; right: 0; top: calc(100% + .45rem);
+      background: var(--navy); border: 1px solid var(--gold); border-radius: 8px;
+      padding: .3rem; min-width: 148px; box-shadow: 0 8px 24px rgba(0,0,0,.35); z-index: 1100;
+    }
+    .lang-menu a {
+      display: block; padding: .55rem .7rem; color: #fff; font-size: .9rem;
+      border-radius: 5px; text-decoration: none; transition: background .12s, color .12s;
+    }
+    .lang-menu a:hover { background: rgba(197,164,106,.18); color: var(--gold-light); }
+    .lang-menu a[aria-current="true"] { color: var(--gold); font-weight: 700; }
+  </style>
+
+  <!-- ===== products.html 専用オーバーライド（下書き・2026-06-19）===== -->
+  <style id="products-page-overrides">
+    /* 非ランキングのセクションは隠す（DOMは残すのでJSは壊れない） */
+    .intro, #monthly-highlight, #scheduler, #pitfalls,
+    .limit-table, #articles, .sns-cta { display: none !important; }
+    /* ヘッダーのヒーロー（バナー画像＋「夫の…妻」コピー）は商品ページでは出さない
+       ※ガイドではない・既婚前提コピー不要（Snow指示2026-06-19）。ナビは残す */
+    .site-header .site-tagline,
+    .site-header .site-title,
+    .site-header .site-desc { display: none !important; }
+    /* 空の紺バンドを“商品ページ専用の見出し帯”として再利用（AI6体会議2026-06-28・再利用案）。
+       高さを大幅圧縮し、ページタイトルを金で配置。本文側の重複h2は隠す。固定ナビの逃げはbody padding-top:56px。 */
+    .site-header {
+      padding: 1.4rem 1rem 1.2rem !important; min-height: 0 !important;
+      border: 0 !important; border-bottom: 1px solid rgba(197, 164, 106, .32) !important;
+    }
+    .site-header .products-hero { display: block; }
+    .products-hero-title {
+      margin: 0; font-size: 1.6rem; font-weight: 500;
+      font-family: 'Shippori Mincho', 'Yu Mincho', 'YuMincho', serif;
+      letter-spacing: .08em; line-height: 1.55; color: var(--gold-light, #e8c87a);
+    }
+    /* 2行目（有名百貨店…）だけ小さく＋折り返し禁止で常に1行に収める。
+       Instagramアプリ内ブラウザは max-width:640px メディアクエリが発火しない場合があるため、
+       画面幅条件に頼らずここ（基本ルール）で確実に効かせる（Snow指示2026-07-10）。 */
+    .products-hero-title .ph-line2 {
+      display: inline-block; white-space: nowrap;
+      font-size: .92rem;
+      letter-spacing: 0;
+    }
+    .products-hero-sub {
+      margin: .4rem 0 0; font-size: .76rem; letter-spacing: .04em;
+      opacity: .72; color: var(--off-white, #FAFAF8);
+    }
+    /* 本文側の重複タイトルは紺帯へ集約・戻るリンクは削除（紺帯/ナビで十分・Snow指示2026-06-28） */
+    #ranking h2 { display: none !important; }
+    #ranking .products-back { display: none !important; }
+    /* セクション標準余白 var(--section-gap)=5rem が紺帯直下の大きな空白の主因→詰める */
+    #ranking { padding-top: .6rem !important; }
+    #ranking > .container { padding-top: .4rem; }
+    #ranking .section-note { margin: 0 0 .85rem; }
+    /* フィルターパネル：背景でカテゴリ選択エリアを視覚グループ化（PC/スマホ共通・明色） */
+    #ranking .ranking-filter-panel {
+      background: var(--off-white, #FAFAF8);
+      border-bottom: 1px solid var(--border, #E0D9CE);
+      padding-top: .4rem;
+    }
+    /* PC・スマホとも固定しない＝普通に流れてスクロールで商品結果が見える
+       （PC=Snow指示2026-06-28／スマホ=stickyパネルが画面を占領し商品が2つしか見えない問題の解消・Snow指示2026-07-08） */
+    /* モバイル: カテゴリ・条件パネルを折りたたみトグル化（画面占有で商品が見えない問題の解消・Snow指示2026-07-08）。
+       デフォルト畳む→商品が即見える。タップで展開。PCでは .cat-toggle-btn 非表示＆.cat-collapsed は無効（従来通り常時表示）。 */
+    .cat-toggle-btn { display:none; }
+    /* 折りたたみ時に、選択中カテゴリのサブチップだけ見せる帯（PCでは常に非表示） */
+    .active-subchips { display:none; flex-wrap:wrap; gap:.35rem; margin:.1rem 0 .5rem; }
+    @media (max-width: 640px) {
+      /* 紺帯の見出しをスマホで2行に収める（3行折返し対策・Snow指示2026-07-09） */
+      .products-hero-title {
+        font-size: clamp(.95rem, 4.5vw, 1.35rem); letter-spacing: .01em; line-height: 1.6;
+      }
+      .cat-toggle-btn {
+        display:block; width:100%; box-sizing:border-box; font-family:inherit;
+        font-size:.9rem; font-weight:700; text-align:left; cursor:pointer;
+        background:var(--off-white,#FAFAF8); color:var(--navy,#1A2332);
+        border:1.5px solid var(--border,#E0D9CE); border-radius:12px;
+        padding:.7rem 1rem; margin:.1rem 0 .5rem;
+      }
+      /* 折りたたみ時: トグルとサブチップ帯以外を隠す */
+      .ranking-filter-panel.cat-collapsed > *:not(.cat-toggle-btn):not(.active-subchips) { display:none !important; }
+      /* 折りたたみ＋サブチップありのときだけ帯を表示 */
+      .ranking-filter-panel.cat-collapsed .active-subchips.has-subs { display:flex !important; }
+    }
+    /* 退避リンク（テキストのみ・金ピル無し＝S20ルール） */
+    .products-back { display:block; margin:.2rem 0 .6rem; font-size:.86rem; }
+    .products-back a { color:#9aa3ad; text-decoration:none; }
+    .products-back a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+
+  <!-- 固定ナビゲーション -->
+  <nav class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">AI ふるさと納税</a>
+      <div class="nav-right">
+        <div class="nav-quick-icons">
+          <a href="products.html" class="nav-quick-icon nav-quick-search" aria-label="AI縦断検索">
+            <span class="nav-quick-label">AI縦断</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </a>
+          <a href="wishlist.html" class="nav-quick-icon" id="nav-quick-wishlist-btn" aria-label="お気に入り">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span class="nav-quick-badge" id="nav-quick-badge"></span>
+          </a>
+        </div>
+        <details class="lang-switch" id="lang-switch" style="display:none">
+          <summary aria-label="言語を選択 / Language">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/></svg>
+            <span>日本語</span>
+            <svg class="lang-caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="lang-menu">
+            <a href="/" aria-current="true">日本語</a>
+            <!-- 翻訳ページは後日公開予定のため一旦無効化 2026-06-18 -->
+            <!-- <a href="/en/">English</a> -->
+            <!-- <a href="/zh-hans/">简体中文</a> -->
+            <!-- <a href="/zh-hant/how-to-donate-furusato-choice.html">繁體中文</a> -->
+          </div>
+        </details>
+        <button class="nav-hamburger" id="nav-toggle" aria-label="メニューを開く">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#scheduler">AIスケジューラー</a></li>
+        <li><a href="products.html">AI縦断<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-left:2px"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></a></li>
+        <li><a href="index.html#articles">ガイド記事</a></li>
+        <li><a href="https://www.instagram.com/tsuma_no_furusato/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;display:inline-block"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+        <li><a href="wishlist.html" id="wishlist-nav-btn">❤️ お気に入り<span class="wishlist-badge" id="wishlist-badge">0</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="site-header">
+    <div class="container">
+      <p class="site-safety-note" style="margin:0 0 1.6rem;padding:.75rem .6rem;background:#000;border:1px solid rgba(197,164,106,.45);border-radius:4px;font-size:.72rem;line-height:1.8;color:var(--gold,#C5A46A);">個人情報は、お問い合わせフォーム以外では一切収集しません。<br>データはご自身の端末にだけ保存されます。<br>安全性は、お使いのAIでもお確かめいただけます。</p>
+      <p class="site-tagline">年100万超の寄付枠を、豊かさに変える。<br>多忙な人のためのAIコンシェルジュ</p>
+      <p class="site-title">
+        <picture><source srcset="images/title_furusato.webp" type="image/webp"><img src="images/title_furusato.png" alt="AIふるさと納税 高額納税者ガイド" class="header-title-img"></picture>
+      </p>
+      <p class="site-desc">100万円のふるさと納税をAIで管理する妻</p>
+      <p class="site-desc" style="opacity:0.85;margin-top:0.35rem;line-height:1.6">有名百貨店含む、23のポータル・SNSの膨大な口コミ。<br>AIがノイズを削ぎ落とし、本当に納得できる最上級だけを抽出しました。<br>冷凍庫も年間スケジュールも崩さない、計画的なふるさと納税をスマートに。</p>
+      <!-- 商品ページ専用の見出し帯（空の紺バンドを再利用・AI6体会議2026-06-28） -->
+      <div class="products-hero">
+        <h1 class="products-hero-title">【AI縦断検索】<br><span class="ph-line2">有名百貨店含む23社のふるさと納税サイト</span></h1>
+        <p class="products-hero-sub">AIで日々精査・追加中</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 導入セクション -->
+    <section class="intro">
+      <div class="container">
+        <!-- ミス予告バー -->
+        <a href="#pitfalls" class="mistake-teaser">
+          <span class="mistake-teaser-icon">⚠️</span>
+          <span class="mistake-teaser-text">寄付額100万円を超えるからこそ必要な、『受け取りの美学』</span>
+          <span class="mistake-teaser-arrow">↓</span>
+        </a>
+
+        <!-- 超高額品テイザー -->
+        <a href="luxury.html" class="mistake-teaser teaser-highlight" style="margin-top:0.6rem">
+          <span class="mistake-teaser-icon">✨</span>
+          <span class="mistake-teaser-text">上質な返礼品を、自分へのご褒美やギフトに…贅沢な使い方もあります</span>
+          <span class="mistake-teaser-arrow">→</span>
+        </a>
+
+        <!-- 答え合わせAI テイザー -->
+        <a href="articles/juuminzei-check.html" class="mistake-teaser" style="margin-top:0.6rem">
+          <span class="mistake-teaser-icon">📋</span>
+          <span class="mistake-teaser-text">住民税決定通知書が届いたら —— 控除の確認方法と見るべき欄を解説</span>
+          <span class="mistake-teaser-arrow">→</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- 今月のおすすめ -->
+    <section id="monthly-highlight" class="section">
+      <div class="container">
+        <h2 class="section-title"><span id="current-month-label"></span>月のおすすめ</h2>
+        <div class="monthly-scroll-wrap">
+          <button class="scroll-arrow scroll-left" id="monthly-arr-left" aria-label="前の商品">‹</button>
+          <div id="monthly-products" class="product-scroll">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+          </div>
+          <button class="scroll-arrow scroll-right" id="monthly-arr-right" aria-label="次の商品">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 旧AIスケジューラーの非表示セクションは撤去（本体は index.html#scheduler で正式公開・2026-07-09） -->
+
+    <!-- ポータルサイト縦断検索ランキング -->
+    <section class="rakuten-ranking" id="ranking">
+      <div class="container">
+        <p class="products-back"><a href="index.html">← トップページへ戻る</a></p>
+        <h2 style="line-height:1.35;">AI縦断検索｜有名百貨店含む23社のふるさと納税サイト<br><small style="font-size:.6em;font-weight:400;opacity:.7;">（AIで日々精査追加中）</small></h2>
+        <p class="section-note">条件を細かく指定して、自分で選びたい方へ。カテゴリを選ぶと高評価順に表示します。</p>
+        <div id="products-landing-banner" style="display:none"></div>
+        <!-- 検索フィルターパネル -->
+        <div class="ranking-filter-panel cat-collapsed">
+          <button type="button" class="cat-toggle-btn" id="cat-toggle" aria-expanded="false" onclick="toggleCatPanel()">📂 カテゴリ・条件で絞る ▾</button>
+          <div id="active-subchips" class="active-subchips"></div>
+          <p class="filter-section-label" style="display:none">👥 家族条件（量の目安）</p>
+          <div class="filter-chips" style="display:none">
+            <span class="filter-family-row">
+              <label for="f-family">何人家族？</label>
+              <select id="f-family" class="filter-family-select" onchange="mirrorHousehold('rank');reloadCurrentRanking()">
+                <option value="">指定なし</option>
+                <option value="1人">1人</option>
+                <option value="2人">2人</option>
+                <option value="3人">3人</option>
+                <option value="4人">4人</option>
+                <option value="5人">5人</option>
+                <option value="6人">6人</option>
+                <option value="7人">7人</option>
+                <option value="8人">8人</option>
+                <option value="9人以上">9人以上</option>
+              </select>
+            </span>
+          </div>
+          <p class="filter-section-label">📂 カテゴリを選ぶ</p>
+          <div class="filter-chips">
+            <button class="cat-chip" data-keyword="全て" onclick="selectCatChip(this)">全て</button>
+            <button class="cat-chip" id="osechi-season-chip" data-keyword="加工食品" data-sub="おせち" onclick="selectCatChip(this)" style="display:none">🎍 おせち</button>
+            <a class="cat-chip" href="luxury.html" style="text-decoration:none;border-color:var(--gold);color:var(--gold);">✨ 最高級返礼品セレクト</a>
+            <button class="cat-chip" data-keyword="黒毛和牛" data-subtarget="beef-subchips" onclick="selectCatChip(this)">🥩 牛肉 ▾</button>
+            <div id="beef-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="黒毛和牛" data-sub="焼肉" onclick="selectCatChip(this)">焼肉</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="黒毛和牛" data-sub="ステーキ" onclick="selectCatChip(this)">ステーキ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="黒毛和牛" data-sub="すき焼き・しゃぶしゃぶ" onclick="selectCatChip(this)">すき焼き・しゃぶしゃぶ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="黒毛和牛" data-sub="牛タン" onclick="selectCatChip(this)">牛タン</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="黒毛和牛" data-sub="ローストビーフ・惣菜" onclick="selectCatChip(this)">ローストビーフ・惣菜</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="黒毛和牛" data-sub="切り落とし・こま" onclick="selectCatChip(this)">切り落とし・こま</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="黒毛和牛" data-sub="詰め合わせ" onclick="selectCatChip(this)">詰め合わせ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="黒毛和牛" data-sub="牛肉定期便" onclick="selectCatChip(this)">牛肉定期便</button>
+            </div>
+            <button class="cat-chip" data-keyword="豚・その他" onclick="selectCatChip(this)">🐖 豚・その他</button>
+            <button class="cat-chip" data-keyword="カニ" onclick="selectCatChip(this)">🦀 カニ</button>
+            <button class="cat-chip" data-keyword="海鮮" onclick="selectCatChip(this)">🐟 海鮮</button>
+            <button class="cat-chip" data-keyword="うなぎ" onclick="selectCatChip(this)">うなぎ</button>
+            <button class="cat-chip" data-keyword="米" data-subtarget="rice-subchips" onclick="selectCatChip(this)">🍚 米 ▾</button>
+            <div id="rice-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="米" data-sub="コシヒカリ" onclick="selectCatChip(this)">コシヒカリ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="米" data-sub="あきたこまち" onclick="selectCatChip(this)">あきたこまち</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="米" data-sub="ななつぼし" onclick="selectCatChip(this)">ななつぼし</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="米" data-sub="無洗米" onclick="selectCatChip(this)">無洗米</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="米" data-sub="その他" onclick="selectCatChip(this)">その他</button>
+            </div>
+            <button class="cat-chip" data-keyword="お酒" data-subtarget="alcohol-subchips" onclick="selectCatChip(this)">🍶 お酒 ▾</button>
+            <div id="alcohol-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="ビール" onclick="selectCatChip(this)">🍺 ビール</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="日本酒" onclick="selectCatChip(this)">🍶 日本酒</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="焼酎" onclick="selectCatChip(this)">🍾 焼酎</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="ウイスキー" onclick="selectCatChip(this)">🥃 ウイスキー</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="ワイン" onclick="selectCatChip(this)">🍷 ワイン</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="その他のお酒" onclick="selectCatChip(this)">🍶 その他のお酒</button>
+            </div>
+            <button class="cat-chip" data-keyword="お茶" onclick="selectCatChip(this)">🍵 お茶・飲料</button>
+            <button class="cat-chip" data-keyword="果物" onclick="selectCatChip(this)">🍑 フルーツ</button>
+            <button class="cat-chip" data-keyword="野菜" onclick="selectCatChip(this)">🥬 野菜</button>
+            <button class="cat-chip" data-keyword="スイーツ" onclick="selectCatChip(this)">🍰 スイーツ</button>
+            <button class="cat-chip" data-keyword="加工食品" data-subtarget="processed-subchips" onclick="selectCatChip(this)">🥫 加工食品 ▾</button>
+            <div id="processed-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="加工食品" data-sub="おせち" onclick="selectCatChip(this)">おせち</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="加工食品" data-sub="麺類" onclick="selectCatChip(this)">麺類</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="加工食品" data-sub="肉系" onclick="selectCatChip(this)">肉系</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="加工食品" data-sub="魚系" onclick="selectCatChip(this)">魚系</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="加工食品" data-sub="その他" onclick="selectCatChip(this)">その他</button>
+            </div>
+            <script>
+              // 12月だけ「おせち」を上の列のタブに出し、加工食品の中のおせちは外す（Snow①A 2026-12-08）。12月以外は上のタブを消す
+              (function () {
+                var jst = new Date(Date.now() + 9 * 3600 * 1000);
+                var top = document.getElementById('osechi-season-chip');
+                var sub = document.querySelector('#processed-subchips .cat-chip--sub[data-sub="おせち"]');
+                if (jst.getUTCMonth() === 11) { if (top) top.style.display = ''; if (sub) sub.remove(); }
+                else if (top) { top.remove(); }
+              })();
+            </script>
+            <button class="cat-chip" data-keyword="調味料" onclick="selectCatChip(this)">🧂 調味料</button>
+            <button class="cat-chip" data-keyword="あとからセレクト" onclick="selectCatChip(this)">🎁 あとからセレクト</button>
+            <button class="cat-chip" data-keyword="宿泊券" data-subtarget="lodge-subchips" onclick="selectCatChip(this)">🏨 宿泊券・レストラン ▾</button>
+            <div id="lodge-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="宿泊券" data-sub="宿泊券" onclick="selectCatChip(this)">宿泊券</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="宿泊券" data-sub="レストラン" onclick="selectCatChip(this)">レストラン</button>
+            </div>
+            <button class="cat-chip" data-keyword="家電" onclick="selectCatChip(this)">📱 家電</button>
+            <button class="cat-chip" data-keyword="工芸品" onclick="selectCatChip(this)">🎨 工芸品</button>
+            <button class="cat-chip" data-keyword="食器" data-subtarget="dish-subchips" onclick="selectCatChip(this)">🍽️ 食器 ▾</button>
+            <div id="dish-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="食器" data-sub="トレー" onclick="selectCatChip(this)">トレー</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="食器" data-sub="お皿" onclick="selectCatChip(this)">お皿</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="食器" data-sub="お椀" onclick="selectCatChip(this)">お椀</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="食器" data-sub="コップ" onclick="selectCatChip(this)">コップ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="食器" data-sub="その他" onclick="selectCatChip(this)">その他</button>
+            </div>
+            <button class="cat-chip" data-keyword="家具・インテリア" data-subtarget="furniture-subchips" onclick="selectCatChip(this)">🛋️ 家具・インテリア ▾</button>
+            <div id="furniture-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="家具・インテリア" data-sub="テーブル" onclick="selectCatChip(this)">テーブル</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="家具・インテリア" data-sub="スツール・椅子" onclick="selectCatChip(this)">スツール・椅子</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="家具・インテリア" data-sub="シェルフ" onclick="selectCatChip(this)">シェルフ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="家具・インテリア" data-sub="ミラー" onclick="selectCatChip(this)">ミラー</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="家具・インテリア" data-sub="時計" onclick="selectCatChip(this)">時計</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="家具・インテリア" data-sub="その他" onclick="selectCatChip(this)">その他</button>
+            </div>
+            <button class="cat-chip" data-keyword="寝具" data-subtarget="bedding-subchips" onclick="selectCatChip(this)">🛏️ 寝具 ▾</button>
+            <div id="bedding-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="寝具" data-sub="枕・枕カバー" onclick="selectCatChip(this)">枕・枕カバー</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="寝具" data-sub="タオルケット" onclick="selectCatChip(this)">タオルケット</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="寝具" data-sub="肌掛け" onclick="selectCatChip(this)">肌掛け</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="寝具" data-sub="羽毛布団" onclick="selectCatChip(this)">羽毛布団</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="寝具" data-sub="その他" onclick="selectCatChip(this)">その他</button>
+            </div>
+            <button class="cat-chip" data-keyword="ファッション" data-subtarget="fashion-subchips" onclick="selectCatChip(this)">👜 ファッション ▾</button>
+            <div id="fashion-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="ファッション" data-sub="オーダースーツ" onclick="selectCatChip(this)">オーダースーツ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="ファッション" data-sub="コート" onclick="selectCatChip(this)">コート</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="ファッション" data-sub="ネクタイ" onclick="selectCatChip(this)">ネクタイ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="ファッション" data-sub="その他" onclick="selectCatChip(this)">その他</button>
+            </div>
+            <button class="cat-chip" data-keyword="鞄" data-subtarget="bag-subchips" onclick="selectCatChip(this)">🎒 鞄 ▾</button>
+            <div id="bag-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="鞄" data-sub="リュック" onclick="selectCatChip(this)">リュック</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="鞄" data-sub="ビジネスバッグ" onclick="selectCatChip(this)">ビジネスバッグ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="鞄" data-sub="その他" onclick="selectCatChip(this)">その他</button>
+            </div>
+            <button class="cat-chip" data-keyword="日用品" data-subtarget="daily-subchips" onclick="selectCatChip(this)">🧺 日用品 ▾</button>
+            <div id="daily-subchips" class="subchip-row" style="display:none;width:100%;margin:0.2rem 0 0.1rem;padding-left:0.4rem;">
+              <button class="cat-chip cat-chip--sub" data-keyword="日用品" data-sub="タオル" onclick="selectCatChip(this)">タオル</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="日用品" data-sub="包丁" onclick="selectCatChip(this)">包丁・ハサミ</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="日用品" data-sub="化粧品" onclick="selectCatChip(this)">美容</button>
+              <button class="cat-chip cat-chip--sub" data-keyword="日用品" data-sub="その他" onclick="selectCatChip(this)">その他</button>
+            </div>
+            <button class="cat-chip" data-keyword="スポーツ" onclick="selectCatChip(this)">🏃 スポーツ</button>
+            <button class="cat-chip" data-keyword="その他" onclick="selectCatChip(this)">📦 その他</button>
+          </div>
+          <p class="filter-section-label">🔍 条件を絞る</p>
+          <div class="filter-chips">
+            <label class="filter-chip"><input type="checkbox" id="f-gift" onchange="reloadCurrentRanking()"> 🎁 ギフト対応</label>
+            <!-- 2026-06-11 UX-A: 配送日指定可は属性データ整備まで非表示（スピード配送は1ヶ月未満基準で復活済み） -->
+            <label class="filter-chip" style="display:none"><input type="checkbox" id="f-delivery" onchange="reloadCurrentRanking()"> 🗓 配送日指定可</label>
+            <label class="filter-chip"><input type="checkbox" id="f-speed" onchange="reloadCurrentRanking()"> 🗓 スピード配送</label>
+            <label class="filter-chip"><input type="checkbox" id="f-sub" onchange="reloadCurrentRanking()"> 📦 定期便</label>
+            <br>
+            <label class="filter-chip"><input type="checkbox" id="f-normal" onchange="reloadCurrentRanking()"> 常温便</label>
+            <label class="filter-chip"><input type="checkbox" id="f-cool" onchange="reloadCurrentRanking()"> 冷蔵便</label>
+            <label class="filter-chip"><input type="checkbox" id="f-frozen" onchange="reloadCurrentRanking()"> 冷凍便</label>
+          </div>
+          <div class="filter-keyword-row">
+            <input type="text" id="f-keyword" class="filter-keyword-input" style="flex:0 0 48%;max-width:48%" placeholder="その他キーワード（例：無添加・産直）" onkeydown="if(event.key==='Enter'){event.preventDefault();triggerSearch();}">
+            <button class="filter-apply-btn" onclick="triggerSearch()">検索</button>
+          </div>
+        </div>
+        <div id="ranking-result" class="ranking-result"></div>
+      </div>
+    </section>
+
+    <!-- 高額帯の3つの落とし穴 -->
+    <section class="pitfalls" id="pitfalls">
+      <div class="container">
+        <h2>寄付額100万円を超えるからこそ必要な、『受け取りの美学』</h2>
+        <div class="card-grid">
+          <div class="card">
+            <div class="card-num">01</div>
+            <h3>冷凍庫に入らない</h3>
+            <p>12月に松阪牛5kgと蟹が同じ週に届いて冷凍庫に入りきらなかった。高額返礼品は「受け取り計画」が必須。</p>
+          </div>
+          <div class="card">
+            <div class="card-num">02</div>
+            <h3>配達日指定できない</h3>
+            <p>旅行中に納税返礼品が送り主に返送された…配達日指定に対応しているかどうかは必ず確認を。</p>
+          </div>
+          <div class="card">
+            <div class="card-num">03</div>
+            <h3>シミュレーターを信じすぎる</h3>
+            <p>夫の役員報酬・株の売却益・扶養家族の増減がある年は、一般のシミュレーターだと10〜30万円単位でズレることも。実際の上限は確定申告書をもとに<a href="https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fabout%2Fsimulation" target="_blank" rel="noopener nofollow">ふるさとチョイスの詳細控除上限シミュレーター</a>を使って確認しましょう。</p>
+          </div>
+        </div>
+        <div class="cta-link">
+          <a href="articles/no-fail.html">失敗しない選び方 完全ガイド →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 年収別上限額クイック一覧 -->
+    <section class="limit-table">
+      <div class="container">
+        <h2>年収別ふるさと納税 控除上限額（目安）</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>年収（給与所得者・独身または共働き）</th>
+                <th>控除上限額目安</th>
+                <th>おすすめ返礼品タイプ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>700万円</td>
+                <td>約108,000円</td>
+                <td>厳選食品・日用品</td>
+              </tr>
+              <tr>
+                <td>1,000万円</td>
+                <td>約180,000円</td>
+                <td>高品質食材・体験型</td>
+              </tr>
+              <tr>
+                <td>1,500万円</td>
+                <td>約395,000円</td>
+                <td>宿泊券・家電・厳選肉</td>
+              </tr>
+              <tr class="highlight">
+                <td>2,000万円超</td>
+                <td>―（要確認）</td>
+                <td>税理士または公式シミュレーターで確認</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">独身・共働きの場合の目安です（出典：<a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html" target="_blank" rel="noopener">総務省「ふるさと納税の仕組み」</a>）。正確な上限額は<a href="https://px.a8.net/svt/ejp?a8mat=4B40F6+7K35S2+4560+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.furusato-tax.jp%2Fabout%2Fsimulation" target="_blank" rel="noopener nofollow">ふるさとチョイスの詳細控除上限シミュレーター</a>でご確認ください。</p>
+        <div class="cta-link">
+          <a href="articles/limit-calc.html">年収別上限額 完全ガイド →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 記事一覧 -->
+    <section class="articles" id="articles">
+      <div class="container">
+        <h2>ガイド記事</h2>
+        <ul class="article-list">
+          <li>
+            <a href="articles/juuminzei-check.html">
+              <span class="article-label">6月の確認</span>
+              <span class="article-title">住民税決定通知書が届いたら —— ふるさと納税の控除確認チェックリスト</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/limit-calc.html">
+              <span class="article-label">基礎知識</span>
+              <span class="article-title">年収別ふるさと納税上限額 完全ガイド2026</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/wanstop-vs-kakutei.html">
+              <span class="article-label">税務知識</span>
+              <span class="article-title">ワンストップ特例 vs 確定申告 —— 高額納税世帯が確定申告になりやすい理由</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="articles/no-fail.html">
+              <span class="article-label">選び方</span>
+              <span class="article-title">高額帯で失敗しない返礼品の選び方</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/regular-delivery.html">
+              <span class="article-label">選び方</span>
+              <span class="article-title">定期便戦略 —— 100万円超の枠をラクに消化する方法</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/year-end-schedule.html">
+              <span class="article-label">実用情報</span>
+              <span class="article-title">10月からの逆算スケジュール —— 年末に焦らない計画術</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/delivery.html">
+              <span class="article-label">実用情報</span>
+              <span class="article-title">配達日指定できる、ふるさと納税返礼品まとめ</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/lodging-voucher.html">
+              <span class="article-label">実体験</span>
+              <span class="article-title">宿泊券を賢く使う —— 有効期限・閑散期の狙い方</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/frozen-food.html">
+              <span class="article-label">実体験</span>
+              <span class="article-title">冷凍庫がパンクしないふるさと納税の受け取り術</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/yoronde-yokatta-towel.html">
+              <span class="article-label">実体験</span>
+              <span class="article-title">頼んでよかったもの① —— 池内オーガニックのタオル</span>
+            </a>
+          </li>
+          <li>
+            <a href="articles/yoronde-yokatta-toaster.html">
+              <span class="article-label">実体験</span>
+              <span class="article-title">頼んでよかったもの② —— アラジンのトースター</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Instagram誘導 -->
+    <section class="sns-cta">
+      <div class="container">
+        <h2>Instagram でも発信中</h2>
+        <p>美食家の夫を満足させながら、枠をきっちり使い切る —— そのリアルな記録をInstagramで公開中です。</p>
+        <a href="https://www.instagram.com/tsuma_no_furusato/" target="_blank" rel="noopener" class="btn-instagram">Instagramをフォローする</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 一休.com 広告 -->
+  <div class="ikyu-section">
+    <div class="container">
+      <a href="https://px.a8.net/svt/ejp?a8mat=205ULT+C7ZCTU+1OK+60WN5" rel="nofollow">
+        <img border="0" width="468" height="60" alt="" src="https://www28.a8.net/svt/bgt?aid=121205297739&wid=001&eno=01&mid=s00000000218001012000&mc=1" loading="lazy">
+      </a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=205ULT+C7ZCTU+1OK+60WN5" alt="" loading="lazy">
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-disclaimer">掲載情報は個人の体験談であり、税務アドバイスではありません。<br>税額の計算・確認はご自身の責任において税理士または公式機関にてご確認ください。</p>
+      <p class="footer-links" style="margin:.6rem 0;font-size:.85rem;"><a href="privacy.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">プライバシーポリシー</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="contact.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">お問い合わせ</a></p>
+      <p class="footer-links" style="margin:.6rem 0;font-size:.85rem;"><a href="/products/" style="color:rgba(250,250,248,.7);text-decoration:underline;">返礼品カタログ（カテゴリ別・全940件）</a></p>
+      <!-- static-catalog-links:begin -->
+      <p class="footer-links" style="margin:.6rem 0;font-size:.8rem;line-height:1.9;"><a href="/products/beef.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">牛肉</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/daily-goods.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">日用品</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/tableware.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">食器</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/fashion.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">ファッション</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/processed-food.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">加工食品</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/travel.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">宿泊券</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/furniture.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">家具・インテリア</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/bedding.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">寝具</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/bag.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">鞄</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/crafts.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">工芸品</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/fruit.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">果物</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/rice.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">お米</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/seafood.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">海鮮</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/appliance.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">家電</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/sweets.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">スイーツ</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/unagi.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">うなぎ</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/tea.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">お茶</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/sake.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">日本酒</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/sports.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">スポーツ</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/wine.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">ワイン</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/beer.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">ビール</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/pork.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">豚・その他</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/seasoning.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">調味料</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/select-later.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">あとからセレクト</a>&ensp;<span style="color:rgba(250,250,248,.4);">｜</span>&ensp;<a href="/products/vegetable.html" style="color:rgba(250,250,248,.7);text-decoration:underline;">野菜</a></p>
+      <!-- static-catalog-links:end -->
+      <p class="footer-storage-note" style="margin:.6rem 0;font-size:.78rem;opacity:.8;">個人情報は、お問い合わせフォーム以外では一切収集しません。入力した寄付額やお気に入りは、お使いのスマートフォン（ブラウザ）の中にだけ保存され、当サイトのサーバーには送られません。安全性は、お使いのAIでもお確かめいただけます。</p>
+      <p class="footer-copy"><small class="pr-note">〈PR〉</small>&ensp;&copy; 2026 ふるさと納税高額納税者ガイド</p>
+    </div>
+  </footer>
+
+  <script>
+  // ハンバーガーメニュー
+  (function() {
+    var toggle = document.getElementById('nav-toggle');
+    var links  = document.getElementById('nav-links');
+    toggle.addEventListener('click', function() {
+      toggle.classList.toggle('open');
+      links.classList.toggle('open');
+    });
+    links.querySelectorAll('a').forEach(function(a) {
+      a.addEventListener('click', function() {
+        toggle.classList.remove('open');
+        links.classList.remove('open');
+      });
+    });
+  })();
+  </script>
+
+  <!-- 共通 品質フィルタ（quality-picks.html と物理的に同一ファイルを共有） -->
+  <script src="data/quality-filter.js?v=20260708b"></script>
+  <script>
+  const RAKUTEN_APP_ID = '3566c7ad-e2fb-4da0-8129-4c7700175c18';
+  const RAKUTEN_AFFILIATE_ID = '5437f6a6.17f23f2a.5437f6a7.256c4bc1';
+
+  // スケジューラー共通データ（downloadICS/openGCalでも使用）
+  let currentBudget = 0;
+  const MONTHS = [
+    { m:'1月',  mn:1,  pct:8,  cat:'定期便・日本酒',    kw:'日本酒',   kws:['日本酒','ワイン','焼酎'],
+      tip:'年間の食卓計画はここからスタート。定期便で、上質な品を毎月確保' },
+    { m:'2月',  mn:2,  pct:7,  cat:'海鮮・旬グルメ',    kw:'カニ',     kws:['カニ','海鮮','魚介'],
+      tip:'冬の最盛期。身入りのよい極上カニを、在庫豊富な今の時期に確実に確保' },
+    { m:'3月',  mn:3,  pct:8,  cat:'宿泊券・旅行',      kw:'宿泊券',   kws:['宿泊券'],
+      tip:'春の旅行計画を先取り。GW・夏休みに使える高級旅館の宿泊券を余裕をもって確保' },
+    { m:'4月',  mn:4,  pct:6,  cat:'旬のグルメ・お酒',  kw:'日本酒',   kws:['日本酒','ワイン','スイーツ'],
+      tip:'春の新酒が出揃う時期。蔵元直送の限定酒や春食材との厳選ペアリングを楽しむ' },
+    { m:'5月',  mn:5,  pct:7,  cat:'クラフトビール',    kw:'ビール',   kws:['ビール','魚介','スイーツ'],
+      tip:'ビールの季節が始まる。限定醸造のプレミアム地ビールセットを逃さず確保' },
+    { m:'6月',  mn:6,  pct:7,  cat:'定期便・夏食材',    kw:'うなぎ',   kws:['うなぎ','魚介','果物'],
+      tip:'🥬🍑旬の野菜・フルーツたち。鮮度を保った高級食材が毎月届く計画を。' },
+    { m:'7月',  mn:7,  pct:7,  cat:'夏の旬グルメ',      kw:'うなぎ',   kws:['うなぎ','魚介','果物'],
+      tip:'土用の丑を前に最高の状態で確保。養殖場直送の極上うなぎを先行予約' },
+    { m:'8月',  mn:8,  pct:6,  cat:'宿泊券（来年分）',  kw:'宿泊券',   kws:['宿泊券','スイーツ','果物'],
+      tip:'来年のGW・春旅行の人気枠を余裕で確保。予約困難な宿も今なら選べる' },
+    { m:'9月',  mn:9,  pct:10, cat:'お米・旬グルメ',        kw:'お米',     kws:['お米','工芸品','魚介'],
+      tip:'新米が出回る最良の時期。農家直送のブランド米を鮮度最高の今に' },
+    { m:'10月', mn:10, pct:12, cat:'松茸・牛肉・旬食材',kw:'黒毛和牛', kws:['黒毛和牛','お米','魚介'],
+      tip:'秋の旬食材ピーク。松茸・黒毛和牛をまとめて確保できる最後の機会' },
+    { m:'11月', mn:11, pct:13, cat:'年末向け厳選品',    kw:'黒毛和牛', kws:['黒毛和牛','カニ','おせち'],
+      tip:'最重要月。年末ラッシュ前に冷凍保管できる高級部位を先手で確実に押さえる' },
+    { m:'12月', mn:12, pct:9,  cat:'後から選べる品・旅行ポイント', kw:'カタログギフト', kws:['カタログギフト','おせち'],
+      tip:'残り枠を賢く活用。無期限ポイントで来年の贅沢旅行を今から設計',
+      featured: [
+        { name: '【ふるさと納税】あとからセレクト【ふるさとギフト】寄附70万円相当 あとから選べる！ギフト いくら 帆立 海鮮 牛肉 別海町 ケーキ アイス', url: 'https://www.furusato-tax.jp/product/detail/01691/5671856', portal: 'ふるさとチョイス', imageUrl: 'https://img.furusato-tax.jp/img/x/product/details/20250129/sd1_ac447254fe43a8e4a072c7d8c92685b3e46b24f3.jpg', price: 700000, note: '好きなタイミングで品を選べる' },
+        { name: 'ふるなびトラベル｜無期限トラベルポイント', url: 'https://tp.furunavi.jp/', portal: 'ふるなびトラベル', imageUrl: 'images/furunavi-travel_20260709b.jpg', note: '有効期限なし・国内外の宿泊に使える' },
+      ]
+    },
+  ];
+
+  // JST（UTC+9）で現在月を取得し、対応するMONTHSエントリを返す
+  function getCurrentMonthEntry() {
+    const jst = new Date(Date.now() + 9 * 3600 * 1000);
+    const month = jst.getUTCMonth() + 1;
+    return MONTHS.find(m => m.mn === month) || MONTHS[0];
+  }
+
+  // --- ICSダウンロード（iPhone・iCloud用）---
+  function downloadICS() {
+    if (!currentBudget) return;
+    const year = new Date().getFullYear();
+    const pad = n => String(n).padStart(2, '0');
+    const events = MONTHS.map(m => {
+      const amt = Math.round(currentBudget * m.pct / 100);
+      const start = `${year}${pad(m.mn)}01`;
+      const end   = `${year}${pad(m.mn)}${pad(new Date(year, m.mn, 0).getDate() > 1 ? 2 : 2)}`;
+      // 翌日で終日イベント
+      const endDate = new Date(year, m.mn - 1, 2);
+      const endStr = `${endDate.getFullYear()}${pad(endDate.getMonth()+1)}${pad(endDate.getDate())}`;
+      return [
+        'BEGIN:VEVENT',
+        `DTSTART;VALUE=DATE:${start}`,
+        `DTEND;VALUE=DATE:${endStr}`,
+        `SUMMARY:🎁 ふるさと納税 ${m.m} − ${amt}万円（${m.cat}）`,
+        `DESCRIPTION:おすすめ: ${m.cat}\\nポイント: ${m.tip}\\n\\nhttps://furusato-wife.com`,
+        `UID:furusato-${year}-${m.mn}@furusato-wife.com`,
+        'STATUS:CONFIRMED',
+        'END:VEVENT'
+      ].join('\r\n');
+    }).join('\r\n');
+
+    const ics = [
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//furusato-wife.com//AI Scheduler//JA',
+      'CALSCALE:GREGORIAN',
+      'METHOD:PUBLISH',
+      'X-WR-CALNAME:ふるさと納税スケジュール',
+      'X-WR-TIMEZONE:Asia/Tokyo',
+      events,
+      'END:VCALENDAR'
+    ].join('\r\n');
+
+    const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `furusato-schedule-${year}.ics`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+
+  // --- Googleカレンダー（年末リマインダー1件）---
+  function openGCal() {
+    if (!currentBudget) return;
+    const year = new Date().getFullYear();
+    const remaining = Math.round(currentBudget * 0.09); // 12月分目安
+    const title = encodeURIComponent(`🎁 ふるさと納税 年末締め切り注意！残枠 約${remaining}万円`);
+    const details = encodeURIComponent(
+      `ふるさと納税スケジューラーで作成したプランを確認してください。\n上限額: ${currentBudget}万円\n12月残枠目安: 約${remaining}万円\n\nhttps://furusato-wife.com`
+    );
+    const start = `${year}1201`;
+    const end   = `${year}1202`;
+    window.open(
+      `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${start}/${end}&details=${details}`,
+      '_blank'
+    );
+  }
+
+  // ===== HTML エスケープ（XSS対策） =====
+  function esc(s) {
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+
+  // 楽天サムネイルを高解像度化（_ex=600x600付与・2026-07-07）
+  function hiResImage(url) {
+    if (!url || !/thumbnail\.image\.rakuten\.co\.jp/i.test(url)) return url;
+    const m = url.match(/_ex=(\d+)x\d+/);
+    if (m) return parseInt(m[1], 10) >= 600 ? url : url.replace(/_ex=\d+x\d+/, '_ex=600x600');
+    return url + (url.includes('?') ? (url.endsWith('?') || url.endsWith('&') ? '' : '&') : '?') + '_ex=600x600';
+  }
+
+  // A8.net アフィリエイトリンク変換（ふるさとチョイス提携・2026-07-07）
+  // www.furusato-tax.jp のURL（フルURL or パス）ならA8ディープリンクに包む。それ以外はそのまま返す。
+  function buildAffiliateUrl(url) {
+    if (typeof url !== 'string' || !url) return '#'; // 非文字列(壊れたaffiliateRefs等)で全カード描画が落ちるのを防ぐ防御ガード（2026-07-08）
+    const A8MAT = '4B40F6+7K35S2+4560+BW8O2';
+    let fullUrl = url;
+    if (url.startsWith('/')) fullUrl = 'https://www.furusato-tax.jp' + url;
+    if (!/^https?:\/\/(www\.)?furusato-tax\.jp/i.test(fullUrl)) return url;
+    return 'https://px.a8.net/svt/ejp?a8mat=' + A8MAT + '&a8ejpredirect=' + encodeURIComponent(fullUrl);
+  }
+
+  // ===== お気に入り（localStorage ウィッシュリスト） =====
+  const WL_KEY = 'furusato_wishlist';
+  const PREFS_KEY = 'furusato_prefs';
+
+  function loadWishlist() {
+    try { return JSON.parse(localStorage.getItem(WL_KEY) || '[]'); } catch(e) { return []; }
+  }
+  function saveWishlist(list) {
+    localStorage.setItem(WL_KEY, JSON.stringify(list));
+    updateWishlistBadge();
+  }
+  function loadPrefs() {
+    try { return JSON.parse(localStorage.getItem(PREFS_KEY) || '{}'); } catch(e) { return {}; }
+  }
+  function savePrefs() {
+    const f = document.getElementById('sched-family');
+    const b = document.getElementById('budget'); // 旧スケジューラーセクション撤去済みのためnullガード（2026-07-09）
+    const prefs = {
+      budget: b ? (b.value || '') : '',
+      family: f ? f.value : '',
+      household: getHousehold(),
+      lastVisit: new Date().toISOString().slice(0,10)
+    };
+    localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
+  }
+  function getHousehold() {
+    const f = document.getElementById('sched-family');
+    return f && f.value ? f.value : '2人';
+  }
+  // スケジューラーとランキングの「人数」を相互同期
+  function mirrorHousehold(src) {
+    const a = document.getElementById('sched-family');
+    const b = document.getElementById('f-family');
+    if (!a || !b) return;
+    if (src === 'sched') b.value = a.value; else a.value = b.value;
+    savePrefs();
+  }
+  function updateWishlistBadge() {
+    const list = loadWishlist();
+    const nav = document.getElementById('wishlist-nav-btn');
+    if (nav) {
+      if (list.length > 0) {
+        nav.innerHTML = '❤️ お気に入り<span class="wishlist-badge visible">' + list.length + '</span>';
+      } else {
+        nav.innerHTML = '❤️ お気に入り';
+      }
+    }
+    const qb = document.getElementById('nav-quick-badge');
+    if (qb) {
+      if (list.length > 0) { qb.textContent = list.length; qb.style.display = 'inline-flex'; }
+      else { qb.style.display = 'none'; }
+    }
+  }
+  function toggleWishlistItem(btn) {
+    const name     = btn.dataset.name;
+    const url      = btn.dataset.url;
+    const category = btn.dataset.category || '';
+    const price    = btn.dataset.price || '';
+    const imageUrl = btn.dataset.image || '';
+    let list = loadWishlist();
+    const idx = list.findIndex(i => i.url === url);
+    if (idx >= 0) {
+      list.splice(idx, 1);
+      btn.classList.remove('added');
+    } else {
+      list.push({ name, url, category, price, imageUrl, addedAt: new Date().toISOString() });
+      btn.classList.add('added');
+      trackClick('wishlist', 'add_' + (category || 'unknown'));
+      showFavToast('❤️ お気に入りに追加しました');
+    }
+    saveWishlist(list);
+  }
+  let _favToastTimer = null;
+  function showFavToast(msg) {
+    let t = document.getElementById('fav-toast');
+    if (!t) {
+      t = document.createElement('div');
+      t.id = 'fav-toast';
+      t.className = 'fav-toast';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add('show')));
+    clearTimeout(_favToastTimer);
+    _favToastTimer = setTimeout(() => t.classList.remove('show'), 1600);
+  }
+  function showResumeBanner() {
+    const list = loadWishlist();
+    if (!list.length) return;
+    const prefs = loadPrefs();
+    const today = new Date().toISOString().slice(0,10);
+    if (prefs.lastVisit && prefs.lastVisit !== today) {
+      const banner = document.createElement('div');
+      banner.className = 'resume-banner';
+      banner.textContent = '❤️ ' + list.length + '件 保存中 — タップしてお気に入りを見る';
+      banner.onclick = () => { window.location.href = 'wishlist.html'; };
+      document.body.appendChild(banner);
+      setTimeout(() => { if (banner.parentNode) banner.remove(); }, 5000);
+    }
+  }
+
+  // ===== スケジュール生成 =====
+  function generateSchedule() {
+    const val = document.getElementById('budget').value;
+    const budget = parseFloat(val);
+    if (!budget || budget < 1) {
+      alert('上限額を入力してください');
+      return;
+    }
+    currentBudget = budget;
+    savePrefs();
+    trackClick('scheduler', 'generate');
+    let rows = MONTHS.map(m => {
+      const amt = Math.round(budget * m.pct / 100);
+      return `<tr class="sched-row" onclick="loadSchedulerProducts(${m.mn})" title="${m.cat}のおすすめを見る" style="cursor:pointer">
+        <td><strong>${m.m}</strong></td><td><strong>${amt}万円</strong></td>
+        <td><span class="sched-cat-link">${m.cat} →</span></td><td class="tip">${m.tip}</td>
+      </tr>`;
+    }).join('');
+    document.getElementById('schedule-result').innerHTML = `
+      <p style="font-size:.8rem;color:var(--text-muted);margin-bottom:.4rem;">月をクリックするとおすすめ品が表示されます</p>
+      <table class="schedule-table">
+        <thead><tr><th>月</th><th>目安予算</th><th>カテゴリ</th><th>ポイント</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+      <p class="schedule-note">※参考スケジュールです。実際の上限は税理士または公式ツールでご確認ください。</p>
+      <div class="cal-buttons" style="display:none">
+        <button class="cal-btn cal-ics" onclick="downloadICS()">📅 カレンダーに追加（iPhone・iCloud）</button>
+        <button class="cal-btn cal-gcal" onclick="openGCal()">📅 Googleカレンダーに追加</button>
+      </div>`;
+  }
+
+  // ===== スケジューラー：月クリック→おすすめ品表示 =====
+  async function loadSchedulerProducts(mn) {
+    const panel = document.getElementById('recommend-result');
+    if (!panel) return;
+    const monthData = MONTHS.find(m => m.mn === mn);
+    if (!monthData) return;
+
+    // 選択行ハイライト
+    document.querySelectorAll('.sched-row').forEach(r => r.classList.remove('sched-row-active'));
+    document.querySelectorAll('.sched-row')[mn - 1]?.classList.add('sched-row-active');
+
+    panel.style.display = 'block';
+    panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    panel.innerHTML = '<p class="recommend-loading">おすすめを読み込み中…</p>';
+
+    const wishlistUrls = loadWishlist().map(w => w.url);
+    const dbCat = DB_CAT_MAP[monthData.kw];
+    const allDb = await loadRankingDb();
+    let dbItems = [];
+    if (dbCat) {
+      dbItems = allDb
+        .filter(p => (p.categories||[p.category]).includes(dbCat) && p.displayLayer === 'standard' && !p.hideAffiliate)
+        .sort((a, b) => (b.price || 0) - (a.price || 0));
+    }
+
+    if (!dbItems.length) {
+      if (monthData.featured && monthData.featured.length) {
+        const featCards = monthData.featured.map(p => {
+          const imgHtml = p.imageUrl
+            ? (/^https?:\/\//i.test(p.imageUrl)
+                ? `<img src="${esc(hiResImage(p.imageUrl))}" alt="${esc(p.name)}" loading="lazy" style="object-fit:cover;">`
+                : `<picture><source srcset="${esc(p.imageUrl.replace(/\.(jpe?g|png)$/i, '.webp'))}" type="image/webp"><img src="${esc(hiResImage(p.imageUrl))}" alt="${esc(p.name)}" loading="lazy" style="object-fit:cover;"></picture>`)
+            : `<div style="width:100%;aspect-ratio:1;background:var(--bg-card,#f5f5f5);display:flex;align-items:center;justify-content:center;font-size:.78rem;color:#888;padding:.8rem;text-align:center;line-height:1.5;">${esc(p.note)}</div>`;
+          const shortName = p.name.length > 38 ? p.name.slice(0, 38) + '…' : p.name;
+          const inList = wishlistUrls.includes(p.url);
+          return `<div class="product-card" style="border:1px solid #e2c96a22;">
+            <a href="${esc(buildAffiliateUrl(p.url))}" target="_blank" rel="noopener sponsored nofollow">
+              ${imgHtml}
+              <p class="p-name" style="font-size:.82rem;">${esc(shortName)}</p>
+              ${p.price ? `<p class="p-price">${p.price.toLocaleString()}円</p>` : ''}
+              <p class="p-review" style="font-size:.72rem;">${esc(p.note)}</p>
+              <span class="p-btn">${esc(p.portal)}で見る →</span>
+            </a>
+            <button class="wishlist-add-btn${inList ? ' added' : ''}" title="気になる" data-name="${esc(p.name)}" data-url="${esc(p.url)}" data-category="12月おすすめ" data-price="${esc(String(p.price||''))}" data-image="${esc(p.imageUrl||'')}" onclick="event.stopPropagation();toggleWishlistItem(this)"></button>
+          </div>`;
+        }).join('');
+        panel.innerHTML = `<h3>🎁 ${mn}月のおすすめ品（${esc(monthData.cat)}）</h3>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:.8rem;">${esc(monthData.tip)}</p>
+          <div class="product-grid">${featCards}</div>`;
+        return;
+      }
+      panel.innerHTML = `<h3>🎁 ${mn}月のおすすめ品（${esc(monthData.cat)}）</h3><p class="recommend-empty">厳選品を準備中です。</p>`;
+      return;
+    }
+    const cards = dbItems.map(p => renderDbRankingCard(p, wishlistUrls)).join('');
+    const gridHtml = dbItems.length >= 4
+      ? `<div class="monthly-scroll-wrap">
+           <button class="scroll-arrow scroll-left" id="sched-arr-left" aria-label="前の商品">‹</button>
+           <div id="sched-products" class="product-scroll">${cards}</div>
+           <button class="scroll-arrow scroll-right" id="sched-arr-right" aria-label="次の商品">›</button>
+         </div>`
+      : `<div class="product-grid">${cards}</div>`;
+    panel.innerHTML = `
+      <h3>🎁 ${mn}月のおすすめ品（${esc(monthData.cat)}）</h3>
+      <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:.8rem;">${esc(monthData.tip)}</p>
+      ${gridHtml}`;
+    if (dbItems.length >= 4) initSchedScrollArrows();
+
+  }
+
+  function initSchedScrollArrows() {
+    const el   = document.getElementById('sched-products');
+    const btnL = document.getElementById('sched-arr-left');
+    const btnR = document.getElementById('sched-arr-right');
+    if (!el || !btnL || !btnR) return;
+    function upd() {
+      btnL.style.display = el.scrollLeft > 4 ? 'flex' : 'none';
+      btnR.style.display = el.scrollLeft + el.clientWidth < el.scrollWidth - 4 ? 'flex' : 'none';
+    }
+    btnL.onclick = () => el.scrollBy({ left: -240, behavior: 'smooth' });
+    btnR.onclick = () => el.scrollBy({ left: 240, behavior: 'smooth' });
+    el.addEventListener('scroll', upd, { passive: true });
+    upd();
+  }
+
+  // ===== 共通 品質フィルタは data/quality-filter.js に外部化（QUALITY_FILTER / passesQualityFilter / applyQualityFilter） =====
+
+  // ===== フィルターキーワード生成 =====
+  function buildFilterKeyword(base) {
+    const parts = ['ふるさと納税', base];
+    const g = id => { const el = document.getElementById(id); return el && el.checked; };
+    if (g('f-speed'))    parts.push('即日配送');
+    if (g('f-delivery')) parts.push('配達日指定');
+    if (g('f-sub'))      parts.push('定期便');
+    if (g('f-normal'))   parts.push('常温');
+    if (g('f-cool'))     parts.push('冷蔵');
+    if (g('f-frozen'))   parts.push('冷凍');
+    if (g('f-gift'))     parts.push('ギフト');
+    const family = document.getElementById('f-family');
+    if (family && family.value) parts.push(family.value);
+    const kw = document.getElementById('f-keyword');
+    if (kw && kw.value.trim()) parts.push(kw.value.trim());
+    return parts.join(' ');
+  }
+
+  // ===== DB厳選品キャッシュ =====
+  // ★DBの唯一の出口：却下品・非表示品はここで落とす（全セクション共通の安全弁）
+  let _rankingDbCache = null;
+  async function loadRankingDb() {
+    if (_rankingDbCache) return _rankingDbCache;
+    try {
+      // ?v=Date.now() 廃止（2026-07-09）。max-age=600 のブラウザキャッシュを効かせる
+      const r = await fetch('data/products.json');
+      const d = await r.json();
+      // 申込締切（orderDeadline）を過ぎた品は一覧・チップ・検索を含む全セクションで外す（Snow決定 2026-11-25・判定は isPastDeadline＝日本時間）
+      _rankingDbCache = (d.products || []).filter(p => p.displayLayer === 'standard' && !p.hideAffiliate && !isPastDeadline(p));
+      // 締切切れでおせちが0件になったら、12月でも上の「おせち」タブを消す（空の一覧を見せない）
+      if (!_rankingDbCache.some(p => Array.isArray(p.subCategory) && p.subCategory.includes('おせち'))) {
+        const oc = document.getElementById('osechi-season-chip'); if (oc) oc.remove();
+      }
+    } catch(e) { _rankingDbCache = []; }
+    return _rankingDbCache;
+  }
+
+  // DBカテゴリキーワードマッピング
+  const DB_CAT_MAP = {
+    '黒毛和牛': '牛肉', 'カニ': 'カニ', '海鮮': '海鮮', '宿泊券': '宿泊券',
+    '米': 'お米', 'お米': 'お米', '家電': '家電', '魚介': '魚介', 'うなぎ': 'うなぎ',
+    'ビール': 'ビール', '日本酒': '日本酒', '焼酎': '焼酎', 'ウイスキー': 'ウイスキー', 'ワイン': 'ワイン',
+    'スイーツ': 'スイーツ', '果物': '果物', '野菜': '野菜', '工芸品': '工芸品',
+    'カタログギフト': 'あとからセレクト', 'あとからセレクト': 'あとからセレクト',
+    '加工食品': '加工食品', '調味料': '調味料', 'おせち': '加工食品',
+    'その他': 'その他'
+  };
+  // kws のうちカテゴリの一部だけを指すもの → subCategory でも絞る（おせち＝加工食品全体に広がる不具合の修正 2026-11-09）
+  const DB_SUB_MAP = { 'おせち': 'おせち' };
+  function matchesDbKw(p, kw) {
+    const cat = DB_CAT_MAP[kw];
+    if (!cat || !(p.categories || [p.category]).includes(cat)) return false;
+    const sub = DB_SUB_MAP[kw];
+    return !sub || (Array.isArray(p.subCategory) && p.subCategory.includes(sub));
+  }
+
+  // ===== 直近2ヶ月以内発送判定（修正3: 2026-06-11）=====
+  function shipsWithinTwoMonths(name) {
+    const WITHIN = new Set([6, 7, 8]);
+    // 1) 年付き月パターン（最優先）
+    const yearMonthPat = /(\d{4})年\s*(\d{1,2})月/g;
+    let ym, yearMonths = [];
+    while ((ym = yearMonthPat.exec(name)) !== null) {
+      yearMonths.push([parseInt(ym[1]), parseInt(ym[2])]);
+    }
+    if (yearMonths.length) {
+      const [yr, mo] = yearMonths.reduce((a, b) => (a[0] * 12 + a[1] <= b[0] * 12 + b[1] ? a : b));
+      if (yr === 2026 && WITHIN.has(mo)) return true;
+      if (yr === 2026 && mo > 8) return false;
+      if (yr >= 2027) return false;
+    }
+    // 2) 月単独+発送語パターン（先行予約より優先）
+    const monthShipPat = /(\d{1,2})月(?:上旬|中旬|下旬)?(?:\s*[〜～~-]\s*\d{1,2}月(?:上旬|中旬|下旬)?(?:\d{1,2}日)?)?\s*(?:頃発送|発送予定|以降(?:順次)?発送|発送|出荷|以降)/g;
+    let ms;
+    while ((ms = monthShipPat.exec(name)) !== null) {
+      const mo = parseInt(ms[1]);
+      return WITHIN.has(mo);
+    }
+    // 3) シャインマスカット・梨は発送月明記が無い限り除外（実際は8月末〜9月発送が多い・Snow指示 2026-06-11）
+    if (/マスカット/.test(name) || /梨/.test(name.replace(/山梨/g, ''))) return false;
+    // 4) 先行予約で発送月不明 → 保守的除外
+    if (/先行予約/.test(name)) return false;
+    // 5) 発送時期記載なし → 即発送とみなす
+    return true;
+  }
+
+  function renderDbRankingCard(p, wishlistUrls) {
+    const pUrl = (p.affiliateRefs && Object.values(p.affiliateRefs)[0]) || p.tempUrl || '#';
+    const name = p.name.length > 50 ? p.name.slice(0, 50) + '…' : p.name;
+    const imgHtml = p.imageUrl
+      ? (/^https?:\/\//i.test(p.imageUrl)
+          ? `<img src="${esc(hiResImage(p.imageUrl))}" alt="${esc(p.name)}" loading="lazy" style="object-fit:cover;">`
+          : `<picture><source srcset="${esc(p.imageUrl.replace(/\.(jpe?g|png)$/i, '.webp'))}" type="image/webp"><img src="${esc(hiResImage(p.imageUrl))}" alt="${esc(p.name)}" loading="lazy" style="object-fit:cover;"></picture>`)
+      : `<div style="width:100%;aspect-ratio:1;background:var(--bg-card,#f5f5f5);display:flex;align-items:center;justify-content:center;font-size:.75rem;color:#888;">${esc(p.category||'')}</div>`;
+    const inList = wishlistUrls.includes(pUrl);
+    const usableLine = (() => {
+      const v = p.usableValue;
+      if (!v) return '';
+      const pct = Math.round(v / (p.price || 1) * 100);
+      const disp = v >= 10000 ? `約${(v/10000).toFixed(1)}万円相当` : `約${v.toLocaleString()}円相当`;
+      return `<p style="font-size:.72rem;color:rgba(201,145,43,.8);margin:.1rem 0 0;padding:0 0.6rem;">${disp}<br>（目安・寄付額の約${pct}%）</p>`;
+    })();
+    return `<div class="product-card" style="border:1px solid #e2c96a22;">
+      <a href="${esc(buildAffiliateUrl(pUrl))}" target="_blank" rel="noopener sponsored nofollow">
+        ${imgHtml}
+        <p class="p-name" style="font-size:.82rem;">${esc(name)}</p>
+        <p class="p-price"${p.price ? '' : ' style="visibility:hidden"'}>${p.price ? p.price.toLocaleString() + '円' : '—'}</p>
+        ${usableLine}
+        <p class="p-review" style="font-size:.72rem;">高評価多数<br>調査日 ${esc(p.lastVerifiedAt || '2026-06-04')}</p>
+        <span class="p-btn">${esc(p.portal||'詳細')}で見る →</span>
+      </a>
+      <button class="wishlist-add-btn${inList ? ' added' : ''}" title="気になる" data-name="${esc(p.name)}" data-url="${esc(pUrl)}" data-category="${esc(p.category||'')}" data-price="${esc(String(p.price||''))}" data-image="${esc(p.imageUrl||'')}" onclick="event.stopPropagation();toggleWishlistItem(this)"></button>
+    </div>`;
+  }
+
+  const ALCOHOL_CATS = ['ビール','日本酒','焼酎','ウイスキー','ワイン'];
+
+  // ===== 検索フィルター（7属性） =====
+  const NON_FOOD_KEYWORDS = new Set(['宿泊券', '家電', '工芸品', '食器', 'ファッション', '日用品', '家具・インテリア', '寝具', '鞄', 'スポーツ']);
+  // おすすめ順を商品名順で出すカテゴリ／金額の高い順で出すファッションのサブ（Snow指示 2026-06-18）
+  const NAME_SORT_CATS = new Set(['加工食品', '寝具', '宿泊券', 'その他']);
+  const FASHION_PRICE_SUBS = new Set(['オーダースーツ', 'コート']);
+
+  function getActiveFilters() {
+    const g = id => { const el = document.getElementById(id); return !!(el && el.checked); };
+    const temps = [];
+    if (g('f-frozen')) temps.push('frozen');
+    if (g('f-cool'))   temps.push('cool');
+    if (g('f-normal')) temps.push('room');
+    const kwEl = document.getElementById('f-keyword');
+    const kw = kwEl ? kwEl.value.trim() : '';
+    return { temps, sub: g('f-sub'), speed: g('f-speed'), delivery: g('f-delivery'), gift: g('f-gift'), kw };
+  }
+
+  // チェックボックス系フィルタの有無（食品カテゴリのみ適用・非食品では無視）
+  function hasActiveCheckboxFilters(f) {
+    return f.temps.length > 0 || f.sub || f.speed || f.delivery || f.gift;
+  }
+
+  function matchesFilters(p, f) {
+    if (f.temps.length > 0 && !f.temps.includes(p.shippingTemp)) return false;
+    if (f.sub && !p.isSubscription) return false;
+    if (f.speed    && !p.isFastDelivery)         return false;
+    if (f.delivery && !p.canSpecifyDeliveryDate) return false;
+    if (f.gift     && !p.isGiftSupported)        return false;
+    return true;
+  }
+
+  // キーワード絞り込み（名前・産地・要約・コメント・カテゴリを横断、AND一致・全角/半角空白で複数語）
+  function matchesKeyword(p, kw) {
+    const hay = [p.name, p.summary, p.xComment, p.region, p.category,
+                 ...(Array.isArray(p.categories) ? p.categories : []),
+                 ...(Array.isArray(p.subCategory) ? p.subCategory : [])]
+                 .filter(Boolean).join(' ').toLowerCase();
+    return kw.toLowerCase().split(/[\s　]+/).filter(Boolean).every(t => hay.includes(t));
+  }
+
+  function resetFilters() {
+    ['f-frozen','f-cool','f-normal','f-sub','f-speed','f-delivery','f-gift']
+      .forEach(id => { const el = document.getElementById(id); if (el) el.checked = false; });
+    const kwEl = document.getElementById('f-keyword');
+    if (kwEl) kwEl.value = '';
+    reloadCurrentRanking();
+  }
+
+  // ===== 楽天ランキング =====
+  let _currentRankingKeyword = null, _currentRankingSort = null, _currentRankingSub = null;
+  // from=sched流入時の予算（円）。有効な場合のみ初期ソートを「予算に近い順」にする（通常の並び順には影響しない）
+  let _schedBudgetYen = null;
+  const CATEGORY_SEASON = {
+    'カニ':     '旬: 11月〜2月（冬が最も身が詰まって美味）',
+    'うなぎ':   '旬: 6月〜7月（土用の丑に向けて早めに確保）',
+    'お米':     '旬: 9月〜11月（新米シーズン。早めに申込み）',
+    '米':       '旬: 9月〜11月（新米シーズン。早めに申込み）',
+    'ビール':   '旬: 5月〜8月（クラフトビールが充実する季節）',
+    '果物':     '旬: 6月〜9月（メロン・桃・さくらんぼ・ぶどう）',
+    '魚介':     '旬: 11月〜3月（冬の海鮮が特に豊富）',
+    '牛肉':     '旬: 通年（秋〜冬が特に贈答向き）',
+    '黒毛和牛': '旬: 通年（秋〜冬が特に贈答向き）',
+    '日本酒':   '旬: 1月・3〜4月・10〜12月（新酒・秋あがりの時期）',
+    'ワイン':   '旬: 11〜12月（ボージョレ解禁・クリスマス需要）',
+  };
+
+  function toggleAlcoholChip(btn) {
+    const sub = document.getElementById('alcohol-subchips');
+    const isOpen = sub.style.display !== 'none';
+    // 他のサブチップ行はすべて閉じる
+    document.querySelectorAll('.subchip-row').forEach(el => { if (el.id !== 'alcohol-subchips') el.style.display = 'none'; });
+    sub.style.display = isOpen ? 'none' : '';
+    document.querySelectorAll('.cat-chip').forEach(b => b.classList.remove('active'));
+    if (!isOpen) { btn.classList.add('active'); _activeSubRow = 'alcohol-subchips'; }
+  }
+
+  function selectCatChip(btn) {
+    document.querySelectorAll('.cat-chip').forEach(b => b.classList.remove('active'));
+    // サブチップ行の開閉：親チップ(data-subtarget)は対象行を開き他を閉じる／通常チップは全て閉じる／サブチップ自身は現状維持
+    if (!btn.classList.contains('cat-chip--sub')) {
+      const target = btn.dataset.subtarget || '';
+      document.querySelectorAll('.subchip-row').forEach(el => { el.style.display = (el.id === target) ? '' : 'none'; });
+    } else {
+      // URL(?cat=おせち等)でサブチップが直接選ばれた時、閉じた親の行を開いて選択中チップを見せる（2026-11-09）
+      const row = btn.closest('.subchip-row');
+      if (row) document.querySelectorAll('.subchip-row').forEach(el => { el.style.display = (el === row) ? '' : 'none'; });
+    }
+    btn.classList.add('active');
+    const isNonFood = NON_FOOD_KEYWORDS.has(btn.dataset.keyword);
+    document.querySelectorAll('.filter-chips input[type="checkbox"]').forEach(cb => {
+      cb.disabled = isNonFood;
+      const lbl = cb.closest('label');
+      if (lbl) { lbl.style.opacity = isNonFood ? '0.4' : ''; lbl.style.cursor = isNonFood ? 'not-allowed' : ''; }
+    });
+    // 注: 旧実装はここで「今月のおすすめ」見出し（monthly-season-note）を
+    // カテゴリ別の旬ラベルで上書きしていたが、6月の文が牛肉ラベル等に化ける不具合の原因のため撤去。
+    // 月のキャプションは loadMonthlyHighlight() が設定する月別tipのみとする。
+    loadRanking(btn.dataset.keyword, null, false, btn.dataset.sub || null);
+    updateCatToggleLabel(btn);
+    // サブ行の追跡：親チップ→そのサブ行 / 素のカテゴリ→サブ行なし / サブチップ→現状維持（親のサブ行を保持）
+    if (btn.dataset.subtarget) _activeSubRow = btn.dataset.subtarget;
+    else if (!btn.classList.contains('cat-chip--sub')) _activeSubRow = null;
+    else if (btn.closest('.subchip-row')) _activeSubRow = btn.closest('.subchip-row').id;
+    // モバイル: 選んだらパネルを畳んで商品を見せる。サブチップがあればその帯だけ残す（他カテゴリの大量チップは出さない）
+    if (window.matchMedia('(max-width:640px)').matches) {
+      renderMirror(_activeSubRow);
+      const _panel = document.querySelector('.ranking-filter-panel');
+      if (_panel) _panel.classList.add('cat-collapsed');
+    }
+  }
+  function updateCatToggleLabel(btn) {
+    const t = document.getElementById('cat-toggle');
+    if (!t || !btn) return;
+    const label = (btn.textContent || '').replace(/[▾▼]/g, '').trim();
+    t.innerHTML = '📂 カテゴリ・条件で絞る<span style="color:var(--accent,#c9912b);font-weight:600;">（現在：' + label + '）</span> ▾';
+  }
+  function toggleCatPanel() {
+    const panel = document.querySelector('.ranking-filter-panel');
+    const t = document.getElementById('cat-toggle');
+    if (!panel) return;
+    const collapsed = panel.classList.toggle('cat-collapsed');
+    if (t) t.setAttribute('aria-expanded', String(!collapsed));
+  }
+  var _activeSubRow = null;
+  // 折りたたみ時に、選択中カテゴリのサブチップだけを帯に複製表示（他カテゴリの大量チップは出さない）
+  function renderMirror(rowId) {
+    const mirror = document.getElementById('active-subchips');
+    if (!mirror) return;
+    mirror.innerHTML = '';
+    const row = rowId ? document.getElementById(rowId) : null;
+    if (!row) { mirror.classList.remove('has-subs'); return; }
+    row.querySelectorAll('.cat-chip').forEach(b => {
+      const c = b.cloneNode(true);
+      c.classList.remove('active');
+      if (c.dataset.sub && c.dataset.sub === _currentRankingSub) c.classList.add('active');
+      mirror.appendChild(c);
+    });
+    mirror.classList.toggle('has-subs', mirror.children.length > 0);
+  }
+  function triggerSearch() {
+    const active = document.querySelector('.cat-chip.active');
+    const kwEl = document.getElementById('f-keyword');
+    const kw = kwEl ? kwEl.value.trim() : '';
+    if (active) {
+      loadRanking(active.dataset.keyword, null, false);
+    } else if (kw) {
+      // カテゴリ未選択でもキーワードがあれば全カテゴリ横断検索
+      loadRanking('全て', null, false);
+    } else {
+      document.getElementById('ranking-result').innerHTML = '<p style="color:var(--text-muted);font-size:0.9rem">カテゴリを選ぶか、キーワードを入力して検索してください。</p>';
+    }
+  }
+  function reloadCurrentRanking() {
+    if (_currentRankingKeyword) loadRanking(_currentRankingKeyword, _currentRankingSort, true);
+  }
+  function reloadWithSort(mode) {
+    if (_currentRankingKeyword) loadRanking(_currentRankingKeyword, mode, true);
+  }
+  async function loadRanking(keyword, sortMode, isReload, subCat) {
+    _currentRankingKeyword = keyword;
+    _currentRankingSort = sortMode || null;
+    if (subCat !== undefined) _currentRankingSub = subCat;  // 明示渡し時のみ更新（ソート再読込時は保持）
+    const result = document.getElementById('ranking-result');
+    result.innerHTML = '<p class="loading">読み込み中...</p>';
+    trackClick('ranking', 'category_' + keyword);
+
+    const wishlistUrls = loadWishlist().map(w => w.url);
+    const header = '';
+    const s = sortMode;
+    const sortBar = `<div class="sort-bar">
+      <button class="sort-btn${!s ? ' active' : ''}" onclick="reloadWithSort(null)">おすすめ順</button>
+      <button class="sort-btn${s === 'price' || s === 'price_desc' ? ' active' : ''}" onclick="reloadWithSort('price_desc')">金額の高い順</button>
+      <button class="sort-btn${s === 'price_asc' ? ' active' : ''}" onclick="reloadWithSort('price_asc')">金額の低い順</button>
+    </div>`;
+
+    const db = await loadRankingDb();
+    const baseFilter = p => p.displayLayer === 'standard' && !p.hideAffiliate && p.wakeari !== true && !hasNgName(p.name || '');
+    let items;
+    if (keyword === '全て') {
+      items = db.filter(baseFilter);
+    } else {
+      const dbCat = DB_CAT_MAP[keyword];
+      const CAT_ALIASES = {
+        '海鮮': ['海鮮','魚介'], '米': ['米','お米'],
+        '黒毛和牛': ['牛肉','鶏肉'],
+        'あとからセレクト': ['あとからセレクト','カタログギフト'],
+        'お酒': ['ビール','日本酒','焼酎','ウイスキー','ワイン','その他のお酒']
+      };
+      const matchCats = CAT_ALIASES[keyword] || (dbCat ? [dbCat] : [keyword]);
+      items = db.filter(p => (p.categories||[p.category]).some(c => matchCats.includes(c)) && baseFilter(p));
+    }
+    // サブカテゴリ絞り込み（牛肉/米/家具/鞄/日用品のサブチップ用）
+    if (_currentRankingSub) {
+      items = items.filter(p => Array.isArray(p.subCategory) && p.subCategory.includes(_currentRankingSub));
+    }
+    items = items.map(enrichScores);
+    if (_schedBudgetYen && (!sortMode || sortMode === 'budget_proximity')) {
+      // from=sched流入時のみ：デフォルト（おすすめ順）を「予算に近い順」に置き換える。
+      // ユーザーが価格順などを明示選択したらそちらを優先。通常流入（_schedBudgetYen=null）は完全に不変
+      const target = _schedBudgetYen;
+      items.sort((a, b) => Math.abs((a.price || 0) - target) - Math.abs((b.price || 0) - target));
+    } else if (sortMode === 'price' || sortMode === 'price_desc') {
+      items.sort((a, b) => (b.price || 0) - (a.price || 0));
+    } else if (sortMode === 'price_asc') {
+      items.sort((a, b) => (a.price || 0) - (b.price || 0));
+    } else if (NAME_SORT_CATS.has(keyword) || (keyword === 'ファッション' && _currentRankingSub === 'その他') || (keyword === '黒毛和牛' && _currentRankingSub === '牛肉定期便')) {
+      // 加工食品・寝具・宿泊券・ファッションその他・牛肉定期便はおすすめ順を商品名順で表示（同一商品の散らばり防止・Snow指示 2026-06-18）
+      items = sortForDisplay(items).sort((a, b) => (a.name || '').localeCompare(b.name || '', 'ja'));
+    } else if (keyword === 'ファッション' && FASHION_PRICE_SUBS.has(_currentRankingSub)) {
+      // ファッションのスーツ・コート・その他は金額の高い順（Snow指示 2026-06-18）
+      items.sort((a, b) => (b.price || 0) - (a.price || 0));
+    } else {
+      items = sortForDisplay(items);
+      // 「全て」のおすすめ順は今月の旬カテゴリ（MONTHS.kws・7月ならうなぎ/魚介/果物）を先頭に
+      // （Snow指示 2026-07-08。season.bestMonthsは家電にも付いており旬判定に使えないためカテゴリで判定）
+      if (keyword === '全て') {
+        const seasonKws = getCurrentMonthEntry().kws || [];
+        const inSeason = p => seasonKws.some(k => matchesDbKw(p, k));
+        items = [...items.filter(inSeason), ...items.filter(p => !inSeason(p))];
+      }
+    }
+    const isNonFood = NON_FOOD_KEYWORDS.has(keyword);
+    const filters = getActiveFilters();
+    // チェックボックス系は食品のみ適用、キーワードは全カテゴリ共通で適用
+    if (!isNonFood && hasActiveCheckboxFilters(filters)) {
+      items = items.filter(p => matchesFilters(p, filters));
+    }
+    if (filters.kw) {
+      items = items.filter(p => matchesKeyword(p, filters.kw));
+    }
+    const anyFilterActive = (!isNonFood && hasActiveCheckboxFilters(filters)) || !!filters.kw;
+    if (!items.length) {
+      const msg = anyFilterActive
+        ? '<p style="color:var(--text-muted);font-size:.9rem">条件に一致する品がありません。<button onclick="resetFilters()" style="margin-left:8px;padding:4px 12px;background:var(--accent,#c9912b);color:#fff;border:none;border-radius:4px;cursor:pointer;font-size:.82rem;">条件をリセット</button></p>'
+        : '<p>このカテゴリの厳選データを準備中です。近日追加予定。</p>';
+      result.innerHTML = msg;
+      return;
+    }
+    const cards = '<div class="product-grid">'
+      + items.map(p => renderDbRankingCard(p, wishlistUrls)).join('')
+      + '</div>';
+    result.innerHTML = sortBar + header + cards;
+    applyLoadMore(result, 12);
+  }
+
+  // 「もっと見る」: 先頭N件だけ表示し、ボタンで段階的に追加（スクロール負担の軽減）
+  function applyLoadMore(container, step) {
+    const grid = container.querySelector('.product-grid');
+    if (!grid) return;
+    const cards = Array.from(grid.children);
+    if (cards.length <= step) return;
+    let shown = step;
+    cards.forEach((c, i) => { if (i >= shown) c.style.display = 'none'; });
+    const wrap = document.createElement('div');
+    wrap.style.cssText = 'text-align:center;margin:1.6rem 0 .5rem;';
+    function render() {
+      const remaining = cards.length - shown;
+      wrap.innerHTML = '<button type="button" style="font-family:inherit;font-size:.9rem;font-weight:700;background:var(--off-white,#FAFAF8);color:var(--navy,#1A2332);border:1.5px solid var(--navy,#1A2332);border-radius:24px;padding:.7rem 1.8rem;cursor:pointer;">もっと見る（残り' + remaining + '件）</button>';
+      wrap.querySelector('button').addEventListener('click', () => {
+        const next = Math.min(shown + step, cards.length);
+        for (let i = shown; i < next; i++) cards[i].style.display = '';
+        shown = next;
+        if (shown >= cards.length) wrap.remove(); else render();
+      });
+    }
+    render();
+    grid.after(wrap);
+  }
+
+  // ===== おすすめ表示（Apps Script連携） =====
+  const APPS_SCRIPT_URL = ''; // TODO: Google Apps Script Web App URL をここに入力
+
+  async function loadRecommendations(month, category) {
+    const panel = document.getElementById('recommend-result');
+    if (!panel) return;
+    panel.style.display = 'block';
+    panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    const household = getHousehold();
+    if (!APPS_SCRIPT_URL) {
+      panel.innerHTML = '<h3>📋 ' + esc(category) + '（' + month + '月）のおすすめ</h3>'
+        + '<p class="recommend-empty">おすすめデータを準備中です。</p>';
+      return;
+    }
+    panel.innerHTML = '<p class="recommend-loading">おすすめを読み込み中…</p>';
+    try {
+      const params = new URLSearchParams({ month: String(month), category, household });
+      const res = await fetch(APPS_SCRIPT_URL + '?' + params.toString());
+      const data = await res.json();
+      if (!data.products || !data.products.length) {
+        panel.innerHTML = '<h3>📋 ' + esc(category) + '（' + month + '月）のおすすめ</h3><p class="recommend-empty">このカテゴリのおすすめを準備中です。</p>';
+        return;
+      }
+      // 共通 品質フィルタ適用（スケジューラーのおすすめもランキングと同一基準）
+      const products = (data.products || []).filter(p =>
+        passesQualityFilter(p.name, p.review_count, p.review_score));
+      if (!products.length) {
+        panel.innerHTML = '<h3>📋 ' + esc(category) + '（' + month + '月）のおすすめ</h3><p class="recommend-empty">掲載基準を満たすおすすめを準備中です。</p>';
+        return;
+      }
+      const wishlistUrls = loadWishlist().map(w => w.url);
+      let cards = products.map(p => {
+        const pUrl = p.affiliate_url || p.temp_url || '#';
+        const inList = wishlistUrls.includes(pUrl);
+        return '<div class="recommend-card">'
+          + '<p class="rc-name">' + esc(p.name) + '</p>'
+          + '<p class="rc-region">🏯 ' + esc(p.region) + '</p>'
+          + '<p class="rc-price">寄附額：' + esc(String(p.price)) + '万円〜</p>'
+          + '<p class="rc-score">★' + esc(String(p.review_score)) + '（' + esc(String(p.review_count)) + '件）' + (p.delivery_ok === '○' ? ' 📅配達日指定可' : '') + '</p>'
+          + (p.summary ? '<p class="rc-summary">' + esc(p.summary) + '</p>' : '')
+          + '<a href="' + esc(pUrl) + '" target="_blank" rel="noopener sponsored" class="rc-btn">詳しく見る →</a>'
+          + '<button class="wishlist-add-btn' + (inList ? ' added' : '') + '" data-name="' + esc(p.name) + '" data-url="' + esc(pUrl) + '" data-category="' + esc(p.category) + '" data-price="' + esc(String(p.price)) + '" data-image="' + esc(p.imageUrl||'') + '" onclick="event.stopPropagation();toggleWishlistItem(this)" title="気になる"></button>'
+          + '</div>';
+      }).join('');
+      panel.innerHTML = '<h3>📋 ' + esc(category) + '（' + month + '月）のおすすめ <small style="font-weight:normal;font-size:0.75rem;color:var(--text-muted)">世帯：' + esc(household) + '</small></h3>'
+        + '<div class="recommend-grid">' + cards + '</div>'
+        + '<p class="schedule-note">※ 複数ポータルを横断してリサーチした厳選品です。</p>';
+    } catch(e) {
+      panel.innerHTML = '<p class="recommend-empty">データを読み込めませんでした。</p>';
+    }
+  }
+
+  // ===== GA4 クリックトラッキング =====
+  function trackClick(category, label) {
+    if (typeof gtag !== 'undefined') {
+      gtag('event', 'click', { event_category: category, event_label: label });
+    }
+  }
+
+  // ===== 月別おすすめ（products.json の season.bestMonths ＋ キーワードフォールバック） =====
+  const SEASON_KWS = {
+    1:  ['鍋', '牡蠣', 'カニ'],
+    2:  ['苺', '牡蠣', '米'],
+    3:  ['桜鯛', '山菜', '米'],
+    4:  ['山菜', '筍', '米'],
+    5:  ['初鰹', 'BBQ', '米'],
+    6:  ['うなぎ', 'アイス', 'さくらんぼ'],
+    7:  ['うなぎ', 'アイス', 'そうめん'],
+    8:  ['アイス', 'スイカ', 'そうめん'],
+    9:  ['ぶどう', '新米', '梨'],
+    10: ['松茸', '新米', 'カニ'],
+    11: ['カニ', '鍋', '牡蠣'],
+    12: ['カニ', '牡蠣', '年末'],
+  };
+  const SEASON_NOTE = {
+    1: '牡蠣・カニ・鍋セット', 2: '苺・牡蠣・米',
+    3: '桜鯛・山菜・米', 4: '山菜・筍・米',
+    5: '初鰹・BBQ肉・米',
+    6: '土用の丑に向けてうなぎ・夏のアイス・初夏のさくらんぼが旬',
+    7: 'うなぎ（土用の丑）・夏のアイス・そうめん',
+    8: '夏のアイス・スイカ・そうめん',
+    9: '新米・ぶどう・梨', 10: '松茸・新米・カニ',
+    11: 'カニ・牡蠣・鍋セット', 12: 'カニ・牡蠣・年末ギフト',
+  };
+
+  // ===== 同一シリーズ判定（今月のおすすめ・同シリーズ1件制限・index.html と同一 2026-07-23）=====
+  // 正規化した商品名同士に8文字以上の共通部分文字列があれば同一シリーズとみなす
+  function seriesNormalize(name) {
+    return String(name || '').replace(/【[^】]*】/g, '').replace(/[\s（）()『』「」［］\[\]《》＜＞<>〈〉・、。～〜]/g, '');
+  }
+  // 申込締切（orderDeadline: "YYYY-MM-DD"）を過ぎた品は今月のおすすめから外す（Snow②A 2026-11-10）
+  function isPastDeadline(p) {
+    if (!p.orderDeadline) return false;
+    const t = new Date(Date.now() + 9 * 3600 * 1000);  // 日本時間の日付で判定
+    const today = t.getUTCFullYear() + '-' + String(t.getUTCMonth() + 1).padStart(2, '0') + '-' + String(t.getUTCDate()).padStart(2, '0');
+    return today > p.orderDeadline;
+  }
+  function isSameSeries(a, b) {
+    const s = seriesNormalize(a.name), t = seriesNormalize(b.name);
+    if (!s || !t) return false;
+    const short = s.length <= t.length ? s : t;
+    const long = s.length <= t.length ? t : s;
+    for (let i = 0; i + 8 <= short.length; i++) {
+      if (long.includes(short.slice(i, i + 8))) return true;
+    }
+    return false;
+  }
+
+  async function loadMonthlyHighlight() {
+    const entry = getCurrentMonthEntry();
+    const monthNum = entry.mn;
+    const jst = new Date(Date.now() + 9 * 3600 * 1000);
+    const year = jst.getUTCFullYear();
+    document.getElementById('current-month-label').textContent = monthNum;
+
+
+    const CACHE_KEY = 'monthly_hl_products_v4_' + year + '_' + monthNum;
+    const CACHE_TTL = 12 * 60 * 60 * 1000;
+
+    const cached = localStorage.getItem(CACHE_KEY);
+    if (cached) {
+      try {
+        const { data, ts } = JSON.parse(cached);
+        if (Date.now() - ts < CACHE_TTL) { renderMonthlyProducts(data.filter(p => !isPastDeadline(p))); return; }
+      } catch(e) {}
+    }
+
+    try {
+      const all = (await loadRankingDb()).filter(p => !isPastDeadline(p));  // 締切後の品は全経路で除外
+
+      // 12月は「あとからセレクト」とおせちを交互に表示（Snow②A 2026-11-09・旧＝あとからセレクトのみ）
+      //   あとからセレクトは値段順・同一シリーズ1件（ふるなびトラベル0円も残す）／交互に並べて先頭8件
+      if (monthNum === 12) {
+        const dedupe = arr => arr.reduce((acc, p) => (acc.some(q => q.id === p.id || isSameSeries(q, p)) ? acc : [...acc, p]), []);
+        // あとからセレクトは名前の先頭12文字で同一シリーズ判定（isSameSeries だと「あとからセレクト」8文字一致でトラベルポイントまで同一扱いになる）
+        const A = all
+          .filter(p => p.category === 'あとからセレクト')
+          .sort((a, b) => (b.price || 0) - (a.price || 0))
+          .filter((p, i, arr) => arr.findIndex(q => (q.name || '').slice(0, 12) === (p.name || '').slice(0, 12)) === i);
+        const O = dedupe(all.filter(p => (p.categories || [p.category]).includes('加工食品')
+          && Array.isArray(p.subCategory) && p.subCategory.includes('おせち')))
+          .filter(p => !A.some(q => q.id === p.id));
+        const dec = [];
+        for (let i = 0; i < Math.max(A.length, O.length); i++) {
+          if (A[i]) dec.push(A[i]);
+          if (O[i]) dec.push(O[i]);
+        }
+        const data = dec.slice(0, 8);
+        localStorage.setItem(CACHE_KEY, JSON.stringify({ data, ts: Date.now() }));
+        renderMonthlyProducts(data);
+        return;
+      }
+
+      // 1) season.bestMonths に今月が含まれる商品を優先
+      //    家電・宿泊券はその月の kws に明示されている場合のみ表示
+      const allowedCats = new Set((entry.kws || [entry.kw]).map(k => DB_CAT_MAP[k]).filter(Boolean));
+      let picks = all.filter(p => {
+        if (p.displayLayer !== 'standard' || p.hideAffiliate) return false;
+        if (!p.season || !Array.isArray(p.season.bestMonths) || !p.season.bestMonths.includes(monthNum)) return false;
+        if (NON_FOOD_KEYWORDS.has(p.category) && !allowedCats.has(p.category)) return false;
+        return true;
+      });
+      // peakMonth が今月 → 先頭
+      picks.sort((a, b) => (b.season?.peakMonth === monthNum ? 1 : 0) - (a.season?.peakMonth === monthNum ? 1 : 0));
+
+      // 2) MONTHS[].kws の候補を常に用意し、同一シリーズ1件制限をかけながら表示上限8件まで埋める
+      //    （旧実装は「季節一致4件以上で補充停止」＝11月のおせち等が出ないバグ・index.html e22c045 と同方式 2026-11-09）
+      //    a) kws の各kwから最低1件を確保（季節一致の中に無ければkw候補の先頭）
+      //    b) 季節一致の残り → c) kwごとの順番取り（ラウンドロビン）で8件まで
+      const MAX_MONTHLY = 8;
+      const monthKws = entry.kws || [entry.kw];
+      const kwBuckets = monthKws.map(k => all.filter(p => p.displayLayer === 'standard' && !p.hideAffiliate && matchesDbKw(p, k)));
+      const chosen = [];
+      const tryAdd = p => {
+        if (!p || chosen.length >= MAX_MONTHLY) return false;
+        if (chosen.some(q => q.id === p.id || isSameSeries(q, p))) return false;
+        chosen.push(p);
+        return true;
+      };
+      monthKws.forEach((k, i) => {
+        if (chosen.some(q => matchesDbKw(q, k))) return;
+        const cands = [...picks.filter(p => matchesDbKw(p, k)), ...kwBuckets[i]];
+        for (const p of cands) { if (tryAdd(p)) break; }
+      });
+      for (const p of picks) tryAdd(p);
+      const cursors = kwBuckets.map(() => 0);
+      while (chosen.length < MAX_MONTHLY && kwBuckets.some((b, i) => cursors[i] < b.length)) {
+        kwBuckets.forEach((b, i) => {
+          while (cursors[i] < b.length) { if (tryAdd(b[cursors[i]++])) break; }
+        });
+      }
+      // 表示順：季節一致（peakMonth優先の順）→ kw補充分（選ばれた順）
+      const pickOrder = new Map(picks.map((p, i) => [p.id, i]));
+      let data = chosen
+        .map((p, i) => ({ p, k: pickOrder.has(p.id) ? pickOrder.get(p.id) : picks.length + i }))
+        .sort((a, b) => a.k - b.k)
+        .map(x => x.p);
+      // 6月のみ: 直近2ヶ月以内に届く旬の野菜・フルーツを同じ棚に統合（Snow指示 2026-06-11）
+      if (monthNum === 6) {
+        const isVegFruit = p => ['野菜', '果物'].some(c => (p.categories || [p.category]).includes(c));
+        data = data.filter(p => !isVegFruit(p) || shipsWithinTwoMonths(p.name || ''));
+        const ids = new Set(data.map(p => p.id));
+        const vegFruit = all.filter(p => isVegFruit(p)
+          && p.displayLayer === 'standard' && !p.hideAffiliate
+          && !ids.has(p.id)
+          && shipsWithinTwoMonths(p.name || ''));
+        data = [...data, ...vegFruit];
+      }
+      localStorage.setItem(CACHE_KEY, JSON.stringify({ data, ts: Date.now() }));
+      renderMonthlyProducts(data);
+    } catch(e) {
+      document.getElementById('monthly-products').innerHTML = '<p style="color:var(--text-muted);font-size:0.85rem">データを読み込めませんでした。</p>';
+    }
+  }
+
+  function renderMonthlyProducts(products) {
+    const container = document.getElementById('monthly-products');
+    if (!products.length) { container.innerHTML = ''; return; }
+    const wishlistUrls = loadWishlist().map(w => w.url);
+    container.innerHTML = products.map(p => renderDbRankingCard(p, wishlistUrls)).join('');
+    initMonthlyScrollArrows();
+  }
+
+  function initMonthlyScrollArrows() {
+    const el   = document.getElementById('monthly-products');
+    const btnL = document.getElementById('monthly-arr-left');
+    const btnR = document.getElementById('monthly-arr-right');
+    if (!el || !btnL || !btnR) return;
+    function upd() {
+      btnL.style.display = el.scrollLeft > 4 ? 'flex' : 'none';
+      btnR.style.display = el.scrollLeft + el.clientWidth < el.scrollWidth - 4 ? 'flex' : 'none';
+    }
+    btnL.onclick = () => el.scrollBy({ left: -240, behavior: 'smooth' });
+    btnR.onclick = () => el.scrollBy({ left: 240, behavior: 'smooth' });
+    el.addEventListener('scroll', upd, { passive: true });
+    upd();
+  }
+
+  // ===== お気に入り メモ更新 =====
+  function updateWishlistMemo(idx, memo) {
+    const list = loadWishlist();
+    if (list[idx]) { list[idx].memo = memo; saveWishlist(list); }
+  }
+
+  // ===== お気に入り 共有 =====
+  function buildShareText() {
+    const list = loadWishlist();
+    if (!list.length) return '';
+    return 'ふるさと納税お気に入り\n\n'
+      + list.map((w, i) => `${i+1}. ${w.name}${w.memo ? '（'+w.memo+'）' : ''}\n   ${w.url}`).join('\n\n')
+      + '\n\n— furusato-wife.com';
+  }
+  function shareWishlistLine() {
+    const text = buildShareText();
+    if (!text) { alert('お気に入りが空です'); return; }
+    window.open('https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent('https://furusato-wife.com') + '&text=' + encodeURIComponent(text), '_blank');
+  }
+  function shareWishlistMail() {
+    const text = buildShareText();
+    if (!text) { alert('お気に入りが空です'); return; }
+    window.location.href = 'mailto:?subject=' + encodeURIComponent('ふるさと納税お気に入り') + '&body=' + encodeURIComponent(text);
+  }
+
+  // ===== 改善B: DBロード後にカテゴリチップの0件を非表示 =====
+  async function updateChipVisibility() {
+    const db = await loadRankingDb();
+    // loadRankingDb() は displayLayer==='standard' && !hideAffiliate のみを返す
+    const baseFilter = p => p.wakeari !== true;
+    const listedDb = db.filter(baseFilter);
+
+    const CAT_ALIASES_VIS = {
+      '海鮮': ['海鮮','魚介'], '米': ['米','お米'],
+      '黒毛和牛': ['牛肉','鶏肉'],
+      'あとからセレクト': ['あとからセレクト','カタログギフト']
+    };
+
+    function countForKeyword(keyword, sub) {
+      const dbCat = DB_CAT_MAP[keyword];
+      const matchCats = CAT_ALIASES_VIS[keyword] || (dbCat ? [dbCat] : [keyword]);
+      return listedDb.filter(p => {
+        if (!(p.categories||[p.category]).some(c => matchCats.includes(c))) return false;
+        if (sub) return Array.isArray(p.subCategory) && p.subCategory.includes(sub);
+        return true;
+      }).length;
+    }
+
+    document.querySelectorAll('.cat-chip').forEach(chip => {
+      const kw = chip.dataset.keyword;
+      if (!kw || kw === '全て') return; // 「全て」は常に表示
+
+      if (chip.classList.contains('cat-chip--sub')) {
+        // サブチップ（酒種別＝カテゴリ／牛肉等＝data-subのサブカテゴリ）: 個別に判定
+        const count = countForKeyword(kw, chip.dataset.sub);
+        chip.style.display = count > 0 ? '' : 'none';
+      } else if (kw === 'お酒') {
+        // 親チップ「🍶 お酒 ▾」: 酒サブ5種合計が0なら非表示
+        const total = ALCOHOL_CATS.reduce((sum, cat) => sum + countForKeyword(cat), 0);
+        chip.style.display = total > 0 ? '' : 'none';
+      } else {
+        const count = countForKeyword(kw);
+        chip.style.display = count > 0 ? '' : 'none';
+      }
+    });
+  }
+
+  // ===== 初期化 =====
+  document.addEventListener('DOMContentLoaded', function() {
+    const prefs = loadPrefs();
+    if (prefs.family) {
+      ['sched-family','f-family'].forEach(function(id){ const el=document.getElementById(id); if(el) el.value=prefs.family; });
+    }
+    // URLパラメータでスケジューラー予算を自動セット
+    const urlBudget = new URLSearchParams(location.search).get('budget');
+    if (urlBudget) { const b = document.getElementById('budget'); if (b) { b.value = urlBudget; } }
+    if (prefs.budget) {
+      const b = document.getElementById('budget');
+      if (b && !b.value) b.value = prefs.budget;
+    }
+    updateWishlistBadge();
+    showResumeBanner();
+    loadMonthlyHighlight();
+    // DBロード完了後に0件チップを非表示
+    updateChipVisibility();
+    // URLパラメータでのカテゴリ自動選択は下部の一本化スクリプト（window.load）で処理する
+    // （2026-07-08 Snow実機バグ修正：ここでの重複実行と表記ゆれ未対応を解消するため撤去）
+  });
+
+  </script>
+
+  <!-- ページトップへ戻るボタン -->
+  <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="ページトップへ">↑ TOPへ戻る</button>
+  <script>
+  (function(){
+    var btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', function(){
+      var scrolled = window.scrollY || document.documentElement.scrollTop;
+      // 商品リストが長くても早めに出るよう固定px基準（Snow指示 2026-06-18）
+      if (scrolled > 600) {
+        btn.classList.add('visible');
+      } else {
+        btn.classList.remove('visible');
+      }
+    }, {passive: true});
+  })();
+  </script>
+
+
+  <!-- ===== products.html: from=sched流入バナー・予算に近い順ソート・計測（2026-07-08新設） ===== -->
+  <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var p = new URLSearchParams(location.search);
+    var from = p.get('from');
+    if (from !== 'sched') return;
+    var m = parseInt(p.get('m'), 10);
+    var budget = parseFloat(p.get('budget'));
+    var hasMonthBudget = !isNaN(m) && m >= 1 && m <= 12 && !isNaN(budget) && budget > 0;
+    if (!isNaN(budget) && budget > 0) { _schedBudgetYen = Math.round(budget * 10000); }
+
+    var banner = document.getElementById('products-landing-banner');
+    if (banner) {
+      var text = hasMonthBudget
+        ? ('📋 ' + m + '月の目安予算：' + budget + '万円 ｜ ')
+        : '📋 ';
+      banner.style.display = 'block';
+      banner.innerHTML = '<div class="products-landing-banner">'
+        + '<span>' + text + '<a href="index.html#scheduler">← スケジューラーに戻る</a></span>'
+        + '<button type="button" class="products-landing-banner-close" aria-label="閉じる" onclick="this.closest(\'#products-landing-banner\').style.display=\'none\'">×</button>'
+        + '</div>';
+    }
+
+    if (typeof trackClick === 'function' && !window._schedLandingTracked) {
+      window._schedLandingTracked = true;
+      trackClick('scheduler', 'products_landing');
+    }
+  });
+  </script>
+
+  <!-- ===== products.html: URLの ?cat / ?sub からカテゴリ自動選択 =====
+       2026-07-08 Snow実機バグ修正：ig.html等の外部誘導カテゴリ名（例: 牛肉・お米）が
+       products.html側チップの実際の data-keyword（黒毛和牛・米）と表記が異なり
+       自動選択に失敗していたため、エイリアス表を追加。あわせて固定タイムアウト頼みを
+       やめ、チップDOM描画完了をポーリングで確認してから click() する堅牢な形に変更。
+       該当チップが見つからない場合は何もせず無害にスキップする。 -->
+  <script>
+  window.addEventListener('load', function () {
+    var p = new URLSearchParams(location.search);
+    var cat = p.get('cat'); var sub = p.get('sub');
+    // 記事など外部からの ?teiki=1 流入：📦定期便フィルタを自動ONにする（regular-delivery.html等の動線用）
+    var teiki = (p.get('teiki') === '1' || p.get('teiki') === 'true');
+    function applyTeiki() {
+      if (!teiki) return;
+      var fs = document.getElementById('f-sub');
+      if (fs && !fs.checked) {
+        fs.checked = true;
+        if (typeof reloadCurrentRanking === 'function') reloadCurrentRanking();
+      }
+    }
+    if (!cat) {
+      // カテゴリ未指定なら「全て」を自動表示してグリッドを埋める（空の余白を防ぐ）
+      var allBtn = document.querySelector('.cat-chip[data-keyword="全て"]');
+      if (allBtn && typeof selectCatChip === 'function') {
+        setTimeout(function () { try { selectCatChip(allBtn); applyTeiki(); } catch (e) {} }, 650);
+      }
+      return;
+    }
+    // 外部ページ（ig.html等）が使うカテゴリ表記 → products.html チップの実際の data-keyword
+    var CAT_URL_ALIASES = { '牛肉': '黒毛和牛', 'お米': '米', 'おせち': '加工食品' };
+    var CAT_URL_SUBS = { 'おせち': 'おせち' };  // ?cat=おせち → 加工食品＞おせち サブチップ
+    if (!sub && CAT_URL_SUBS[cat]) sub = CAT_URL_SUBS[cat];
+    var resolvedCat = CAT_URL_ALIASES[cat] || cat;
+    var esc = (window.CSS && CSS.escape) ? CSS.escape : function (x) { return x.replace(/"/g, '\\"'); };
+    function findChip() {
+      var el = null;
+      if (sub) el = document.querySelector('.cat-chip[data-keyword="' + esc(resolvedCat) + '"][data-sub="' + esc(sub) + '"]');
+      if (!el) el = document.querySelector('.cat-chip[data-keyword="' + esc(resolvedCat) + '"]:not(.cat-chip--sub)');
+      if (!el) el = document.querySelector('.cat-chip[data-keyword="' + esc(resolvedCat) + '"]');
+      return el;
+    }
+    // チップDOM・selectCatChip関数の準備完了をポーリングで確認（最大3秒・150ms間隔）
+    var attempts = 0;
+    (function pick() {
+      attempts++;
+      var el = findChip();
+      if (el && typeof selectCatChip === 'function') {
+        try {
+          selectCatChip(el);
+          // from=sched流入で予算が有効な場合のみ、初期表示を「予算に近い順」に上書き（通常の並び順には影響しない）
+          if (_schedBudgetYen && typeof loadRanking === 'function') {
+            loadRanking(el.dataset.keyword, 'budget_proximity', true, el.dataset.sub || sub || null);
+          }
+          el.scrollIntoView({ inline: 'center', block: 'nearest' });
+          applyTeiki();
+        } catch (e) {}
+        return;
+      }
+      if (attempts < 20) { setTimeout(pick, 150); }
+      // 20回試して見つからなければ該当チップなしとして無害にスキップ
+    })();
+  });
+  </script>
+<img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B40F6+7K35S2+4560+BW8O2" alt="" loading="lazy">
+</body>
+</html>

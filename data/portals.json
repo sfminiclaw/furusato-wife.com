@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2026-07-09",
+    "note": "AIチーム6体会議（R1〜R4）2026-06-04 確定。baseTrustScoreはGrok X実調査 + Perplexity最新ポータル評判に基づく。毎月1回レビュー・必要に応じ手動更新。commissionRateは成果報酬率（提携ASP経由）。",
+    "priorityPolicy": "表示優先はpriority昇順（1が最優先）。成果報酬率（commissionRate）はタイブレーク専用。信頼性＞収益率を設計原則とする。",
+    "updateSchedule": "月次（毎月1日）または重大インシデント発生時に即時更新",
+    "a8matNote": "a8mat取得 2026-06-10。ディープリンク形式: https://px.a8.net/svt/ejp?a8mat=<MAT>&a8ejpredirect=<URLエンコード済み商品URL>。programId/成果条件はA8メディア管理画面の提携情報より転記（2026-07-09訂正：チョイスのprogramIdに本舗のIDが入っていた）"
+  },
+  "portals": {
+    "ふるさとチョイス": {
+      "portalId": "choice",
+      "displayName": "ふるさとチョイス",
+      "siteUrl": "https://www.furusato-tax.jp",
+      "baseTrustScore": 1.0,
+      "priority": 1,
+      "commissionRate": 0.023,
+      "affiliateProvider": "A8.net",
+      "programId": "s00000019332001",
+      "partnershipStatus": "提携済み（2026-07-07承認）",
+      "note": "掲載審査基準が最も厳しく、高所得層ヘビーユーザーからの信頼が最も高い。レビュー数最大。",
+      "a8mat": "4B40F6+7K35S2+4560+BW8O2",
+      "revisitDays": 60,
+      "conversionPoint": "WEB経由の寄付申込後、30日以内の入金確認",
+      "denyNotes": "ふるさとチョイス『アプリ』からの申込みは否認／ラストクリックがアフィリエイト以外の広告経由の場合も否認"
+    },
+    "さとふる": {
+      "portalId": "satofull",
+      "displayName": "さとふる",
+      "siteUrl": "https://www.satofull.jp",
+      "baseTrustScore": 0.95,
+      "priority": 2,
+      "commissionRate": 0.01,
+      "affiliateProvider": "A8.net",
+      "programId": "",
+      "partnershipStatus": "提携済み",
+      "note": "安定感・対応丁寧さで定評。最近やや審査が緩くなった指摘あり（Grok調査）。"
+    },
+    "楽天ふるさと納税": {
+      "portalId": "rakuten",
+      "displayName": "楽天ふるさと納税",
+      "siteUrl": "https://furusato.rakuten.co.jp",
+      "baseTrustScore": 0.85,
+      "priority": 3,
+      "commissionRate": null,
+      "affiliateProvider": "楽天アフィリエイト",
+      "programId": "",
+      "partnershipStatus": "楽天アフィリエイト経由",
+      "note": "楽天ポイント還元で人気。在庫切れ・対応遅延のクレームが目立つ（Grok調査）。"
+    },
+    "ふるさとプレミアム": {
+      "portalId": "premium",
+      "displayName": "ふるさとプレミアム",
+      "siteUrl": "https://26p.jp",
+      "baseTrustScore": 0.75,
+      "priority": 4,
+      "commissionRate": 0.03,
+      "affiliateProvider": "独自（ふるさと応援隊）",
+      "programId": "",
+      "partnershipStatus": "審査待ち",
+      "note": "成果報酬率3%で最高だが、信頼順はふるさとチョイスを優先する方針（Snow方針2026-06-04）。高額でも微妙な商品が多いとのX指摘あり。"
+    },
+    "ふるさと本舗": {
+      "portalId": "honpo",
+      "displayName": "ふるさと本舗",
+      "siteUrl": "https://furusatohonpo.jp",
+      "baseTrustScore": 0.7,
+      "priority": 5,
+      "commissionRate": 0.01,
+      "affiliateProvider": "A8.net",
+      "programId": "s00000025743001",
+      "partnershipStatus": "提携済み（2026-06-04確認）",
+      "note": "全国特産品特化。再訪問期間90日・確定率100%。比較的新しいポータル。",
+      "a8mat": "4B5N44+1MXZ7M+5IMU+BW0YB",
+      "revisitDays": 90,
+      "conversionPoint": "WEBより寄付申込後の決済完了確認"
+    },
+    "au PAYふるさと納税": {
+      "portalId": "aupay",
+      "displayName": "au PAYふるさと納税",
+      "siteUrl": "https://furusato.wowma.jp",
+      "baseTrustScore": 0.7,
+      "priority": 5,
+      "commissionRate": 0.01,
+      "affiliateProvider": "A8.net",
+      "programId": "s00000023934001",
+      "partnershipStatus": "提携済み（2026-06-04確認）",
+      "note": "Pontaポイント連携。再訪問期間60日・確定率100%。KDDIグループ運営。",
+      "a8mat": "4B5N44+1KK8SI+54OC+BW0YB"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# 内部レビュー・チェックリスト（公開しない）
+dept-classify-review.html
+existing-subcat-review.html
+takashimaya-review.html
+seo-index-checklist.html
+_plan-*.html
+
+# 内部ステージング・生データ（公開サイトに載せない・作業用）
+data/candidates-*.json
+data/dept-classified.json
+data/*-research-report.md
+data/mitsukoshi*-decisions.json
+
+# OS生成物
+.DS_Store
+**/.DS_Store
+
+# 内部レビュー資料（公開しない）
+_review/
+
+# 2026-11-22 公開しない内部ファイル
+.DS_Store
+**/.DS_Store
+.claude/
+scripts/
+category-review.html
+mitsukoshi-review.html
+mitsukoshi-review2.html
+plan-quality-picks.html
+listing-rules.html
