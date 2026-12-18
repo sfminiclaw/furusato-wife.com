@@ -924,12 +924,21 @@
     const isLateStart = currentMonth >= 11;
     const lateTip = '駆け込みでも安心：日持ちする品・あとから選べる品を中心に';
 
-    lastScheduleRows = norm.map((m, i) => ({
-      mn: m.mn, m: m.m, cat: m.cat, kws: m.kws || [m.kw],
-      tip: isLateStart ? lateTip : m.tip,
-      freeze: m.freeze,
-      amt: amounts[i]
-    }));
+    // 12月で残り枠が大きい時は、高額な返礼品（純金など）でまとめて使い切る案を先頭に出す（Snow 2026-12-18）
+    //   金は「12月の候補の一つ」扱い。目安＝純金の最安帯（約50万円）以上の枠が12月に残る時
+    const BIG_DEC_MIN = 50; // 万円
+    const bigDecTip = '残り枠が大きい年末は、高額な返礼品1〜2件でまとめると使い切りやすい。純金は相場で寄付額が変わり品切れもあるため、申込前に最新の額を確認';
+
+    lastScheduleRows = norm.map((m, i) => {
+      const bigDec = m.mn === 12 && amounts[i] >= BIG_DEC_MIN;
+      return {
+        mn: m.mn, m: m.m, cat: m.cat, kws: m.kws || [m.kw],
+        tip: bigDec ? bigDecTip : (isLateStart ? lateTip : m.tip),
+        freeze: m.freeze,
+        amt: amounts[i],
+        bigDec
+      };
+    });
 
     // 月のカテゴリ列：主推奨キーワードを先頭に、m.kwsの重複しないキーワードを最大3個まで
     function buildCatChips(m) {
@@ -937,10 +946,13 @@
       const primary = m.kws && m.kws.length ? m.kws[0] : m.cat;
       list.push(primary);
       (m.kws || []).forEach(k => { if (list.length < 3 && !list.includes(k)) list.push(k); });
-      return list.slice(0, 3).map(k => {
+      const chips = list.slice(0, 3).map(k => {
         const href = 'products.html?cat=' + encodeURIComponent(k) + '&budget=' + Math.round(m.amt) + '&from=sched&m=' + m.mn;
         return `<a class="sched-cat-chip" href="${href}">${esc(k)}</a>`;
-      }).join('');
+      });
+      // 12月×残り枠大：先頭に「純金・高額品」（最高級返礼品セレクト＝初期表示がK24純金）を足し、合計3個に収める
+      if (m.bigDec) return ['<a class="sched-cat-chip" href="luxury.html">純金・高額品</a>', ...chips.slice(0, 2)].join('');
+      return chips.join('');
     }
     let rows = lastScheduleRows.map((m, i) => {
       const isCurrent = i === 0;
