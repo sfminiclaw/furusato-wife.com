@@ -67678,6 +67678,48 @@
       "listingReason": "百貨店選定品（大丸松坂屋）・チャット判定でSnow全件掲載承認 2026-12-11",
       "evidence": "dept-store-curated",
       "deptStore": "大丸松坂屋"
+    },
+    {
+      "id": "choice-06366-6368633",
+      "name": "つや姫 パックご飯（白米）24食（200g×24食）特別栽培米",
+      "portal": "ふるさとチョイス",
+      "category": "お米",
+      "categories": [
+        "お米"
+      ],
+      "classifiedBy": "manual",
+      "categoryConfidence": 100,
+      "__lockCategory": true,
+      "__lockListing": true,
+      "listingStatus": "listed",
+      "listingReason": "Snow指示により追加登録（チョイスのつや姫パックご飯で200gあたり最安同額・特別栽培米 2026-12-18）",
+      "evidence": "furusato-tax公式ページ記載情報",
+      "region": "山形県鮭川村",
+      "price": 13500,
+      "priceTier": "normal",
+      "displayLayer": "standard",
+      "hideAffiliate": false,
+      "reviewScore": null,
+      "reviewCount": null,
+      "qualityScore": null,
+      "wakeari": false,
+      "affiliateRefs": {
+        "ふるさとチョイス": "https://www.furusato-tax.jp/product/detail/06366/6368633"
+      },
+      "tempUrl": "https://www.furusato-tax.jp/product/detail/06366/6368633",
+      "imageUrl": "https://img.furusato-tax.jp/img/x/product/details/20221125/sd1_9465ad985f47814c0233e040249809a0e09232fb.jpg",
+      "summary": "山形県の認定生産者が農薬や肥料の使用を抑えて育てた特別栽培米「つや姫」のパックご飯。200g×24食。電子レンジで温めるだけで食べられ、消費期限は製造から1年。常温便・入金確認後2〜4週間で発送。",
+      "xComment": "",
+      "lastVerifiedAt": "2026-12-18",
+      "updatedAt": "2026-12-18",
+      "__sample": false,
+      "__source": "manual-research",
+      "shippingTemp": "room",
+      "canSpecifyDeliveryDate": false,
+      "isSubscription": false,
+      "subscriptionTimes": null,
+      "isFastDelivery": null,
+      "isGiftSupported": null
     }
   ]
 }
