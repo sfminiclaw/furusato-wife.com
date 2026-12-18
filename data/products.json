@@ -10007,7 +10007,7 @@
       "region": "岩手県花巻市",
       "price": 32000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -10054,7 +10054,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261219",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-5932727",

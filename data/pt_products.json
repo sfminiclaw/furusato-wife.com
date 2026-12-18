@@ -114,6 +114,9 @@
     "has_cert": false,
     "muni": "12100",
     "badge": "mint",
-    "category": "necklace"
+    "category": "necklace",
+    "hidden": true,
+    "_hiddenReason": "link-broken-or-ended-20261219",
+    "_hiddenKind": "ended"
   }
 ]
