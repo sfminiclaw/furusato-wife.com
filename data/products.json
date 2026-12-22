@@ -54771,7 +54771,7 @@
       "region": "",
       "price": 36000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -54820,9 +54820,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261222",
-      "_hiddenKind": "transient"
+      "isGiftSupported": null
     },
     {
       "id": "choice-ikeuchi-7060854",
@@ -61976,7 +61974,7 @@
       "region": "愛媛県東温市",
       "price": 26000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -62017,9 +62015,7 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（高島屋）・チャット判定でSnow全件掲載承認 2026-10-08",
       "evidence": "dept-store-curated",
-      "deptStore": "高島屋",
-      "_hiddenReason": "link-broken-or-ended-20261222",
-      "_hiddenKind": "transient"
+      "deptStore": "高島屋"
     },
     {
       "id": "choice-dept-7239393",
