@@ -941,7 +941,7 @@
       "region": "",
       "price": 36000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 4.5,
       "reviewCount": 0,
@@ -964,7 +964,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "aupay-2523117",
@@ -1989,7 +1991,7 @@
       "region": "北海道上士幌町",
       "price": 10000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 55,
@@ -2011,7 +2013,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-23231-5799350",
@@ -2031,7 +2035,7 @@
       "region": "愛知県田原市",
       "price": 12000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 40,
@@ -2053,7 +2057,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-39401-4758351",
@@ -2117,7 +2123,7 @@
       "region": "岩手県一関市",
       "price": 7000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 28,
@@ -2139,7 +2145,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": true
+      "isGiftSupported": true,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-23208-367578",
@@ -4149,7 +4157,7 @@
       "region": "長野県東御市",
       "price": 57000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -4171,7 +4179,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-22219-4540753",
@@ -4671,7 +4681,7 @@
       "region": "新潟県産",
       "price": 19000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 1,
@@ -4693,7 +4703,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-15342-5054527",
@@ -6412,7 +6424,7 @@
       "region": "岐阜県高山市",
       "price": 23000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -6437,7 +6449,9 @@
       "isGiftSupported": null,
       "subCategory": [
         "その他"
-      ]
+      ],
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-24205-5930999",
@@ -7185,7 +7199,7 @@
       "region": "長崎県西海市",
       "price": 30000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -7232,7 +7246,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-4775311",
@@ -7847,7 +7863,7 @@
       "region": "岡山県岡山市",
       "price": 30000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -7894,7 +7910,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-6646608",
@@ -8331,7 +8349,7 @@
       "region": "三重県多気町",
       "price": 30000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -8380,7 +8398,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6790493",
@@ -12395,7 +12415,7 @@
       "region": "三重県多気町",
       "price": 34000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -12444,7 +12464,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5930388",
@@ -12699,7 +12721,7 @@
       "region": "長崎県西海市",
       "price": 35000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -12746,7 +12768,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-5773218",
@@ -13666,7 +13690,7 @@
       "region": "岡山県高梁市",
       "price": 35000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -13715,7 +13739,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5893427",
@@ -15940,7 +15966,7 @@
       "region": "岐阜県高山市",
       "price": 38000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -15987,7 +16013,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5586763",
@@ -16484,7 +16512,7 @@
       "region": "長崎県西海市",
       "price": 40000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -16531,7 +16559,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-5995334",
@@ -18059,7 +18089,7 @@
       "region": "岐阜県郡上市",
       "price": 40000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -18106,7 +18136,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5907767",
@@ -18117,7 +18149,7 @@
       "region": "岐阜県郡上市",
       "price": 40000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -18164,7 +18196,9 @@
       "subscriptionTimes": 3,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5102932",
@@ -18175,7 +18209,7 @@
       "region": "福井県若狭町",
       "price": 40000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -18224,7 +18258,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5773222",
@@ -18417,7 +18453,7 @@
       "region": "岩手県花巻市",
       "price": 41000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -18464,7 +18500,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5578938",
@@ -19081,7 +19119,7 @@
       "region": "福井県若狭町",
       "price": 42000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -19130,7 +19168,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5547610",
@@ -22280,7 +22320,7 @@
       "region": "福井県若狭町",
       "price": 49000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -22329,7 +22369,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5102935",
@@ -22340,7 +22382,7 @@
       "region": "福井県若狭町",
       "price": 49000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -22389,7 +22431,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5792352",
@@ -23607,7 +23651,7 @@
       "region": "岐阜県郡上市",
       "price": 50000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -23657,7 +23701,9 @@
       "isFastDelivery": false,
       "isSubscription": null,
       "subscriptionTimes": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5730072",
@@ -24688,7 +24734,7 @@
       "region": "岡山県岡山市",
       "price": 60000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -24735,7 +24781,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-6824534",
@@ -26426,7 +26474,7 @@
       "region": "福井県若狭町",
       "price": 58000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -26475,7 +26523,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5835015",
@@ -28409,7 +28459,7 @@
       "region": "福井県若狭町",
       "price": 65000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -28458,7 +28508,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-4956112",
@@ -28587,7 +28639,7 @@
       "region": "石川県輪島市",
       "price": 66000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -28636,7 +28688,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-4956113",
@@ -35105,7 +35159,7 @@
       "region": "岐阜県高山市",
       "price": 94000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -35154,7 +35208,9 @@
       "isFastDelivery": false,
       "isSubscription": null,
       "subscriptionTimes": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6426653",
@@ -35165,7 +35221,7 @@
       "region": "岐阜県高山市",
       "price": 94000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -35214,7 +35270,9 @@
       "isFastDelivery": false,
       "isSubscription": null,
       "subscriptionTimes": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6426652",
@@ -35225,7 +35283,7 @@
       "region": "岐阜県高山市",
       "price": 94000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -35274,7 +35332,9 @@
       "isFastDelivery": false,
       "isSubscription": null,
       "subscriptionTimes": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5905533",
@@ -35770,7 +35830,7 @@
       "region": "岡山県高梁市",
       "price": 96000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -35819,7 +35879,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6914208",
@@ -38729,7 +38791,7 @@
       "region": "福井県若狭町",
       "price": 110000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -38778,7 +38840,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6311069",
@@ -40121,7 +40185,7 @@
       "region": "福井県若狭町",
       "price": 120000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -40173,7 +40237,9 @@
       "subscriptionTimes": 3,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6527955",
@@ -43087,7 +43153,7 @@
       "region": "兵庫県豊岡市",
       "price": 134000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -43136,7 +43202,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5787273",
@@ -45921,7 +45989,7 @@
       "region": "岐阜県郡上市",
       "price": 150000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -45971,7 +46039,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5090545",
@@ -45982,7 +46052,7 @@
       "region": "岐阜県郡上市",
       "price": 150000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -46032,7 +46102,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-5090544",
@@ -46043,7 +46115,7 @@
       "region": "岐阜県郡上市",
       "price": 150000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -46093,7 +46165,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-4958391",
@@ -47324,7 +47398,7 @@
       "region": "福井県若狭町",
       "price": 163000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -47377,7 +47451,9 @@
       "subscriptionTimes": 3,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6976412",
@@ -48299,7 +48375,7 @@
       "region": "京都府与謝野町",
       "price": 170000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -48348,7 +48424,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6527906",
@@ -54693,7 +54771,7 @@
       "region": "",
       "price": 36000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -54742,7 +54820,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-ikeuchi-7060854",
@@ -56336,7 +56416,7 @@
       "listingReason": "Snow確定・luxury.html掲載候補（luxury_db_candidates_20260707リサーチレポート承認・追加分）",
       "classifiedBy": "manual",
       "categoryConfidence": 100,
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0.0,
       "reviewCount": 0,
@@ -56357,7 +56437,9 @@
       "lastVerifiedAt": "2026-07-09",
       "updatedAt": "2026-07-09",
       "__source": "rakuten-research-luxury-20260707",
-      "evidence": "rakuten-api-verified"
+      "evidence": "rakuten-api-verified",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-40100-6762635",
@@ -56929,7 +57011,7 @@
       "region": "栃木県那須烏山市",
       "price": 120000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -56972,7 +57054,9 @@
       "isFastDelivery": null,
       "isGiftSupported": null,
       "__lockCategory": true,
-      "classifiedBy": "manual"
+      "classifiedBy": "manual",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-nasukarasuyama-ipad-gen9-64gb-wifi",
@@ -56983,7 +57067,7 @@
       "region": "栃木県那須烏山市",
       "price": 165000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -57026,7 +57110,9 @@
       "isFastDelivery": null,
       "isGiftSupported": null,
       "__lockCategory": true,
-      "classifiedBy": "manual"
+      "classifiedBy": "manual",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-takamori-ipad-gen8-32gb-cellular",
@@ -57145,7 +57231,7 @@
       "region": "熊本県高森町",
       "price": 308000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -57188,7 +57274,9 @@
       "isFastDelivery": null,
       "isGiftSupported": null,
       "__lockCategory": true,
-      "classifiedBy": "manual"
+      "classifiedBy": "manual",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-takamori-ipad-gen10-64gb-wifi",
@@ -57199,7 +57287,7 @@
       "region": "熊本県高森町",
       "price": 242000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -57242,7 +57330,9 @@
       "isFastDelivery": null,
       "isGiftSupported": null,
       "__lockCategory": true,
-      "classifiedBy": "manual"
+      "classifiedBy": "manual",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-7132644",
@@ -61349,7 +61439,7 @@
       "region": "京都府京都市",
       "price": 100000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -61393,7 +61483,9 @@
       "listingReason": "百貨店選定品（高島屋）・チャット判定でSnow全件掲載承認 2026-10-08",
       "evidence": "dept-store-curated",
       "deptStore": "高島屋",
-      "orderDeadline": "2026-12-14"
+      "orderDeadline": "2026-12-14",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7196367",
@@ -61404,7 +61496,7 @@
       "region": "京都府京都市",
       "price": 76000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -61448,7 +61540,9 @@
       "listingReason": "百貨店選定品（高島屋）・チャット判定でSnow全件掲載承認 2026-10-08",
       "evidence": "dept-store-curated",
       "deptStore": "高島屋",
-      "orderDeadline": "2026-12-14"
+      "orderDeadline": "2026-12-14",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7237494",
@@ -61615,7 +61709,7 @@
       "region": "京都府京都市",
       "price": 70000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -61659,7 +61753,9 @@
       "listingReason": "百貨店選定品（高島屋）・チャット判定でSnow全件掲載承認 2026-10-08",
       "evidence": "dept-store-curated",
       "deptStore": "高島屋",
-      "orderDeadline": "2026-12-14"
+      "orderDeadline": "2026-12-14",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7219742",
@@ -61774,7 +61870,7 @@
       "region": "愛媛県東温市",
       "price": 28000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -61815,7 +61911,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（高島屋）・チャット判定でSnow全件掲載承認 2026-10-08",
       "evidence": "dept-store-curated",
-      "deptStore": "高島屋"
+      "deptStore": "高島屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7219744",
@@ -61878,7 +61976,7 @@
       "region": "愛媛県東温市",
       "price": 26000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -61919,7 +62017,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（高島屋）・チャット判定でSnow全件掲載承認 2026-10-08",
       "evidence": "dept-store-curated",
-      "deptStore": "高島屋"
+      "deptStore": "高島屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-7239393",
@@ -64034,7 +64134,7 @@
       "region": "京都府亀岡市",
       "price": 140000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64085,7 +64185,9 @@
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-20"
+      "orderDeadline": "2026-12-20",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-26206-4694545",
@@ -64096,7 +64198,7 @@
       "region": "京都府亀岡市",
       "price": 59000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64147,7 +64249,9 @@
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-20"
+      "orderDeadline": "2026-12-20",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-23219-225508",
@@ -64158,7 +64262,7 @@
       "region": "愛知県小牧市",
       "price": 53000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64209,7 +64313,9 @@
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-20"
+      "orderDeadline": "2026-12-20",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-23223-5204494",
@@ -64220,7 +64326,7 @@
       "region": "愛知県大府市",
       "price": 45000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64271,7 +64377,9 @@
       "canSpecifyDeliveryDate": false,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-15"
+      "orderDeadline": "2026-12-15",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-01234-6306865",
@@ -64282,7 +64390,7 @@
       "region": "北海道北広島市",
       "price": 94500,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64333,7 +64441,9 @@
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-03"
+      "orderDeadline": "2026-12-03",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-40206-6537041",
@@ -64596,7 +64706,7 @@
       "region": "島根県松江市",
       "price": 78000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64647,7 +64757,9 @@
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-15"
+      "orderDeadline": "2026-12-15",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-36201-5887947",
@@ -67164,7 +67276,7 @@
       "region": "京都府京都市",
       "price": 25000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -67205,7 +67317,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（高島屋）・チャット判定でSnow全件掲載承認 2026-12-11",
       "evidence": "dept-store-curated",
-      "deptStore": "高島屋"
+      "deptStore": "高島屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7279070",
@@ -67372,7 +67486,7 @@
       "region": "愛知県名古屋市",
       "price": 152000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -67415,7 +67529,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（大丸松坂屋）・チャット判定でSnow全件掲載承認 2026-12-11",
       "evidence": "dept-store-curated",
-      "deptStore": "大丸松坂屋"
+      "deptStore": "大丸松坂屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7237308",
@@ -67426,7 +67542,7 @@
       "region": "愛知県名古屋市",
       "price": 116000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -67469,7 +67585,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（大丸松坂屋）・チャット判定でSnow全件掲載承認 2026-12-11",
       "evidence": "dept-store-curated",
-      "deptStore": "大丸松坂屋"
+      "deptStore": "大丸松坂屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7115753",
@@ -67480,7 +67598,7 @@
       "region": "愛知県名古屋市",
       "price": 28000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -67521,7 +67639,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（大丸松坂屋）・チャット判定でSnow全件掲載承認 2026-12-11",
       "evidence": "dept-store-curated",
-      "deptStore": "大丸松坂屋"
+      "deptStore": "大丸松坂屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-5917289",
@@ -67532,7 +67652,7 @@
       "region": "京都府京都市",
       "price": 145000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -67575,7 +67695,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（大丸松坂屋）・チャット判定でSnow全件掲載承認 2026-12-11",
       "evidence": "dept-store-curated",
-      "deptStore": "大丸松坂屋"
+      "deptStore": "大丸松坂屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-7237310",
@@ -67586,7 +67708,7 @@
       "region": "愛知県名古屋市",
       "price": 127000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -67627,7 +67749,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（大丸松坂屋）・チャット判定でSnow全件掲載承認 2026-12-11",
       "evidence": "dept-store-curated",
-      "deptStore": "大丸松坂屋"
+      "deptStore": "大丸松坂屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7237309",
@@ -67638,7 +67762,7 @@
       "region": "愛知県名古屋市",
       "price": 104000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -67679,7 +67803,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（大丸松坂屋）・チャット判定でSnow全件掲載承認 2026-12-11",
       "evidence": "dept-store-curated",
-      "deptStore": "大丸松坂屋"
+      "deptStore": "大丸松坂屋",
+      "_hiddenReason": "link-broken-or-ended-20261222",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-06366-6368633",

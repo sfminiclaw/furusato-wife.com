@@ -21,7 +21,10 @@
     "trust": 2,
     "img": "https://img.furusato-tax.jp/cdn-cgi/image/width=750,height=466,fit=pad,format=auto/img/unresized/x/product/details/20251226/sd1_678c12123165a4aead5580b9105f648b94be35ed.jpg",
     "has_hallmark": true,
-    "category": "koban"
+    "category": "koban",
+    "hidden": true,
+    "_hiddenReason": "link-broken-or-ended-20261222",
+    "_hiddenKind": "transient"
   },
   {
     "path": "/product/detail/08220/6902113",
@@ -33,7 +36,10 @@
     "trust": 3,
     "img": "https://img.furusato-tax.jp/cdn-cgi/image/width=750,height=466,fit=pad,format=auto/img/unresized/x/product/details/20260519/sd1_dd077eed3a8ddc5aba74a2d17afdd62209db4fa8.png",
     "has_hallmark": true,
-    "category": "koban"
+    "category": "koban",
+    "hidden": true,
+    "_hiddenReason": "link-broken-or-ended-20261222",
+    "_hiddenKind": "transient"
   },
   {
     "path": "/product/detail/19205/5388344",
@@ -137,7 +143,10 @@
     "muni": "08220",
     "trust": 106,
     "badge": "mint",
-    "category": "koban"
+    "category": "koban",
+    "hidden": true,
+    "_hiddenReason": "link-broken-or-ended-20261222",
+    "_hiddenKind": "transient"
   },
   {
     "name": "純金 六面カットW喜平ネックレス 13g 60cm 造幣局検定打刻入り │ 金 貴金属 ネックレス アクセサリー 金属 ジュエリー ゴールド 茨城県 つくば市",
