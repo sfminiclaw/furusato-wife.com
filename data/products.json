@@ -5469,7 +5469,7 @@
       "region": "滋賀県竜王町",
       "price": 28000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -5491,7 +5491,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261224",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-05207-6876434",
@@ -28637,7 +28639,7 @@
       "region": "石川県輪島市",
       "price": 66000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -28686,9 +28688,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261222",
-      "_hiddenKind": "transient"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-4956113",
@@ -64764,7 +64764,7 @@
       "region": "徳島県徳島市",
       "price": 35000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64815,7 +64815,9 @@
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-22"
+      "orderDeadline": "2026-12-22",
+      "_hiddenReason": "link-broken-or-ended-20261224",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-7272923",
