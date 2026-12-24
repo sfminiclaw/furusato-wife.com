@@ -30218,7 +30218,7 @@
       "region": "新潟県南魚沼市",
       "price": 71000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -30267,7 +30267,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261225",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-5564849",
@@ -30278,7 +30280,7 @@
       "region": "新潟県南魚沼市",
       "price": 71000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -30327,7 +30329,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261225",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-5564848",
