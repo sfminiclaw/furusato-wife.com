@@ -11699,7 +11699,7 @@
       "region": "大阪府泉佐野市",
       "price": 34000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -11748,7 +11748,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261226",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-dept-4964335",
@@ -54773,7 +54775,7 @@
       "region": "",
       "price": 36000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -54822,7 +54824,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261226",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-ikeuchi-7060854",
@@ -64070,7 +64074,7 @@
       "region": "京都府京都市",
       "price": 35000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64121,7 +64125,9 @@
       "canSpecifyDeliveryDate": false,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-20"
+      "orderDeadline": "2026-12-20",
+      "_hiddenReason": "link-broken-or-ended-20261226",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-26206-4944249",

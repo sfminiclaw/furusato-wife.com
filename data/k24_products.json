@@ -129,7 +129,10 @@
     "muni": "08220",
     "trust": 105,
     "badge": "mint",
-    "category": "necklace"
+    "category": "necklace",
+    "hidden": true,
+    "_hiddenReason": "link-broken-or-ended-20261226",
+    "_hiddenKind": "ended"
   },
   {
     "name": "純金 5gUP 天下布武 小判 造幣局検定刻印入り │ 金 5g 5グラム 貴金属 金属 K24 24金 ゴールド 茨城県 つくば市",
