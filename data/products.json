@@ -61980,7 +61980,7 @@
       "region": "愛媛県東温市",
       "price": 26000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -62021,7 +62021,9 @@
       "listingStatus": "listed",
       "listingReason": "百貨店選定品（高島屋）・チャット判定でSnow全件掲載承認 2026-10-08",
       "evidence": "dept-store-curated",
-      "deptStore": "高島屋"
+      "deptStore": "高島屋",
+      "_hiddenReason": "link-broken-or-ended-20261227",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-7239393",
