@@ -49639,7 +49639,7 @@
       "region": "石川県輪島市",
       "price": 190000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -49688,7 +49688,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261228",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-4956134",
@@ -64062,7 +64064,7 @@
       "region": "福岡県田川市",
       "price": 49000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64113,7 +64115,9 @@
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-20"
+      "orderDeadline": "2026-12-20",
+      "_hiddenReason": "link-broken-or-ended-20261228",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-40206-6537044",
@@ -64124,7 +64128,7 @@
       "region": "福岡県田川市",
       "price": 69000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -64175,7 +64179,9 @@
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
       "isGiftSupported": null,
-      "orderDeadline": "2026-12-20"
+      "orderDeadline": "2026-12-20",
+      "_hiddenReason": "link-broken-or-ended-20261228",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-27213-5491294",
