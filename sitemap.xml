@@ -149,13 +149,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://furusato-wife.com/products/crafts.html</loc>
+    <loc>https://furusato-wife.com/products/fruit.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://furusato-wife.com/products/fruit.html</loc>
+    <loc>https://furusato-wife.com/products/crafts.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -222,6 +222,12 @@
   </url>
   <url>
     <loc>https://furusato-wife.com/products/crab.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://furusato-wife.com/products/vegetable.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

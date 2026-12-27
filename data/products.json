@@ -1843,7 +1843,7 @@
     },
     {
       "id": "choice-06212-179103",
-      "name": "先行予約 尾花沢すいか 5Lサイズ 約10㎏×2玉 7月下旬～8月10日頃発送 2026年産 令和8年産 大玉 すいか ",
+      "name": "先行予約 尾花沢すいか 5Lサイズ 約10㎏×2玉 7月下旬～8月10日頃発送 2027年産 令和9年産 大玉 すいか",
       "portal": "ふるさとチョイス",
       "category": "果物",
       "categories": [
@@ -1857,9 +1857,9 @@
       "listingReason": "Snow判定OK（チョイス感想: おいしい160/感想数195・2026-06-10）",
       "evidence": "choice80",
       "region": "山形県尾花沢市",
-      "price": 25000,
+      "price": 24000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 195,
@@ -1873,7 +1873,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-10",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "choice-harvest",
       "shippingTemp": "room",
@@ -1881,9 +1881,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261003",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-32203-732659",
@@ -2060,7 +2058,7 @@
     },
     {
       "id": "choice-39401-4758351",
-      "name": "【トマトランキング1位】 フルーツミニトマト 四万十川 源流域で育まれた 絶品 完熟 トマト 2kg 愛情たっぷり 新鮮",
+      "name": "【2026年11月中旬～発送】 フルーツミニトマト 2kg 四万十川 完熟 新鮮 まちだ農園",
       "portal": "ふるさとチョイス",
       "category": "野菜",
       "categories": [
@@ -2074,9 +2072,9 @@
       "listingReason": "Snow判定OK（チョイス感想: おいしい27/感想数30・2026-06-10）",
       "evidence": "choice80",
       "region": "高知県中土佐町",
-      "price": 16000,
+      "price": 14000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 30,
@@ -2090,7 +2088,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-10",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "choice-harvest",
       "snowMemo": "アメーラトマト同等だから",
@@ -2099,8 +2097,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260624"
+      "isGiftSupported": null
     },
     {
       "id": "choice-03209-5796978",
@@ -2192,7 +2189,7 @@
     },
     {
       "id": "choice-20416-11660",
-      "name": "【2026年発送先行予約】桃 あかつき 約5kg【2026年7月下旬～8月初旬発送予定】 もも｜モモ｜10～18玉｜フル",
+      "name": "【2027年発送先行予約】桃 あかつき 約5kg【2027年7月中下旬～発送開始予定】 もも｜モモ｜10～18玉｜フル",
       "portal": "ふるさとチョイス",
       "category": "果物",
       "categories": [
@@ -2208,7 +2205,7 @@
       "region": "長野県豊丘村",
       "price": 19000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 586,
@@ -2222,7 +2219,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-10",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "choice-harvest",
       "shippingTemp": "cool",
@@ -2230,9 +2227,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260725",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-19213-721510",
@@ -2278,7 +2273,7 @@
     },
     {
       "id": "choice-19211-4821131",
-      "name": "【2026年発送★先行予約】　【完熟】 シャインマスカット 2房 1.2kg以上 098-005",
+      "name": "【2027年発送★先行予約】　【完熟】 シャインマスカット 2房 1.2kg以上 098-005",
       "portal": "ふるさとチョイス",
       "category": "果物",
       "categories": [
@@ -2292,9 +2287,9 @@
       "listingReason": "Snow判定OK（チョイス感想: おいしい223/感想数293・2026-06-10）",
       "evidence": "choice80",
       "region": "山梨県笛吹市",
-      "price": 14000,
+      "price": 18000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 293,
@@ -2308,7 +2303,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-10",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "choice-harvest",
       "shippingTemp": "room",
@@ -2316,9 +2311,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261119",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-19211-6716562",
@@ -2364,7 +2357,7 @@
     },
     {
       "id": "choice-36205-93951",
-      "name": "とうもろこし 甘々娘 4kg / サニーショコラライラ 5kg 選べる品種 【2026年発送】冷蔵 スイートコーン 甘い",
+      "name": "とうもろこし 甘々娘 4kg / サニーショコラライラ 5kg 選べる品種 【2027年発送】冷蔵 スイートコーン 甘い",
       "portal": "ふるさとチョイス",
       "category": "野菜",
       "categories": [
@@ -2378,9 +2371,9 @@
       "listingReason": "Snow判定OK（チョイス感想: おいしい186/感想数259・2026-06-10）",
       "evidence": "choice80",
       "region": "徳島県吉野川市",
-      "price": 9000,
+      "price": 10000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 259,
@@ -2394,7 +2387,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-10",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "choice-harvest",
       "shippingTemp": "cool",
@@ -2402,12 +2395,11 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260624"
+      "isGiftSupported": null
     },
     {
       "id": "choice-39401-4560607",
-      "name": "【トマトランキング1位】 フルーツミニトマト 四万十川 源流域で育まれた 絶品 完熟 トマト 1kg 愛情たっぷり 新鮮",
+      "name": "フルーツミニトマト 1kg 先行予約 数量限定 まちだ農園",
       "portal": "ふるさとチョイス",
       "category": "野菜",
       "categories": [
@@ -2423,7 +2415,7 @@
       "region": "高知県中土佐町",
       "price": 8000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 213,
@@ -2437,7 +2429,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-10",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "choice-harvest",
       "snowMemo": "野菜カテゴリ作りましょう。トマト、とうもろこしは野菜へ",
@@ -2446,8 +2438,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260624"
+      "isGiftSupported": null
     },
     {
       "id": "choice-31386-23560",
@@ -5209,7 +5200,7 @@
     },
     {
       "id": "choice-15226-4686502",
-      "name": "【令和7年産】南魚沼産こしひかり 精米 5kg ≪精米HACCP認定工場 特A獲得日本一産地 JAみなみ魚沼一番人気 高品質精米 雪国の恵み もっちり甘い 南魚沼産コシヒカリ コシヒカリ こしひかり 精米 銘柄米≫",
+      "name": "【令和8年産】南魚沼産こしひかり 精米 5kg ≪精米HACCP認定工場 特A獲得日本一産地 JAみなみ魚沼一番人気 高品質精米 雪国の恵み もっちり甘い 南魚沼産コシヒカリ コシヒカリ こしひかり 精米 銘柄米≫",
       "portal": "ふるさとチョイス",
       "category": "お米",
       "categories": [
@@ -5223,9 +5214,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾・差し替え 2026-06-13）／Snowが誤マッチを特定し正チョイス品を指定",
       "evidence": "snow-approved",
       "region": "新潟県南魚沼市",
-      "price": 23000,
+      "price": 16000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -5239,7 +5230,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "room",
@@ -5247,13 +5238,11 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260823",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-15226-4686503",
-      "name": "【令和7年産】南魚沼産こしひかり 精米 10kg ≪精米HACCP認定工場 特A獲得日本一産地 JAみなみ魚沼一番人気 高品質精米 雪国の恵み もっちり甘い 南魚沼産コシヒカリ コシヒカリ こしひかり 精米 銘柄米≫",
+      "name": "【令和8年産】南魚沼産こしひかり 精米 10kg ≪精米HACCP認定工場 特A獲得日本一産地 JAみなみ魚沼一番人気 高品質精米 雪国の恵み もっちり甘い 南魚沼産コシヒカリ コシヒカリ こしひかり 精米 銘柄米≫",
       "portal": "ふるさとチョイス",
       "category": "お米",
       "categories": [
@@ -5267,9 +5256,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾・差し替え 2026-06-13）／Snowが誤マッチを特定し正チョイス品を指定",
       "evidence": "snow-approved",
       "region": "新潟県南魚沼市",
-      "price": 45000,
+      "price": 32000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -5283,7 +5272,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "room",
@@ -5291,13 +5280,11 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260823",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-15226-5477987",
-      "name": "【令和7年産】南魚沼産こしひかり 精米 30kg ≪精米HACCP認定工場 特A獲得日本一産地 JAみなみ魚沼一番人気 高品質精米 雪国の恵み もっちり甘い 南魚沼産コシヒカリ コシヒカリ こしひかり 精米 銘柄米 ブランド米 南魚沼産 新潟米≫",
+      "name": "【令和8年産】南魚沼産こしひかり 精米 30kg ≪精米HACCP認定工場 特A獲得日本一産地 JAみなみ魚沼一番人気 高品質精米 雪国の恵み もっちり甘い 南魚沼産コシヒカリ コシヒカリ こしひかり 精米 銘柄米 ブランド米 南魚沼産 新潟米≫",
       "portal": "ふるさとチョイス",
       "category": "お米",
       "categories": [
@@ -5311,9 +5298,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾・差し替え 2026-06-13）／Snowが誤マッチを特定し正チョイス品を指定",
       "evidence": "snow-approved",
       "region": "新潟県南魚沼市",
-      "price": 131000,
+      "price": 92000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -5327,7 +5314,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "room",
@@ -5335,9 +5322,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260823",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-22211-5071287",
@@ -5472,7 +5457,7 @@
     },
     {
       "id": "choice-05207-6876434",
-      "name": "【米農家直送】 令和7年産 特Aランク厳選 秋田県産 あきたこまち 無洗米 10kg【(株)鈴木又五郎商店】[H9-2302]",
+      "name": "【米農家直送】 令和8年産 厳選 秋田県産 あきたこまち 無洗米 10kg【(株)鈴木又五郎商店】[H1-23047]",
       "portal": "ふるさとチョイス",
       "category": "お米",
       "categories": [
@@ -5486,9 +5471,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾 2026-06-13・全73件検品完了分）",
       "evidence": "snow-approved",
       "region": "秋田県湯沢市",
-      "price": 29000,
+      "price": 21000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -5502,7 +5487,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "room",
@@ -5510,9 +5495,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260925",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-07301-5450274",
@@ -5558,7 +5541,7 @@
     },
     {
       "id": "choice-20211-6150901",
-      "name": "2026年先行予約　9月上旬～10月下旬発送JA中野市大粒 大房シャインマスカット2房1.3kg以上_ シャインマスカット 長野県 2024 4L 贈答用 ギフト ふるさと ぶどう 葡萄 ブドウ フルーツ 果物 ＜配送不可地域：離島＞【1459211】",
+      "name": "2027年先行予約　9月上旬～10月下旬発送JA中野市大粒 大房シャインマスカット2房1.3kg以上_ シャインマスカット 長野県 4L 贈答用 ギフト ふるさと ぶどう 葡萄 ブドウ フルーツ 果物【1459211】",
       "portal": "ふるさとチョイス",
       "category": "果物",
       "categories": [
@@ -5572,9 +5555,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾 2026-06-13・全73件検品完了分）",
       "evidence": "snow-approved",
       "region": "長野県中野市",
-      "price": 15000,
+      "price": 17000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -5588,7 +5571,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "cool",
@@ -5596,9 +5579,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261003",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-47362-6479905",
@@ -5644,7 +5625,7 @@
     },
     {
       "id": "choice-28213-5457158",
-      "name": "おいしいだけじゃない！機能性表示食品 霧のGABAトマト 300ｇ×4パック（07-25）",
+      "name": "おいしいだけじゃない！機能性表示食品 霧のGABAトマト 200ｇ×6パック（合計1.2kg）【霧のいけうち】",
       "portal": "ふるさとチョイス",
       "category": "野菜",
       "categories": [
@@ -5658,9 +5639,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾 2026-06-13・全73件検品完了分）",
       "evidence": "snow-approved",
       "region": "兵庫県西脇市",
-      "price": 7000,
+      "price": 9000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -5674,7 +5655,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "cool",
@@ -5682,9 +5663,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260902",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-01347-6956052",
@@ -5732,7 +5711,7 @@
     },
     {
       "id": "choice-27213-5793810",
-      "name": "【6/17から寄附額改定】バリアラビカ神山フルシティ　250g×2袋／豆 【スピード発送 珈琲 こーひー コーヒー 自家焙煎 オリジナル ギフト キャンプ アウトドア 家計応援】",
+      "name": "バリアラビカ神山フルシティ　250g×2袋／豆 【珈琲 こーひー コーヒー 自家焙煎 オリジナル ギフト キャンプ アウトドア】",
       "portal": "ふるさとチョイス",
       "category": "お茶",
       "categories": [
@@ -5746,9 +5725,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾 2026-06-13・全73件検品完了分）",
       "evidence": "snow-approved",
       "region": "大阪府泉佐野市",
-      "price": 10000,
+      "price": 12500,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -5762,7 +5741,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "room",
@@ -5770,8 +5749,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": true,
-      "isGiftSupported": true,
-      "_hiddenReason": "link-broken-or-ended-20260624"
+      "isGiftSupported": true
     },
     {
       "id": "choice-02381-4985315",
@@ -6171,9 +6149,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾 2026-06-13・全73件検品完了分）",
       "evidence": "snow-approved",
       "region": "埼玉県東松山市",
-      "price": 6000,
+      "price": 10000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -6187,7 +6165,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "cool",
@@ -6195,9 +6173,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": false,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261007",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-45401-6221918",
@@ -6662,9 +6638,9 @@
       "listingReason": "Snow検品OK（三越伊勢丹第2弾 2026-06-13・全73件検品完了分）",
       "evidence": "snow-approved",
       "region": "北海道深川市",
-      "price": 14000,
+      "price": 13000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -6678,7 +6654,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "room",
@@ -6686,8 +6662,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260624"
+      "isGiftSupported": null
     },
     {
       "id": "choice-19211-4890815",
@@ -6735,7 +6710,7 @@
     },
     {
       "id": "choice-19208-5849438",
-      "name": "＜2026年発送分先行予約＞ 朝採れ！シャインマスカット2kg　 ALPAJ023",
+      "name": "＜2027年発送分先行予約＞ 朝採れ！シャインマスカット2kg　 ALPAJ023",
       "portal": "ふるさとチョイス",
       "category": "果物",
       "categories": [
@@ -6751,7 +6726,7 @@
       "region": "",
       "price": 19000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -6765,7 +6740,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "mitsukoshi-pilot",
       "shippingTemp": "room",
@@ -6773,9 +6748,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": true,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260919",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-aladdin-aet-gs13cw",
@@ -7942,9 +7915,9 @@
       "category": "牛肉",
       "isFrozen": false,
       "region": "滋賀県東近江市",
-      "price": 30000,
+      "price": 52000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -7968,7 +7941,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -7993,9 +7966,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261003",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-6980361",
@@ -9734,9 +9705,9 @@
       "category": "海鮮",
       "isFrozen": false,
       "region": "北海道千歳市",
-      "price": 31200,
+      "price": 70000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -9760,7 +9731,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -9783,9 +9754,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261107",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-6482606",
@@ -10328,9 +10297,9 @@
       "category": "海鮮",
       "isFrozen": false,
       "region": "北海道千歳市",
-      "price": 32000,
+      "price": 51000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -10354,7 +10323,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -10377,9 +10346,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261107",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-6646305",
@@ -13145,9 +13112,9 @@
       "category": "牛肉",
       "isFrozen": false,
       "region": "滋賀県東近江市",
-      "price": 35000,
+      "price": 57000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -13171,7 +13138,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -13196,9 +13163,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261003",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-4542078",
@@ -16243,9 +16208,9 @@
       "category": "海鮮",
       "isFrozen": false,
       "region": "北海道千歳市",
-      "price": 39000,
+      "price": 81500,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -16269,7 +16234,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -16292,9 +16257,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261107",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-4472969",
@@ -18172,9 +18135,9 @@
       "category": "牛肉",
       "isFrozen": false,
       "region": "滋賀県東近江市",
-      "price": 40000,
+      "price": 62000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -18198,7 +18161,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -18223,9 +18186,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261003",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-6930498",
@@ -24468,14 +24429,14 @@
     },
     {
       "id": "choice-dept-5590017",
-      "name": "【高島屋選定品】【令和7年産】〈JAみなみ魚沼〉南魚沼産こしひかり10kg【銘柄米 ブランド米 精米 こしひかり コシヒカリ 魚沼産 新潟米 産地直送 お米 米 こめ コメ ご飯 御飯 ごはん】",
+      "name": "【高島屋選定品】【令和8年産】〈JAみなみ魚沼〉南魚沼産こしひかり10kg【銘柄米 ブランド米 精米 こしひかり コシヒカリ 魚沼産 新潟米 産地直送 お米 米 こめ コメ ご飯 御飯 ごはん】",
       "portal": "ふるさとチョイス",
       "category": "お米",
       "isFrozen": false,
       "region": "新潟県南魚沼市",
-      "price": 54000,
+      "price": 42000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -24499,7 +24460,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -24524,9 +24485,7 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260919",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-6791507",
@@ -50507,14 +50466,14 @@
     },
     {
       "id": "choice-dept-6934357",
-      "name": "【高島屋選定品】＜千總＞きもの購入補助券 60,000円分｜京都 老舗 着物［ 京友禅着物の老舗 高島屋選定品 着物 誰が袖好み おしゃれ おすすめ 割引 チケット クーポン 送料無料 ふるさと納税 ］",
+      "name": "【高島屋選定品】＜千總＞きものクーポン券 60,000円分｜京都 老舗 着物［ 京友禅着物の老舗 高島屋選定品 着物 誰が袖好み おしゃれ おすすめ チケット クーポン 送料無料 ふるさと納税 ］",
       "portal": "ふるさとチョイス",
       "category": "ファッション",
       "isFrozen": false,
       "region": "京都府京都市",
       "price": 200000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -50538,7 +50497,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -50563,9 +50522,7 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261108",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-6646322",
@@ -52311,14 +52268,14 @@
     },
     {
       "id": "choice-dept-4780324",
-      "name": "【先行予約】【数量・期間限定】受賞歴多数！飲むぶどう 若狭ふじ 約80g×8個 （約640g）【贈答用にもおすすめ】≪2026年8月中旬より順次発送≫  送料無料[A-009002]",
+      "name": "【先行予約】【数量・期間限定】受賞歴多数！飲むぶどう 若狭ふじ 約80g×8個 （約640g）【贈答用にもおすすめ】  送料無料[A-009002]",
       "portal": "ふるさとチョイス",
       "category": "果物",
       "isFrozen": false,
       "region": "福井県高浜町",
-      "price": 14000,
+      "price": 15000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -52342,7 +52299,7 @@
       "xComment": "",
       "summary": "大丸松坂屋が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -52365,9 +52322,7 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260920",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-5751784",
@@ -52431,14 +52386,14 @@
     },
     {
       "id": "choice-dept-6345056",
-      "name": "【先行予約】【数量・期間限定】受賞歴多数！飲むぶどう 若狭ふじ 約200g×6個（約1.2kg）【ご自宅用】≪2026年8月中旬より順次発送≫  / ブドウ 葡萄 果物 フルーツ デザート 高級 ブランド 国産 大粒 種なし 糖度 産地直送 お取り寄せ 贈り物 ギフト 送料無料",
+      "name": "【先行予約】【数量・期間限定】受賞歴多数！飲むぶどう 若狭ふじ 約200g×6個（約1.2kg）【ご自宅用】  / ブドウ 葡萄 果物 フルーツ デザート 高級 ブランド 国産 大粒 種なし 糖度 産地直送 お取り寄せ 贈り物 ギフト 送料無料",
       "portal": "ふるさとチョイス",
       "category": "果物",
       "isFrozen": false,
       "region": "福井県高浜町",
-      "price": 17000,
+      "price": 18000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -52462,7 +52417,7 @@
       "xComment": "",
       "summary": "大丸松坂屋が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -52485,9 +52440,7 @@
       "isFastDelivery": true,
       "isSubscription": null,
       "subscriptionTimes": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260920",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-5751782",
@@ -52669,14 +52622,14 @@
     },
     {
       "id": "choice-dept-4780323",
-      "name": "【先行予約】【数量・期間限定】受賞歴多数！飲むぶどう 若狭ふじ 1房(約800g) 【贈答用にもおすすめ】≪2026年8月中旬より順次発送≫送料無料",
+      "name": "【先行予約】【数量・期間限定】受賞歴多数！飲むぶどう 若狭ふじ 1房(約800g) 【贈答用にもおすすめ】送料無料",
       "portal": "ふるさとチョイス",
       "category": "果物",
       "isFrozen": false,
       "region": "福井県高浜町",
-      "price": 22000,
+      "price": 24000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -52700,7 +52653,7 @@
       "xComment": "",
       "summary": "大丸松坂屋が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-06-15",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-classified-import",
       "season": {
@@ -52723,9 +52676,7 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260920",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-5630567",
@@ -55633,9 +55584,9 @@
       "category": "加工食品",
       "isFrozen": false,
       "region": "長崎県西海市",
-      "price": 198000,
+      "price": 264000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -55659,7 +55610,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-07-07",
-      "updatedAt": "2026-07-07",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-new-review-20260707",
       "season": {
@@ -55684,9 +55635,7 @@
       "subscriptionTimes": 12,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260924",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-7051761",
@@ -55695,9 +55644,9 @@
       "category": "加工食品",
       "isFrozen": false,
       "region": "長崎県西海市",
-      "price": 381000,
+      "price": 468000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -55721,7 +55670,7 @@
       "xComment": "",
       "summary": "高島屋選定品が選定した百貨店品質の返礼品。",
       "lastVerifiedAt": "2026-07-07",
-      "updatedAt": "2026-07-07",
+      "updatedAt": "2026-12-27",
       "__sample": false,
       "__source": "dept-new-review-20260707",
       "season": {
@@ -55746,9 +55695,7 @@
       "subscriptionTimes": 12,
       "canSpecifyDeliveryDate": true,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20260924",
-      "_hiddenKind": "ended"
+      "isGiftSupported": null
     },
     {
       "id": "choice-dept-7051765",
