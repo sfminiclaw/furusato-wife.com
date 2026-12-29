@@ -28329,7 +28329,7 @@
       "region": "石川県輪島市",
       "price": 66000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -28378,7 +28378,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261230",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6974330",
@@ -56452,7 +56454,7 @@
       "region": "秋田県横手市",
       "price": 23000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -56506,7 +56508,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261230",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-05203-5759044",
