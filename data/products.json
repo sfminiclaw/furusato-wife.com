@@ -54385,7 +54385,7 @@
       "region": "",
       "price": 100000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -54434,7 +54434,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261231",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-ikeuchi-7060898",
@@ -56323,7 +56325,7 @@
       "region": "岡山県岡山市",
       "price": 90000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -56370,7 +56372,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20261231",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-05203-5759041",
@@ -56454,7 +56458,7 @@
       "region": "秋田県横手市",
       "price": 23000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -56508,9 +56512,7 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261230",
-      "_hiddenKind": "transient"
+      "isGiftSupported": null
     },
     {
       "id": "choice-05203-5759044",
