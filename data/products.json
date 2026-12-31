@@ -4602,7 +4602,7 @@
       "region": "神奈川県鎌倉市",
       "price": 42000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 3,
@@ -4628,7 +4628,9 @@
       "subCategory": [
         "ローストビーフ・惣菜",
         "ステーキ"
-      ]
+      ],
+      "_hiddenReason": "link-broken-or-ended-20270101",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-15342-5054596",
@@ -4646,9 +4648,9 @@
       "listingReason": "Snow検品OK（伊勢丹第2弾 2026-06-11）",
       "evidence": "snow-approved",
       "region": "新潟県産",
-      "price": 19000,
+      "price": 21000,
       "priceTier": "normal",
-      "displayLayer": "rejected",
+      "displayLayer": "standard",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 1,
@@ -4662,7 +4664,7 @@
       "summary": "",
       "xComment": "",
       "lastVerifiedAt": "2026-06-11",
-      "updatedAt": "2026-06-11",
+      "updatedAt": "2027-01-01",
       "__sample": false,
       "__source": "mitsukoshi-batch2",
       "shippingTemp": "room",
@@ -4670,9 +4672,7 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "isFastDelivery": null,
-      "isGiftSupported": null,
-      "_hiddenReason": "link-broken-or-ended-20261222",
-      "_hiddenKind": "transient"
+      "isGiftSupported": null
     },
     {
       "id": "choice-15342-5054527",
@@ -6238,7 +6238,7 @@
       "region": "福島県二本松市",
       "price": 41900,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0,
       "reviewCount": 0,
@@ -6263,7 +6263,9 @@
       "isGiftSupported": null,
       "subCategory": [
         "その他"
-      ]
+      ],
+      "_hiddenReason": "link-broken-or-ended-20270101",
+      "_hiddenKind": "ended"
     },
     {
       "id": "choice-21217-5752538",
@@ -35119,7 +35121,7 @@
       "region": "石川県輪島市",
       "price": 95000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -35168,7 +35170,9 @@
       "isSubscription": null,
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20270101",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-6646324",
@@ -54325,7 +54329,7 @@
       "region": "",
       "price": 20000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -54374,7 +54378,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20270101",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-ikeuchi-7060999",
@@ -54631,7 +54637,7 @@
       "region": "",
       "price": 26000,
       "priceTier": "normal",
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": null,
       "reviewCount": null,
@@ -54680,7 +54686,9 @@
       "subscriptionTimes": null,
       "canSpecifyDeliveryDate": null,
       "isFastDelivery": null,
-      "isGiftSupported": null
+      "isGiftSupported": null,
+      "_hiddenReason": "link-broken-or-ended-20270101",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-dept-7057344",
@@ -56078,7 +56086,7 @@
       "listingReason": "Snow確定・luxury.html掲載候補（luxury_db_candidates_20260707リサーチレポート承認・追加分）",
       "classifiedBy": "manual",
       "categoryConfidence": 100,
-      "displayLayer": "standard",
+      "displayLayer": "rejected",
       "hideAffiliate": false,
       "reviewScore": 0.0,
       "reviewCount": 0,
@@ -56099,7 +56107,9 @@
       "lastVerifiedAt": "2026-07-09",
       "updatedAt": "2026-12-29",
       "__source": "rakuten-research-luxury-20260707",
-      "evidence": "rakuten-api-verified"
+      "evidence": "rakuten-api-verified",
+      "_hiddenReason": "link-broken-or-ended-20270101",
+      "_hiddenKind": "transient"
     },
     {
       "id": "choice-40100-6762635",
